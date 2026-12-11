@@ -1,0 +1,33 @@
+# figure: Figure1（A  Study timeline）
+# figure_file: manuscript/figures_v10/Figure1.png md5 ffffa9405df22f5119bd954ed850c76a
+# script: R/U25b_figures.R 第 40 行 （作图链 R/U46_figures.R → R/U38_figures.R → R/U36_figures.R → R/U25e_figures.R → R/U25b_figures.R；标签与位置经 U36、U38 的替换）
+# object: p1a$data（时间线：日期、标签）
+# input: deviations.md md5 82f21bff756791246308b7d2f5717e53
+# input: manuscript/flow_counts.md md5 3cc81dc646e450c42c99e86975643cc6
+# input: output_safe/C0b_exposure_r3.md md5 89d7a99020b304b2bc65ec6b51de1c2a
+# input: output_safe/vitaldb_flow_primary.csv md5 4dfc911ebfe309c0f8b65265f6cecb46
+# input_git_tag: v2-post-review-r1 bf49b04adff438c1ead5781b618122ca6623f5be
+# input_git_tag: u23-plan-r1 206e028738c235be3e134ee37c972cdc86e49f64
+# input_git_tag: u26-real-r1 90ca542b08ad5d11b7100c88d69cda512a91b69a
+# input_git_tag: c0b-exposure-r3 d84af8306407a60db19253498d241fc8a3407e28
+# input_git_tag: v3-prereal-freeze-r2 597159d81cb3b2ab70c9f1be2d33f5408a09fafb
+# input_git_tag: v3-registered a87dad1b2e9a91ac6a304dee215ee560eda42a5f
+# input_git_tag: v3-real-r1 0ccd8107bf7814801113bc0dd8ee47c99bcfda0d
+# 重画的 PNG 与图文件逐字节相同：是
+# 下面是作图对象中的数值，原样写出（没有重新计算）；分类与组名为图中的英文写法
+date,label,y,dx,col
+2026-10-10,"Discovery analysis
+(local protocol, not registered)",1.6,0,"grey"
+2026-10-11,"Plan v1.1 registered
+osf.io/4dp58",-1.6,0,"blue"
+2026-10-14,"Plan v2.0 registered
+osf.io/dujma",1.6,0,"blue"
+2026-10-20,"Post hoc analyses",-1.6,0,"grey"
+2026-10-21,"Confirmation cohort
+exposure defined",1.5,0,"grey"
+2026-10-22,"Code frozen after
+masked runs",-0.8,-0.3,"grey"
+2026-10-23,"Protocol v3.0 registered
+osf.io/u49w2",2.5,0,"verm"
+2026-10-23,"Outcomes linked
+(two independent runs)",-1.6,0,"verm"

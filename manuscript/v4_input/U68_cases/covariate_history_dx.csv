@@ -1,0 +1,7 @@
+mrn,diagnosis_code,dx_name
+M03,Z83.3,Family history of diabetes mellitus
+M04,250.00,Diabetes mellitus without mention of complication
+M06,N18.3,"Chronic kidney disease, stage 3 (moderate)"
+M06,D50.9,"Iron deficiency anemia, unspecified"
+M07,D57.3,Sickle-cell trait
+M09,Z85.038,Personal history of other malignant neoplasm of large intestine

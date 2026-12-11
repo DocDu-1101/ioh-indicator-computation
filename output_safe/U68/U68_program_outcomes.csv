@@ -1,0 +1,12 @@
+pid,procedure_group,stay_h,death,dispo,o3_given,p75_group_h,O1,O2,O3,O4
+"P01","colorectal",48,0,"home",0,120,0,0,0,0
+"P02","colorectal",72,1,"nonhome",0,120,1,NA,0,1
+"P03","colorectal",96,0,"home",1,120,0,0,1,1
+"P04","colorectal",120,0,"nonhome",0,120,0,1,0,1
+"P05","colorectal",144,0,"home",0,120,1,0,0,0
+"P06","colorectal",NA,1,"nonhome",NA,120,1,NA,NA,1
+"P07","colorectal",NA,0,"home",NA,120,NA,0,NA,NA
+"P08","hysterectomy",24,0,"home",0,42,0,0,0,0
+"P09","hysterectomy",30,0,"home",0,42,0,0,0,0
+"P10","hysterectomy",36,0,NA,0,42,0,NA,0,NA
+"P11","hysterectomy",60,0,"nonhome",0,42,1,1,0,1

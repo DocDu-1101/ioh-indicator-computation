@@ -1,0 +1,18 @@
+K01 ENG            W=50.00 H=15.00 NH=32.00 U=3.00 indeterminate/flagged art=False nrec=7 ntimes=7 cov=0.9400
+K01 SPEC           W=41.00 H=13.00 NH=15.00 U=13.00 indeterminate/indeterminate
+K01 SPEC_ORD2      W=41.00 H=13.00 NH=15.00 U=13.00 indeterminate/indeterminate
+K01 SPEC_CF15      W=41.00 H=15.00 NH=26.00 U=0.00 not_flagged/flagged
+K02 ENG            W=30.00 H=16.00 NH=12.00 U=2.00 flagged/flagged art=True nrec=11 ntimes=11 cov=0.9333
+K02 SPEC           W=30.00 H=13.00 NH=17.00 U=0.00 not_flagged/not_flagged
+K02 SPEC_ORD2      W=30.00 H=8.00 NH=22.00 U=0.00 not_flagged/not_flagged
+K02 SPEC_CF15      W=30.00 H=13.00 NH=17.00 U=0.00 not_flagged/not_flagged
+K02 F_inv_5_full   W=30.00 H=16.00 NH=12.00 U=2.00 flagged/flagged
+K02 F_inv_15_full  W=30.00 H=16.00 NH=12.00 U=2.00 flagged/flagged
+K02 F_hi_5_med0    W=30.00 H=5.00 NH=15.00 U=10.00 not_flagged/indeterminate
+K03 ENG            W=30.00 H=18.00 NH=12.00 U=0.00 flagged/flagged art=True nrec=22 ntimes=22 cov=1.0000
+K03 SPEC           W=30.00 H=13.00 NH=17.00 U=0.00 not_flagged/not_flagged
+K03 SPEC_ORD2      W=30.00 H=11.00 NH=19.00 U=0.00 not_flagged/not_flagged
+K03 SPEC_CF15      W=30.00 H=13.00 NH=17.00 U=0.00 not_flagged/not_flagged
+K03 F_inv_5_full   W=30.00 H=18.00 NH=12.00 U=0.00 flagged/flagged
+K03 F_inv_15_full  W=30.00 H=18.00 NH=12.00 U=0.00 flagged/flagged
+K03 F_hi_5_med0    W=30.00 H=14.00 NH=10.00 U=6.00 indeterminate/indeterminate

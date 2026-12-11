@@ -1,0 +1,22 @@
+# 数据与输出一律不进仓库（MOVER 数据使用协议）
+derived_local/
+vitaldb_local/
+output_safe/
+*.csv
+*.parquet
+*.tsv
+*.txt
+*.gz
+*.zip
+*.rds
+*.RData
+*.Rhistory
+.Rhistory
+
+# 本地工具配置与个人说明
+.claude/
+CLAUDE.md
+u28_masked/
+
+# 作者复跑包的复跑文件夹（U32 第 5 项；内有指向 derived_local 的链接与重算结果）
+reproduce/_run_*/

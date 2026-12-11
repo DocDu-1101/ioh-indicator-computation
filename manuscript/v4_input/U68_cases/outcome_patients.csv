@@ -1,0 +1,12 @@
+pid,procedure_group,OUT_OR_DTTM,HOSP_DISCH_TIME,DISCH_DISP,o3_given
+P01,colorectal,2026-01-01 12:00:00,2026-01-03 12:00:00,Home Routine,0
+P02,colorectal,2026-01-01 12:00:00,2026-01-04 12:00:00,Expired,0
+P03,colorectal,2026-01-01 12:00:00,2026-01-05 12:00:00,Home Healthcare Outside 3 Days,1
+P04,colorectal,2026-01-01 12:00:00,2026-01-06 12:00:00,Skilled Nursing Facility,0
+P05,colorectal,2026-01-01 12:00:00,2026-01-07 12:00:00,Home Routine,0
+P06,colorectal,2026-01-01 12:00:00,,Expired,
+P07,colorectal,2026-01-01 12:00:00,2026-01-01 11:00:00,Home Routine,
+P08,hysterectomy,2026-01-01 12:00:00,2026-01-02 12:00:00,Home Routine,0
+P09,hysterectomy,2026-01-01 12:00:00,2026-01-02 18:00:00,Home Routine,0
+P10,hysterectomy,2026-01-01 12:00:00,2026-01-03 00:00:00,,0
+P11,hysterectomy,2026-01-01 12:00:00,2026-01-04 00:00:00,Hospice Home,0

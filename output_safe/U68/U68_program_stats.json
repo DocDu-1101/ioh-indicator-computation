@@ -1,0 +1,675 @@
+{
+  "meta": {
+    "source_files": [
+      {
+        "path": "config.R",
+        "tag": "v3-prereal-freeze-r2",
+        "md5": "3f3062ed9fdcf64b75d80a29684b69c3",
+        "identical_to_tag": true
+      },
+      {
+        "path": "R/U28_lib_c1.R",
+        "tag": "v3-prereal-freeze-r2",
+        "md5": "0d3049c7553d297bb2eebdac72e2962d",
+        "identical_to_tag": true
+      },
+      {
+        "path": "R/U28_lib_l.R",
+        "tag": "v3-prereal-freeze-r2",
+        "md5": "3289401280aacdfe24c465d21c253784",
+        "identical_to_tag": true
+      },
+      {
+        "path": "R/U28_data.R",
+        "tag": "v3-prereal-freeze-r2",
+        "md5": "28ed836319211036edb621d3029b10ef",
+        "identical_to_tag": true
+      }
+    ],
+    "input": "manuscript/v4_input/U68_cases/synthetic_stats_input.csv",
+    "n": 1500,
+    "row_order": "LOG_ID（字符排序，同 load_C）",
+    "mapping": "见 U68_run_C_log.md 第 2 节",
+    "design_cols": {
+      "Xf": ["age", "female", "asa3f3", "asa3f4-5", "g8f上消化道", "g8f肝胆胰", "g8f膀胱切除", "g8f肾或肾输尿管切除", "g8f前列腺切除", "g8f子宫切除", "g8f廓清/减灭/HIPEC", "mis", "log_dur", "dx_htn", "dx_dm", "dx_ckd", "dx_anemia", "neo_any3", "nonelective"],
+      "Xc": ["age", "asa3f3", "asa3f4-5", "log_dur", "mis", "big4泌尿", "big4子宫切除", "big4廓清/减瘤/HIPEC"]
+    },
+    "c1_direct_call_error": "Argument mu must be a nonempty numeric vector",
+    "c1_route": "c1_analyze 函数体的 25 条语句按原顺序执行（第 20 条，次要分析 4，单独捕获报错）",
+    "subgroup_error": "Argument mu must be a nonempty numeric vector"
+  },
+  "outcomes": {
+    "source": "R/U28_lib_c1.R：c_outcomes(Q, g8)（Q 的院内死亡与去向来自 mover_quantities 的推导语句，住院小时与回手术室来自输入）",
+    "p75_by_g8_hours": {
+      "膀胱切除": 154,
+      "肝胆胰": 154.5,
+      "结直肠": 210.625,
+      "廓清/减灭/HIPEC": 273.1,
+      "前列腺切除": 156.6,
+      "上消化道": 157.3,
+      "肾或肾输尿管切除": 155.6,
+      "子宫切除": 148.1
+    },
+    "counts": {
+      "n": 1500,
+      "O1_unc_dead": 0,
+      "O1_unc_excl": 3,
+      "O2_dead": 11,
+      "O2_dispo_missing": 12,
+      "O3_missing": 3,
+      "O4_missing": 14
+    },
+    "events": {
+      "O1": {
+        "events": 381,
+        "n": 1497,
+        "missing": 3
+      },
+      "O2": {
+        "events": 89,
+        "n": 1477,
+        "missing": 23
+      },
+      "O3": {
+        "events": 28,
+        "n": 1497,
+        "missing": 3
+      },
+      "O4": {
+        "events": 126,
+        "n": 1486,
+        "missing": 14
+      }
+    }
+  },
+  "c1": {
+    "route": "c1_analyze 函数体的 25 条语句按原顺序执行（第 20 条，次要分析 4，单独捕获报错）",
+    "events": {
+      "source": "c1_analyze()$events",
+      "value": {
+        "O1": 381,
+        "O2": 89,
+        "O3": 28,
+        "O4": 126
+      }
+    },
+    "sets": {
+      "source": "c1_analyze()$sets（pick_set：≥200 完整集，45–199 核心集，<45 跳过）",
+      "value": {
+        "CH1": "full",
+        "CH2": "full",
+        "CH3a": "core",
+        "CH3b": "skip",
+        "O4": "core"
+      }
+    },
+    "est": {
+      "source": "c1_analyze()$est（CH1、CH2、CH3a、CH3b 的状态、调整集、方法、n、事件、df、OR、Wald CI 或 Firth profile CI、log OR 的 SE、P、相容性比值；O4 为次要分析）",
+      "rows": [
+        {
+          "hyp": "CH1",
+          "state": "confirmed",
+          "set": "full",
+          "skip_by_event_count": false,
+          "method": "logistic",
+          "fallback": false,
+          "why_logit": "",
+          "fit_ok": true,
+          "n": 1497,
+          "events": 381,
+          "df": 20,
+          "or": 1.16863034068463,
+          "lo": 1.06723334137438,
+          "hi": 1.27966098904849,
+          "se_log": 0.0463083899421649,
+          "p": 0.000765156161007658,
+          "compat_ratio": 1.06239121880421,
+          "compat_lo": 0.954597800866269,
+          "compat_hi": 1.18235669594885,
+          "compat_reading": "相容"
+        },
+        {
+          "hyp": "CH2",
+          "state": "confirmed",
+          "set": "full",
+          "skip_by_event_count": false,
+          "method": "logistic",
+          "fallback": false,
+          "why_logit": "",
+          "fit_ok": true,
+          "n": 1497,
+          "events": 381,
+          "df": 21,
+          "or": 1.18778771588739,
+          "lo": 1.02153506123617,
+          "hi": 1.38109763585178,
+          "se_log": 0.0769330752301039,
+          "p": 0.0218884411892815,
+          "compat_ratio": 1.06052474632802,
+          "compat_lo": 0.899056314177249,
+          "compat_hi": 1.25099253499307,
+          "compat_reading": "相容"
+        },
+        {
+          "hyp": "CH3a",
+          "state": "not_confirmed",
+          "set": "core",
+          "skip_by_event_count": false,
+          "method": "logistic",
+          "fallback": false,
+          "why_logit": "",
+          "fit_ok": true,
+          "n": 1477,
+          "events": 89,
+          "df": 9,
+          "or": 1.05995202802313,
+          "lo": 0.9046582977977,
+          "hi": 1.24190349488353,
+          "se_log": 0.0808288467757851,
+          "p": 0.471320259012423,
+          "compat_ratio": 0.981437062984382,
+          "compat_lo": 0.827981760696051,
+          "compat_hi": 1.16333324515466,
+          "compat_reading": "相容"
+        },
+        {
+          "hyp": "CH3b",
+          "state": "skipped",
+          "set": "core",
+          "skip_by_event_count": true,
+          "method": "Firth",
+          "fallback": false,
+          "why_logit": "",
+          "fit_ok": true,
+          "n": 1497,
+          "events": 28,
+          "df": 9,
+          "or": 1.01079117353523,
+          "lo": 0.707747297029375,
+          "hi": 1.29504415407623,
+          "se_log": 0.138220825098342,
+          "p": 0.946884030349037,
+          "compat_ratio": 0.910622678860571,
+          "compat_lo": 0.687358035092811,
+          "compat_hi": 1.20640717198168,
+          "compat_reading": "相容"
+        },
+        {
+          "hyp": "O4",
+          "state": "次要分析",
+          "set": "core",
+          "skip_by_event_count": false,
+          "method": "logistic",
+          "fallback": false,
+          "why_logit": "",
+          "fit_ok": true,
+          "n": 1486,
+          "events": 126,
+          "df": 9,
+          "or": 1.02995760657262,
+          "lo": 0.893299310952468,
+          "hi": 1.18752209738717,
+          "se_log": 0.0726295092538819,
+          "p": 0.684438501964953,
+          "compat_ratio": 0.9536644505302,
+          "compat_lo": 0.818257866741466,
+          "compat_hi": 1.11147832629689,
+          "compat_reading": "相容"
+        }
+      ]
+    },
+    "ch2_lr": {
+      "source": "fit_ch2(Xf, i15, x10, O1, est_firth)（O1 非缺失者；c1_analyze 内同一调用，结果表不含似然比统计量）",
+      "value": {
+        "ok": true,
+        "method": "logistic",
+        "b": 0.172092514642952,
+        "se": 0.0769330752301039,
+        "lo": 0.0213064579720385,
+        "hi": 0.322878571313867,
+        "p": 0.0218884411892815,
+        "lr": 5.25463107284872,
+        "fallback": false,
+        "why_logit": ""
+      }
+    },
+    "ch2_models": {
+      "source": "R/U28_lib_c1.R：fit_ch2() 第 1 行的两个调用（fit_logit 模型 a、est_logit 模型 b），同样输入另行调用",
+      "n": 1497,
+      "events": 381,
+      "model_a": {
+        "ok": true,
+        "deviance": 1658.90573906403,
+        "aic": 1700.90573906403,
+        "df": 21,
+        "i15": {
+          "b": 0.351983073828688,
+          "se": 0.140902030749536
+        }
+      },
+      "model_b": {
+        "ok": true,
+        "deviance": 1653.65110799118,
+        "aic": 1697.65110799118,
+        "df": 22,
+        "i15": {
+          "b": -0.0623008513847511,
+          "se": 0.234199232578384
+        },
+        "x10": {
+          "b": 0.172092514642952,
+          "se": 0.0769330752301039
+        }
+      },
+      "lr_dev_a_minus_b": 5.25463107284872
+    },
+    "r0ref_used": {
+      "source": "R0_REF（R/U28_lib_c1.R 第 22–25 行）：b = log(or)，se = 表中值；r0_ref_load() 读真实结果文件，没有调用",
+      "rows": [
+        {
+          "hyp": "CH1",
+          "set": "full",
+          "firth": false,
+          "b": 0.0953101798043249,
+          "se": 0.0289
+        },
+        {
+          "hyp": "CH2",
+          "set": "full",
+          "firth": false,
+          "b": 0.113328685307003,
+          "se": 0.0344
+        },
+        {
+          "hyp": "CH3a",
+          "set": "full",
+          "firth": false,
+          "b": 0.113328685307003,
+          "se": 0.0344
+        },
+        {
+          "hyp": "CH3a",
+          "set": "core",
+          "firth": false,
+          "b": 0.0769610411361284,
+          "se": 0.0315
+        },
+        {
+          "hyp": "CH3b",
+          "set": "full",
+          "firth": true,
+          "b": 0.131028262406404,
+          "se": 0.0401
+        },
+        {
+          "hyp": "CH3b",
+          "set": "core",
+          "firth": true,
+          "b": 0.104360015324243,
+          "se": 0.0386
+        },
+        {
+          "hyp": "O4",
+          "set": "full",
+          "firth": false,
+          "b": 0.113328685307003,
+          "se": 0.0316
+        },
+        {
+          "hyp": "O4",
+          "set": "core",
+          "firth": false,
+          "b": 0.0769610411361284,
+          "se": 0.0288
+        }
+      ]
+    },
+    "aic": {
+      "source": "c1_analyze()$aic（O1；AIC(指示) − AIC(线性)；自助法 2,000 次，种子 SEED_BOOT）",
+      "rows": [
+        {
+          "comparison": "ge15",
+          "indicator": "i15",
+          "delta_aic": 5.1834717737247,
+          "distinguishable": true,
+          "boot_p025": -1.98160251142551,
+          "boot_median": 4.86140843325336,
+          "boot_p975": 15.1732037636985,
+          "boot_prop_ge2": 0.769,
+          "boot_failed": 0
+        },
+        {
+          "comparison": "gt15",
+          "indicator": "i15gt",
+          "delta_aic": 5.09353485148335,
+          "distinguishable": true,
+          "boot_p025": -2.12196323043057,
+          "boot_median": 4.73003540020181,
+          "boot_p975": 15.4546813316559,
+          "boot_prop_ge2": 0.765,
+          "boot_failed": 0
+        }
+      ]
+    },
+    "spline": {
+      "source": "c1_analyze()$spline",
+      "rows": [
+        {
+          "outcome": "O1",
+          "set": "full",
+          "fit_ok": true,
+          "p_overall": 0.00299756983329957,
+          "or15": 1.30826279534391,
+          "or30": 1.6541993905744,
+          "or60": 2.42508706460085
+        },
+        {
+          "outcome": "O2",
+          "set": "core",
+          "fit_ok": true,
+          "p_overall": 0.589557021789012,
+          "or15": 1.25838594053395,
+          "or30": 1.37696644009026,
+          "or60": 1.15545471311416
+        },
+        {
+          "outcome": "O4",
+          "set": "core",
+          "fit_ok": true,
+          "p_overall": 0.456517553901447,
+          "or15": 1.29635877016797,
+          "or30": 1.3121961881493,
+          "or60": 0.716578990070861
+        }
+      ]
+    },
+    "i30": {
+      "source": "c1_analyze()$i30",
+      "rows": [
+        {
+          "outcome": "O2",
+          "set": "core",
+          "delta_aic": -0.926687094322688
+        },
+        {
+          "outcome": "O4",
+          "set": "core",
+          "delta_aic": 0.027072800764131
+        }
+      ]
+    },
+    "subgroup": {
+      "not_run": "次要分析 4（亚组）报错：Argument mu must be a nonempty numeric vector（合成输入没有动脉线一列，art = NA，动脉线亚组为 0 行）"
+    },
+    "secondary5_specexp": {
+      "source": "c1_analyze()$specexp（specH = spec_minutes）",
+      "rows": [
+        {
+          "hyp": "CH1",
+          "set": "full",
+          "n": 1497,
+          "or": 1.12896774393212,
+          "lo": 1.04358367395262,
+          "hi": 1.22133777928098,
+          "method": "logistic"
+        },
+        {
+          "hyp": "CH3a",
+          "set": "core",
+          "n": 1477,
+          "or": 1.00918983622173,
+          "lo": 0.867284262654147,
+          "hi": 1.17431408523018,
+          "method": "logistic"
+        },
+        {
+          "hyp": "CH3b",
+          "set": "skip",
+          "n": null,
+          "or": null,
+          "lo": null,
+          "hi": null,
+          "method": ""
+        },
+        {
+          "hyp": "O4",
+          "set": "core",
+          "n": 1486,
+          "or": 1.01023226696821,
+          "lo": 0.888903986411775,
+          "hi": 1.14812088687266,
+          "method": "logistic"
+        }
+      ]
+    },
+    "evalue": {
+      "source": "c1_analyze()$evalue",
+      "rows": [
+        {
+          "hyp": "CH1",
+          "outcome": "O1",
+          "observed_prop": 0.254509018036072,
+          "sqrt_transform": true,
+          "rule": "观察事件比例 ≥15%：OR 先用平方根换算为近似 RR",
+          "e_point": 1.37700211894079,
+          "e_ci": 1.21790351392991
+        },
+        {
+          "hyp": "CH3a",
+          "outcome": "O2",
+          "observed_prop": 0.0602572782667569,
+          "sqrt_transform": false,
+          "rule": "观察事件比例 <15%：按罕见结局直接用 OR",
+          "e_point": 1.31203589043249,
+          "e_ci": 1
+        },
+        {
+          "hyp": "CH3b",
+          "outcome": "O3",
+          "observed_prop": 0.0187040748162993,
+          "sqrt_transform": false,
+          "rule": "观察事件比例 <15%：按罕见结局直接用 OR",
+          "e_point": 1.11523073960816,
+          "e_ci": 1
+        },
+        {
+          "hyp": "O4",
+          "outcome": "O4",
+          "observed_prop": 0.0847913862718708,
+          "sqrt_transform": false,
+          "rule": "观察事件比例 <15%：按罕见结局直接用 OR",
+          "e_point": 1.20561370457145,
+          "e_ci": 1
+        }
+      ]
+    },
+    "secondary7_excl33": {
+      "source": "c1_analyze()$excl33（去掉 in_n4 = 1）",
+      "rows": [
+        {
+          "hyp": "CH1",
+          "set": "full",
+          "main_skipped": false,
+          "n": 1464,
+          "events": 373,
+          "method": "logistic",
+          "fit_ok": true,
+          "or": 1.17544373501143,
+          "lo": 1.07279947202391,
+          "hi": 1.28790888717629,
+          "p": 0.000525754128761108
+        },
+        {
+          "hyp": "CH2",
+          "set": "full",
+          "main_skipped": false,
+          "n": 1464,
+          "events": 373,
+          "method": "logistic",
+          "fit_ok": true,
+          "or": 1.16952637892084,
+          "lo": 1.00615903968703,
+          "hi": 1.35941923397832,
+          "p": 0.0373968497156473
+        },
+        {
+          "hyp": "CH3a",
+          "set": "core",
+          "main_skipped": false,
+          "n": 1445,
+          "events": 87,
+          "method": "logistic",
+          "fit_ok": true,
+          "or": 1.05410880917929,
+          "lo": 0.89702855178329,
+          "hi": 1.23869566847168,
+          "p": 0.522135763101957
+        },
+        {
+          "hyp": "CH3b",
+          "set": "core",
+          "main_skipped": true,
+          "n": 1464,
+          "events": 26,
+          "method": "Firth",
+          "fit_ok": true,
+          "or": 1.05231024839442,
+          "lo": 0.743883063694642,
+          "hi": 1.3187918435756,
+          "p": 0.744292774634305
+        }
+      ]
+    }
+  },
+  "L": {
+    "contrast": "参照 minutes > 15，比较 spec_minutes > 15；l_group(ref, comp)",
+    "groups_all": {
+      "source": "l_group() 的四组：全部病例与 O1 非缺失者的人数、O1 事件数",
+      "rows": [
+        {
+          "组": "一致未标记",
+          "n_all": 1119,
+          "n_O1": 1117,
+          "events_O1": 261
+        },
+        {
+          "组": "一致标记",
+          "n_all": 257,
+          "n_O1": 257,
+          "events_O1": 86
+        },
+        {
+          "组": "只在参照规则下标记",
+          "n_all": 43,
+          "n_O1": 43,
+          "events_O1": 9
+        },
+        {
+          "组": "只在比较规则下标记",
+          "n_all": 81,
+          "n_O1": 80,
+          "events_O1": 25
+        }
+      ]
+    },
+    "adjusted": {
+      "source": "l_adjusted(grp, DS$Xc, O1, NBOOT, SEED_BOOT)：n、事件、方法、标准化风险（只在达到报告规则时给出）与自助法 CI、报告判定",
+      "rows": [
+        {
+          "组": "一致未标记",
+          "n": 1117,
+          "事件": 261,
+          "方法": "logistic",
+          "标准化风险": 0.234608641742015,
+          "lo": 0.209348077491868,
+          "hi": 0.260202965772463,
+          "报告": "报告",
+          "bootstrap_failed": 0
+        },
+        {
+          "组": "一致标记",
+          "n": 257,
+          "事件": 86,
+          "方法": "logistic",
+          "标准化风险": 0.330956691825782,
+          "lo": 0.274710078252543,
+          "hi": 0.388862052542013,
+          "报告": "报告",
+          "bootstrap_failed": 0
+        },
+        {
+          "组": "只在参照规则下标记",
+          "n": 43,
+          "事件": 9,
+          "方法": "logistic",
+          "标准化风险": null,
+          "lo": null,
+          "hi": null,
+          "报告": "不足 40 人或不足 10 个事件，只作描述",
+          "bootstrap_failed": 0
+        },
+        {
+          "组": "只在比较规则下标记",
+          "n": 80,
+          "事件": 25,
+          "方法": "logistic",
+          "标准化风险": 0.31120397223755,
+          "lo": 0.212533630941169,
+          "hi": 0.415673135892255,
+          "报告": "报告",
+          "bootstrap_failed": 0
+        }
+      ]
+    },
+    "gstd_point_all": {
+      "source": "l_adjusted 函数体中 est <- gstd(f$beta, G, Xc) 及其之前的语句（四组的点估计，不论是否报告）",
+      "rows": [
+        {
+          "组": "一致未标记",
+          "n": 1117,
+          "事件": 261,
+          "方法": "logistic",
+          "标准化风险_点估计": 0.234608641742015
+        },
+        {
+          "组": "一致标记",
+          "n": 257,
+          "事件": 86,
+          "方法": "logistic",
+          "标准化风险_点估计": 0.330956691825782
+        },
+        {
+          "组": "只在参照规则下标记",
+          "n": 43,
+          "事件": 9,
+          "方法": "logistic",
+          "标准化风险_点估计": 0.204652977448874
+        },
+        {
+          "组": "只在比较规则下标记",
+          "n": 80,
+          "事件": 25,
+          "方法": "logistic",
+          "标准化风险_点估计": 0.31120397223755
+        }
+      ]
+    },
+    "flag_or": {
+      "source": "l_flag_or(ref, comp, DS$Xc, O1, NBOOT, SEED_BOOT + 1L)（同 l_population）",
+      "rows": [
+        {
+          "OR_参照": 1.44397474312185,
+          "OR_参照_lo": 1.10038540523273,
+          "OR_参照_hi": 1.88386509580139,
+          "OR_比较": 1.59486367360865,
+          "OR_比较_lo": 1.2202954021464,
+          "OR_比较_hi": 2.07909018427484,
+          "OR_比": 1.10449554689619,
+          "OR_比_lo": 0.918160418827044,
+          "OR_比_hi": 1.32695477467635,
+          "bootstrap_failed": 0
+        }
+      ]
+    }
+  }
+}

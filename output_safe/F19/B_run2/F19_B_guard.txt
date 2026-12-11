@@ -1,0 +1,3 @@
+运行：run2
+
+B1 重现守卫：全部通过（三个样条模型的 set、fit_ok、p_overall、or15、or30、or60 与 C1_spline.csv 逐字相同；三个线性模型的 OR 与区间与 C1_estimates.csv 逐字相同）

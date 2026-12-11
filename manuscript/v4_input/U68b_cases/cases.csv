@@ -1,0 +1,4 @@
+case_id,in_room,out_room,anes_start,anes_end,tests
+K01,2026-01-01 09:00:00,2026-01-01 09:50:00,2026-01-01 09:04:00,2026-01-01 09:46:00,cuff only; a reading before in-room; gaps between readings
+K02,2026-01-01 10:00:00,2026-01-01 10:30:00,2026-01-01 10:00:00,2026-01-01 10:30:00,arterial line with cuff readings; one arterial value outside the valid range
+K03,2026-01-01 11:00:00,2026-01-01 11:30:00,2026-01-01 11:00:00,2026-01-01 11:30:00,arterial line; five-minute medians; cuff readings at several times

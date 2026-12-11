@@ -1,0 +1,63 @@
+# figure: Figure1（B  Selection of the cohorts）
+# figure_file: manuscript/figures_v10/Figure1.png md5 ffffa9405df22f5119bd954ed850c76a
+# script: R/U25b_figures.R 第 75 行 （作图链同上；流程框的标签含人数）
+# object: p1b$data（流程框：列 x、标签、位置）
+# input: deviations.md md5 82f21bff756791246308b7d2f5717e53
+# input: manuscript/flow_counts.md md5 3cc81dc646e450c42c99e86975643cc6
+# input: output_safe/C0b_exposure_r3.md md5 89d7a99020b304b2bc65ec6b51de1c2a
+# input: output_safe/vitaldb_flow_primary.csv md5 4dfc911ebfe309c0f8b65265f6cecb46
+# input_git_tag: v2-post-review-r1 bf49b04adff438c1ead5781b618122ca6623f5be
+# input_git_tag: u23-plan-r1 206e028738c235be3e134ee37c972cdc86e49f64
+# input_git_tag: u26-real-r1 90ca542b08ad5d11b7100c88d69cda512a91b69a
+# input_git_tag: c0b-exposure-r3 d84af8306407a60db19253498d241fc8a3407e28
+# input_git_tag: v3-prereal-freeze-r2 597159d81cb3b2ab70c9f1be2d33f5408a09fafb
+# input_git_tag: v3-registered a87dad1b2e9a91ac6a304dee215ee560eda42a5f
+# input_git_tag: v3-real-r1 0ccd8107bf7814801113bc0dd8ee47c99bcfda0d
+# 重画的 PNG 与图文件逐字节相同：是
+# 下面是作图对象中的数值，原样写出（没有重新计算）；分类与组名为图中的英文写法
+x,lab,k,y,last
+1,"All MOVER surgical records
+64,354 operations (39,683 patients)",1,0,FALSE
+1,"Major gastrointestinal resections
+1,499 operations (1,420 patients)",2,-1.4,FALSE
+1,"With a gastrointestinal
+cancer diagnosis
+823 operations (780 patients)",3,-2.8,FALSE
+1,"Adequate intraoperative BP data
+758 operations (735 patients)",4,-4.2,FALSE
+1,"No dialysis or end-stage
+kidney disease
+753 operations (730 patients)",5,-5.6,FALSE
+1,"Discovery cohort
+730 patients
+(first eligible operation)",6,-7,TRUE
+2,"Major abdominopelvic operations
+3,940 operations (3,774 patients)",1,0,FALSE
+2,"Excluding discovery-cohort patients
+3,158 operations (3,044 patients)",2,-1.4,FALSE
+2,"Excluding bariatric, transplant
+and donor operations
+3,074 operations (2,964 patients)",3,-2.8,FALSE
+2,"Excluding outpatient surgery;
+age ≥18 yr
+2,010 operations (1,923 patients)",4,-4.2,FALSE
+2,"Adequate intraoperative BP data
+1,776 operations (1,732 patients)",5,-5.6,FALSE
+2,"No dialysis or end-stage
+kidney disease
+1,733 operations (1,690 patients)",6,-7,FALSE
+2,"Confirmation cohort
+1,690 patients
+(first eligible operation)",7,-8.4,TRUE
+3,"All VitalDB cases
+6,388",1,0,FALSE
+3,"Cancer resections in eligible
+departments and operation types
+1,642",2,-1.4,FALSE
+3,"Colorectal, gastric or pancreatic
+1,378",3,-2.8,FALSE
+3,"Excluding patients
+with ≥2 operations
+1,372",4,-4.2,FALSE
+3,"VitalDB cohort (adequate BP data)
+1,363 cases",5,-5.6,TRUE

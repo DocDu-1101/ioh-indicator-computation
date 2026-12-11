@@ -1,0 +1,2 @@
+caseid,casestart,caseend,anestart,aneend,tests
+V01,0,1800,-60,1680,"VitalDB: anaesthesia starts 1 minute before recording; per-minute medians (three arterial values in one minute); fewer than 10 arterial minutes, so the engine uses the cuff"

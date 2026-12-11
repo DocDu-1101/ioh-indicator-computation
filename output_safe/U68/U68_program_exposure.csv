@@ -1,0 +1,81 @@
+case_id,impl,art_line,W_min,H_min,NH_min,U_min,flag_gt15,flag_ge15,class_gt15,class_ge15,notes
+H01,ENG,FALSE,40.00,15.00,20.00,5.00,FALSE,TRUE,indeterminate,flagged,bp_metrics (carry 15; source cuff); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H01,SPEC,FALSE,35.00,15.00,5.00,15.00,FALSE,TRUE,indeterminate,flagged,""
+H01,SPEC_ORD2,FALSE,35.00,15.00,5.00,15.00,FALSE,TRUE,indeterminate,flagged,""
+H01,SPEC_CF15,FALSE,35.00,15.00,15.00,5.00,FALSE,TRUE,indeterminate,flagged,""
+H02a,ENG,FALSE,60.00,6.00,24.00,30.00,FALSE,FALSE,indeterminate,indeterminate,bp_metrics (carry 15; source cuff); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H02a,SPEC,FALSE,60.00,5.00,14.00,41.00,FALSE,FALSE,indeterminate,indeterminate,""
+H02a,SPEC_ORD2,FALSE,60.00,5.00,14.00,41.00,FALSE,FALSE,indeterminate,indeterminate,""
+H02a,SPEC_CF15,FALSE,60.00,6.00,24.00,30.00,FALSE,FALSE,indeterminate,indeterminate,""
+H02b,ENG,FALSE,60.00,6.00,23.00,31.00,FALSE,FALSE,indeterminate,indeterminate,bp_metrics (carry 15; source cuff); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H02b,SPEC,FALSE,60.00,5.00,13.00,42.00,FALSE,FALSE,indeterminate,indeterminate,""
+H02b,SPEC_ORD2,FALSE,60.00,5.00,13.00,42.00,FALSE,FALSE,indeterminate,indeterminate,""
+H02b,SPEC_CF15,FALSE,60.00,6.00,23.00,31.00,FALSE,FALSE,indeterminate,indeterminate,""
+H03,ENG,TRUE,30.00,20.00,0.00,10.00,TRUE,TRUE,flagged,flagged,bp_metrics (carry 15; source invasive); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H03,SPEC,TRUE,30.00,10.00,20.00,0.00,FALSE,FALSE,not_flagged,not_flagged,""
+H03,SPEC_ORD2,TRUE,30.00,10.00,20.00,0.00,FALSE,FALSE,not_flagged,not_flagged,""
+H03,SPEC_CF15,TRUE,30.00,10.00,20.00,0.00,FALSE,FALSE,not_flagged,not_flagged,""
+H03,F_inv_5_full,TRUE,30.00,13.00,0.00,17.00,FALSE,FALSE,indeterminate,indeterminate,""
+H03,F_inv_15_full,TRUE,30.00,20.00,0.00,10.00,TRUE,TRUE,flagged,flagged,""
+H03,F_hi_5_med0,TRUE,30.00,10.00,20.00,0.00,FALSE,FALSE,not_flagged,not_flagged,""
+H04,ENG,FALSE,30.00,10.00,20.00,0.00,FALSE,FALSE,not_flagged,not_flagged,bp_metrics (carry 15; source cuff); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H04,SPEC,FALSE,30.00,10.00,20.00,0.00,FALSE,FALSE,not_flagged,not_flagged,""
+H04,SPEC_ORD2,FALSE,30.00,10.00,20.00,0.00,FALSE,FALSE,not_flagged,not_flagged,""
+H04,SPEC_CF15,FALSE,30.00,10.00,20.00,0.00,FALSE,FALSE,not_flagged,not_flagged,""
+H05,ENG,FALSE,40.00,15.00,22.00,3.00,FALSE,TRUE,indeterminate,flagged,bp_metrics (carry 15; source cuff); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H05,SPEC,FALSE,37.00,15.00,22.00,0.00,FALSE,TRUE,not_flagged,flagged,""
+H05,SPEC_ORD2,FALSE,37.00,15.00,22.00,0.00,FALSE,TRUE,not_flagged,flagged,""
+H05,SPEC_CF15,FALSE,37.00,15.00,22.00,0.00,FALSE,TRUE,not_flagged,flagged,""
+H06,ENG,FALSE,35.00,20.00,15.00,0.00,TRUE,TRUE,flagged,flagged,bp_metrics (carry 15; source cuff); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H06,SPEC,FALSE,40.00,25.00,15.00,0.00,TRUE,TRUE,flagged,flagged,""
+H06,SPEC_ORD2,FALSE,40.00,25.00,15.00,0.00,TRUE,TRUE,flagged,flagged,""
+H06,SPEC_CF15,FALSE,40.00,25.00,15.00,0.00,TRUE,TRUE,flagged,flagged,""
+H07,ENG,FALSE,30.00,14.50,13.50,2.00,FALSE,FALSE,indeterminate,indeterminate,bp_metrics (carry 15; source cuff); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H07,SPEC,FALSE,28.00,15.00,13.00,0.00,FALSE,TRUE,not_flagged,flagged,""
+H07,SPEC_ORD2,FALSE,28.00,15.00,13.00,0.00,FALSE,TRUE,not_flagged,flagged,""
+H07,SPEC_CF15,FALSE,28.00,15.00,13.00,0.00,FALSE,TRUE,not_flagged,flagged,""
+H08,ENG,FALSE,30.00,15.00,13.00,2.00,FALSE,TRUE,indeterminate,flagged,bp_metrics (carry 15; source cuff); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H08,SPEC,FALSE,28.00,15.00,10.00,3.00,FALSE,TRUE,indeterminate,flagged,""
+H08,SPEC_ORD2,FALSE,28.00,15.00,10.00,3.00,FALSE,TRUE,indeterminate,flagged,""
+H08,SPEC_CF15,FALSE,28.00,15.00,13.00,0.00,FALSE,TRUE,not_flagged,flagged,""
+H09,ENG,TRUE,30.00,30.00,0.00,0.00,TRUE,TRUE,flagged,flagged,bp_metrics (carry 15; source invasive); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H09,SPEC,TRUE,30.00,23.00,7.00,0.00,TRUE,TRUE,flagged,flagged,""
+H09,SPEC_ORD2,TRUE,30.00,15.00,15.00,0.00,FALSE,TRUE,not_flagged,flagged,""
+H09,SPEC_CF15,TRUE,30.00,23.00,7.00,0.00,TRUE,TRUE,flagged,flagged,""
+H09,F_inv_5_full,TRUE,30.00,24.00,0.00,6.00,TRUE,TRUE,flagged,flagged,""
+H09,F_inv_15_full,TRUE,30.00,30.00,0.00,0.00,TRUE,TRUE,flagged,flagged,""
+H09,F_hi_5_med0,TRUE,30.00,23.00,7.00,0.00,TRUE,TRUE,flagged,flagged,""
+H10,ENG,TRUE,20.00,0.00,20.00,0.00,FALSE,FALSE,not_flagged,not_flagged,bp_metrics (carry 15; source invasive); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H10,SPEC,TRUE,20.00,0.00,18.00,2.00,FALSE,FALSE,not_flagged,not_flagged,""
+H10,SPEC_ORD2,TRUE,20.00,0.00,18.00,2.00,FALSE,FALSE,not_flagged,not_flagged,""
+H10,SPEC_CF15,TRUE,20.00,0.00,20.00,0.00,FALSE,FALSE,not_flagged,not_flagged,""
+H10,F_inv_5_full,TRUE,20.00,0.00,14.00,6.00,FALSE,FALSE,not_flagged,not_flagged,""
+H10,F_inv_15_full,TRUE,20.00,0.00,20.00,0.00,FALSE,FALSE,not_flagged,not_flagged,""
+H10,F_hi_5_med0,TRUE,20.00,0.00,14.00,6.00,FALSE,FALSE,not_flagged,not_flagged,""
+H11,ENG,TRUE,25.00,20.00,5.00,0.00,TRUE,TRUE,flagged,flagged,bp_metrics (carry 15; source invasive); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H11,SPEC,TRUE,25.00,18.00,7.00,0.00,TRUE,TRUE,flagged,flagged,""
+H11,SPEC_ORD2,TRUE,25.00,9.00,16.00,0.00,FALSE,FALSE,not_flagged,not_flagged,""
+H11,SPEC_CF15,TRUE,25.00,18.00,7.00,0.00,TRUE,TRUE,flagged,flagged,""
+H11,F_inv_5_full,TRUE,25.00,19.00,5.00,1.00,TRUE,TRUE,flagged,flagged,""
+H11,F_inv_15_full,TRUE,25.00,20.00,5.00,0.00,TRUE,TRUE,flagged,flagged,""
+H11,F_hi_5_med0,TRUE,25.00,13.00,11.00,1.00,FALSE,FALSE,not_flagged,not_flagged,""
+H12,ENG,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,bp_metrics returned no row (no valid reading in the engine window)
+H12,SPEC,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,"specification window not defined (m_windows: no valid reading at or after the later of anaesthesia start and in-room up to the end, or start not before end)"
+H12,SPEC_ORD2,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,"specification window not defined (m_windows: no valid reading at or after the later of anaesthesia start and in-room up to the end, or start not before end)"
+H12,SPEC_CF15,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,"specification window not defined (m_windows: no valid reading at or after the later of anaesthesia start and in-room up to the end, or start not before end)"
+H13,ENG,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,engine window not defined (m_tm)
+H13,SPEC,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,specification window not defined (m_windows: lower bound or end missing)
+H13,SPEC_ORD2,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,specification window not defined (m_windows: lower bound or end missing)
+H13,SPEC_CF15,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,specification window not defined (m_windows: lower bound or end missing)
+H14,ENG,FALSE,30.00,15.00,15.00,0.00,FALSE,TRUE,not_flagged,flagged,bp_metrics (carry 15; source cuff); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H14,SPEC,FALSE,30.00,15.00,15.00,0.00,FALSE,TRUE,not_flagged,flagged,""
+H14,SPEC_ORD2,FALSE,30.00,15.00,15.00,0.00,FALSE,TRUE,not_flagged,flagged,""
+H14,SPEC_CF15,FALSE,30.00,15.00,15.00,0.00,FALSE,TRUE,not_flagged,flagged,""
+H15,ENG,FALSE,30.00,5.00,25.00,0.00,FALSE,FALSE,not_flagged,not_flagged,bp_metrics (carry 15; source cuff); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+H15,SPEC,FALSE,30.00,5.00,15.00,10.00,FALSE,FALSE,not_flagged,indeterminate,""
+H15,SPEC_ORD2,FALSE,30.00,5.00,15.00,10.00,FALSE,FALSE,not_flagged,indeterminate,""
+H15,SPEC_CF15,FALSE,30.00,5.00,25.00,0.00,FALSE,FALSE,not_flagged,not_flagged,""
+H15,SPEC_G2,FALSE,30.00,10.00,15.00,5.00,FALSE,FALSE,not_flagged,indeterminate,""
+V01,ENG,FALSE,29.00,15.00,13.00,1.00,FALSE,TRUE,indeterminate,flagged,bp_metrics (carry 15; source cuff); U_min derived as W - monitored_min; NH_min = monitored_min - min_below
+V01,SPEC,FALSE,30.00,10.00,20.00,0.00,FALSE,FALSE,not_flagged,not_flagged,""
+V01,SPEC_ORD2,FALSE,30.00,10.00,20.00,0.00,FALSE,FALSE,not_flagged,not_flagged,""

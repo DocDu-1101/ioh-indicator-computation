@@ -1,0 +1,2928 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Supplementary protocol v3.0 (registration copy)</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+</style>
+  <style type="text/css">body { font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif; font-size: 10.5pt; line-height: 1.4; max-width: 100%; }table { border-collapse: collapse; font-size: 8.5pt; } th, td { border: 1px solid #999; padding: 2px 4px; vertical-align: top; }pre, code { font-family: Consolas, 'Microsoft YaHei', monospace; font-size: 7.5pt; white-space: pre-wrap; word-break: break-all; }div.sourceCode { overflow: visible !important; } pre > code.sourceCode, pre.sourceCode { white-space: pre-wrap !important; word-break: break-all; }h1 { page-break-before: always; } h1:first-of-type { page-break-before: avoid; }tr, th, td { page-break-inside: avoid; break-inside: avoid; } thead { display: table-header-group; }@page { size: A4; margin: 16mm 14mm 18mm 14mm; @bottom-center { content: "Page " counter(page) " of " counter(pages); font-family: "Segoe UI", sans-serif; font-size: 8.5pt; color: #555; } }</style>
+</head>
+<body>
+<h1 id="supplementary-protocol-v3.0-registration-copy">Supplementary
+protocol v3.0 (registration copy)</h1>
+<p><strong>Title.</strong> Measurement robustness of the 15-minute
+intraoperative hypotension indicator and its association with
+postoperative outcomes: recomputation under the published specification,
+reclassification, and confirmation in independent patients
+(supplementary protocol v3.0 to osf.io/4dp58 and osf.io/dujma).</p>
+<h2 id="background">1. Background</h2>
+<p><strong>The measure.</strong> Current quality measures for
+intraoperative hypotension count the cumulative time with mean arterial
+pressure (MAP) below 65 mmHg and flag cases at about 15 minutes. MPOG
+BP-03 flags cases with more than 15 minutes; the ePreop31 measure, which
+is eligible for the US Merit-based Incentive Payment System (MIPS),
+counts 15 minutes or more in its 2026 specification. BP-03 applies to
+adult anaesthetics without an exclusion for emergency cases. Its public
+page lists no exclusions, but its revision history records exclusions
+concerning obstetric anaesthesia, valid measure duration and a
+preoperative baseline mean blood pressure (with the first in-room value
+as backup); these are not publicly defined. A risk-adjusted measure for
+comparing clinicians has been developed and evaluated separately
+(Christensen et al., Anesth Analg 2021). This protocol concerns the
+case-level indicator: whether it depends on how blood pressure is
+recorded and computed, and how it relates to outcomes. With minute-level
+data the two boundaries differ: 13 of the 730 R0 patients had exactly 15
+minutes.</p>
+<p><strong>Related work.</strong></p>
+<ul>
+<li>In 419 open abdominal operations, downsampling continuous arterial
+pressure to one value every 15 seconds overestimated the number of
+hypotensive events, cumulative hypotension time and area under the
+threshold (relative bias 27.0%, 30.0% and 10.8%; Jacobsson et al., IEEE
+J Transl Eng Health Med 2026). That study did not examine a
+quality-measure classification or outcomes.</li>
+<li>Recording frequency differs between public anaesthesia databases
+(Huber et al., Anesth Analg 2025), and cuff inaccuracy can misclassify
+intraoperative blood pressure (Kim et al., Hypertension 2025).</li>
+<li>We found no study that recomputed the case-level 15-minute indicator
+under its published specification, traced which rules change the
+classification, or linked reclassification to outcomes.</li>
+<li>Full references are listed after §9.</li>
+</ul>
+<p><strong>What is already known.</strong> The investigators know the
+results of the following analyses, all in the MOVER gastrointestinal
+cancer cohort (R0, n = 730) unless stated otherwise:</p>
+<ul>
+<li>the primary analysis (R0), specified in a protocol committed to a
+local git repository before the exposure–outcome association was
+examined; it was not publicly registered;</li>
+<li>two registered supplementary plans, v1.1 (osf.io/4dp58) and v2.0
+(osf.io/dujma), which also used VitalDB (Seoul National University
+Hospital);</li>
+<li>post hoc analyses U23, U24, U24b, U24c and U26 (git tags u23-real-r1
+to u26-real-r1);</li>
+<li>a power simulation for this protocol with simulated outcomes only
+(U27, tags u27-power-r1 and u27-power-r2);</li>
+<li>feasibility checks and an exploratory screening of time of day
+against postoperative outcomes in other adult MOVER operations (N1–N5,
+kept in a separate repository). None computed any hypotension or
+vasopressor measure.
+<ul>
+<li>N1 and N2 (20 October 2026, before population C was defined)
+tabulated overall outcome totals, missing-data proportions and
+monitoring coverage (cuff and arterial MAP coverage and reading
+intervals) in all adult operations, in emergency abdominal cohorts and
+in all non-elective operations. Nothing was broken down by time of
+day.</li>
+<li>N3 classified urgency and tabulated case numbers by time of day; it
+read no outcomes.</li>
+<li>In N4 and N5, outcomes were read by time of day in a random half of
+patients; one signal was then tested in the other, sealed half and was
+not confirmed. This screening excluded R0, C0 and the r1 definition of
+population C.</li>
+</ul></li>
+</ul>
+<p><strong>Findings that motivate this protocol</strong> (each labelled
+with its status)</p>
+<ol type="1">
+<li><strong>Primary analysis.</strong> Cumulative minutes with MAP &lt;
+65 mmHg were associated with prolonged postoperative stay or in-hospital
+death (spline overall P = 0.004; linear OR per 10 minutes 1.10, 95% CI
+1.04–1.17).</li>
+<li><strong>Harder outcomes.</strong>
+<ul>
+<li>Non-home discharge was a pre-specified secondary outcome of the
+local R0 protocol: OR 1.11 (1.05–1.18) in the pre-specified reduced
+model, and 1.12 (1.05–1.20) post hoc in the full model including case
+duration (R0 classification).</li>
+<li>Return to the operating room for a surgical procedure was examined
+post hoc (U24b): Firth OR 1.14 (1.04–1.23); 29 events.</li>
+</ul></li>
+<li><strong>Post hoc, exploratory.</strong> No clear threshold was
+identified: a three-segment model fitted worse than a straight
+line.</li>
+<li><strong>Post hoc.</strong> An indicator of ≥15 minutes fitted the
+primary outcome worse than linear minutes (ΔAIC +10.6) and added no
+information beyond them. Conversely, linear minutes added information
+beyond the indicator (OR per 10 minutes 1.12, 1.04–1.20;
+likelihood-ratio χ² 11.2). Better fit of a continuous summary shows that
+it retains more information about outcome risk. It does not by itself
+show that a threshold indicator is unsuitable as a quality measure; that
+also depends on feasibility, discrimination between providers and
+case-mix adjustment.</li>
+<li><strong>Processing, engine-based.</strong>
+<ul>
+<li>In the registered Module A (MOVER arterial-line population, n = 320;
+VitalDB arterial population, n = 745), five-minute median processing
+left the per-10-minute OR essentially unchanged (ratio 0.995 and 0.997),
+whereas about 7–8% of patients changed side of a 15-minute cut-off.</li>
+<li>Post hoc, in the MOVER arterial-line population, the proportion with
+≥15 minutes fell from 55.6% to 49.7% (−5.9 percentage points; −9.4 to
+−5.9 across window starts).</li>
+</ul></li>
+</ol>
+<p><strong>Why a new protocol.</strong></p>
+<ol type="1">
+<li>Findings 2 (return to the operating room), 3 and 4 were generated
+after the data were examined, and finding 1 comes from a protocol that
+was not publicly registered. All require confirmation in independent
+patients (Module C1).
+<ul>
+<li>Population C is drawn from the same database and institution as R0,
+without shared patients. This is a confirmation in independent patients,
+not an external validation.</li>
+<li>It extends the question from gastrointestinal cancer surgery to
+major abdominopelvic surgery.</li>
+</ul></li>
+<li>All earlier analyses used our own exposure engine rather than the
+published measure specification (Module M).</li>
+<li>No analysis has asked whether the patients whose classification
+depends on the rules differ in outcome risk (Module L).</li>
+<li>Whether the measurement findings reproduce in a second database with
+a different recording system is examined in VitalDB (Modules M and
+L).</li>
+</ol>
+<h2 id="data-and-populations">2. Data and populations</h2>
+<p>MOVER EPIC (UC Irvine): dates are shifted per patient. VitalDB:
+PhysioNet version 1.0.0, as in v1.1 and v2.0.</p>
+<h3 id="population-c-mover-modules-c1-m-and-l">Population C (MOVER;
+Modules C1, M and L)</h3>
+<ul>
+<li><strong>Who.</strong> Adults undergoing inpatient major
+abdominopelvic resection, first eligible operation per patient. Patients
+in R0 are excluded by MRN, so the two cohorts share no patients.</li>
+<li><strong>Procedures</strong> (Appendix A):
+<ul>
+<li>gastrointestinal: R0 procedure rules without the cancer
+criterion;</li>
+<li>urological: cystectomy, nephrectomy (excluding donor nephrectomy),
+nephroureterectomy, radical or robot-assisted prostatectomy (excluding
+transurethral, simple and suprapubic or retropubic subtotal
+prostatectomy);</li>
+<li>gynaecological: abdominal or radical hysterectomy, exenteration,
+cytoreductive surgery;</li>
+<li>HIPEC.</li>
+</ul></li>
+<li><strong>Exclusions:</strong>
+<ul>
+<li>bariatric, transplant and donor operations;</li>
+<li>outpatient surgery;</li>
+<li>inadequate intraoperative blood-pressure data (R0 rule);</li>
+<li>dialysis or end-stage kidney disease.</li>
+</ul></li>
+<li><strong>Size.</strong> n = 1,690 (revision r3; 1,691 in r2 before
+removal of one subtotal prostatectomy).
+<ul>
+<li>Exposure and covariates were computed blind to outcomes (tags
+c0b-exposure-r1, c0b-exposure-r2 and c0b-exposure-r3).</li>
+<li>Any malignancy was recorded in 830 patients (49.1%).</li>
+</ul></li>
+<li><strong>Earlier outcome information involving these
+patients.</strong>
+<ul>
+<li><strong>U24b totals.</strong> 1,408 of the 1,690 index operations
+were among the 1,966 operations whose aggregate outcome totals were
+tabulated, without any exposure, in the U24b feasibility check (§9).
+Counting patients whose other operation was in that set, 1,421 of the
+1,690 patients were included. None of the 79 prostatectomies was
+included, because that check did not search for prostatectomy.</li>
+<li><strong>N1 and N2 totals.</strong> Overall outcome totals were
+tabulated without any exposure or time-of-day breakdown in the N1
+emergency abdominal cohorts and the N2 non-elective population (§1).
+<ul>
+<li>No index operation of population C was in an N1 cohort. 44 patients
+had another operation in the name-based bowel-obstruction cohort; the
+other N1 cohorts each contained fewer than 11 patients.</li>
+<li>119 patients had an operation in the N2 non-elective population, and
+for 48 of them this was the index operation.</li>
+</ul></li>
+<li><strong>Time-of-day screening.</strong> Revision r2 added 34
+patients, of whom 33 remain in r3 (15 in the N4 exploration half and 18
+in the sealed half). They had been included in the N4/N5 screening,
+because that screening excluded only the r1 population.
+<ul>
+<li>Their outcomes contributed only to aggregated comparisons by time of
+day across more than 45,000 operations.</li>
+<li>They were never linked to any hypotension measure.</li>
+<li>They are retained. A sensitivity analysis excluding them is
+pre-specified (secondary analysis 7).</li>
+</ul></li>
+<li>Apart from these aggregate uses, no outcome of any patient in
+population C has been examined. Before registration, outcomes are also
+read into memory in the masked runs of §7, in which they are permuted
+across patients, nothing is displayed, and the output is deleted
+unopened.</li>
+</ul></li>
+</ul>
+<h3 id="r0-mover-modules-m-and-l-post-hoc-for-l">R0 (MOVER; Modules M
+and L, post hoc for L)</h3>
+<p>The R0 cohort (n = 730) as analysed. Its outcomes are known; Module L
+analyses in R0 are therefore post hoc and exploratory.</p>
+<h3 id="vitaldb-modules-m-and-l-post-hoc-for-l">VitalDB (Modules M and
+L, post hoc for L)</h3>
+<ul>
+<li><strong>Who.</strong> The v1.1 primary population (colorectal,
+gastric and pancreatic resections; n = 1,363; 1,326 with complete
+covariates) and its arterial population used in Module A (n = 745; 738
+with complete covariates). Module M uses all cases; the adjusted models
+of Module L use complete cases.</li>
+<li><strong>Reference rule.</strong> The engine counterpart in VitalDB
+is the v1.1 VitalDB exposure. It applies the same code and rules as in
+MOVER over the anaesthesia window (anaesthesia start to end), to a
+per-minute series in which each minute takes the median of the valid
+values in that minute.</li>
+<li><strong>Data used.</strong> Module M uses exposure data only. In
+Module L, only the v1.1 primary outcome is available (prolonged stay
+above VitalDB’s own procedure-specific 75th percentile, or in-hospital
+death); it is already known, so Module L in VitalDB is post hoc and
+exploratory.</li>
+<li><strong>Window and source fields</strong> (feasibility check U27b,
+exposure data only):
+<ul>
+<li>VitalDB has no patient-in-room or patient-out-of-room field.
+Recording start and end (casestart, caseend), anaesthesia start and end,
+and operation start and end are recorded for all 1,363 cases.
+Anaesthesia start preceded recording start in 95.5% of cases (median
+11.9 minutes earlier).</li>
+<li>Arterial MAP was present in 749 cases (55.0%) and cuff MAP in 1,263
+(92.7%). Among the 745 arterial cases, 645 (86.6%) also had cuff MAP,
+and 582 had at least one minute with both (median 5 such minutes, IQR
+4–8).</li>
+<li>The median interval between cuff readings was 2.5 minutes. VitalDB
+holds the last cuff value between measurements, and our extraction kept
+a cuff value only when it changed. Identical consecutive measurements
+therefore merge (about 6% of measurements in an earlier check), so under
+a 5-minute carry-forward both uncovered time and counted cuff minutes
+are biased in VitalDB. Cuff-based VitalDB results are read with this
+caveat, and the main VitalDB comparisons are in arterial-line
+cases.</li>
+</ul></li>
+</ul>
+<h3 id="arterial-line-cases-one-definition-throughout">Arterial-line
+cases (one definition throughout)</h3>
+<p>An arterial-line case meets the engine’s condition for using the
+invasive source: at least 10 arterial flowsheet records within the
+window that yield a MAP of 20–200 mmHg, counted before records with the
+same timestamp are combined, so that a mean-pressure record and a
+systolic/diastolic record at the same time count as two. Counting
+distinct timestamps instead gives the same 320 R0 cases.</p>
+<ul>
+<li>R0: 320 patients, the Module A population.</li>
+<li>Population C: 534 patients (31.6%; C0b r3 report and U27b).</li>
+<li>VitalDB: the Module A arterial population (n = 745): cases of the
+primary population with at least 10 arterial per-minute values within
+the anaesthesia window. The primary population itself required at least
+10 per-minute values of the selected source and monitoring for at least
+50% of the anaesthesia time.</li>
+</ul>
+<p>At least one invasive reading was present in 321 of the 730 R0
+patients (44.0%). In R0 the two counts differ by one patient; in
+population C they coincide.</p>
+<h2 id="exposure-and-measures">3. Exposure and measures</h2>
+<h3 id="exposure-engine-c1-and-the-reference-rule-in-m-and-l">Exposure
+engine (C1 and the reference rule in M and L)</h3>
+<p>Cumulative minutes with MAP &lt; 65 mmHg within the operating-room
+window (falling back to anaesthesia start and end when operating-room
+times are missing), computed with the R0 engine, frozen at tag
+c0b-exposure-r3. The engine applies artefact rules and chooses one
+source for the whole case: the invasive source when the condition in §2
+is met, otherwise the cuff. Readings with the same timestamp are
+combined into one value: the directly recorded MAP is used when present,
+and the median is taken. Each value is carried forward from its
+timestamp until the earliest of the next reading, 15 minutes later, or
+the window end. Time in a gap beyond 15 minutes is not counted in any
+category, and readings before the window start are not carried into it.
+From this the analyses derive:</p>
+<ul>
+<li>the indicator of 15 minutes or more (ePreop31 boundary), used in
+CH2;</li>
+<li>the indicator of more than 15 minutes (BP-03 boundary), used in the
+descriptive comparison and as the reference rule in Module L.</li>
+</ul>
+<h3 id="published-bp-03-specification-m-l">Published BP-03 specification
+(M, L)</h3>
+<p>The measure is re-implemented from the public MPOG specification,
+accessed 2026-10-21:</p>
+<ul>
+<li><strong>Window.</strong> It starts at the first valid reading of
+either source (after artefact removal) at or after the latest of
+anaesthesia start and patient in room; data-capture start is not
+available in MOVER. It ends at patient out of room, falling back to
+anaesthesia end if that time is missing. The specification states “first
+BP reading after”; ties at the boundary are common because most MOVER
+timestamps fall on whole minutes, and “at or after” is used.</li>
+<li><strong>Values.</strong> Artefact values are removed using the R0
+artefact rules; MPOG’s own artefact phenotype is not public in
+full.</li>
+<li><strong>Overlap.</strong> When invasive and non-invasive MAP are
+both present, the higher value is used.</li>
+<li><strong>Gaps.</strong> The last MAP is carried forward for at most 5
+minutes across a gap.</li>
+<li><strong>Classification.</strong> A case fails if cumulative minutes
+below 65 mmHg exceed 15. A boundary of 15 minutes or more is a
+sensitivity analysis.</li>
+</ul>
+<p>The specification does not state the order in which the overlap and
+gap rules are applied. The order used here is fixed in the processing
+algorithm in §5.</p>
+<p>The re-implementation is labelled “approximation of the published
+specification”.</p>
+<p>In VitalDB, which has no patient-in-room or out-of-room field, the
+window follows the specification’s fallback order with the fields
+available:</p>
+<ul>
+<li>it starts at the first valid reading of either source at or after
+the later of anaesthesia start and recording start (data-capture
+start);</li>
+<li>it ends at recording end (data-capture end).</li>
+</ul>
+<p>This is a further approximation and is stated as such. The VitalDB
+engine counterpart keeps the v1.1 anaesthesia window.</p>
+<p><strong>Feasibility in MOVER (exposure data only,
+2026-10-21).</strong></p>
+<ul>
+<li>Anaesthesia start, patient in room and patient out of room are
+recorded for more than 98.5% of R0 and more than 99.3% of the r2
+population (n = 1,691).</li>
+<li>Among cases with any invasive MAP, both sources were recorded in the
+same minute at least once in 96.6% of R0 and more than 97.9% of r2
+cases, with a median of 18 (R0) and 17 (r2) such minutes per case.</li>
+<li>These figures count recorded minutes only. With carry-forward, a
+cuff value is available in most minutes, so the effect of the
+higher-value rule depends on the order of operations (§5).</li>
+</ul>
+<h2 id="module-c1-confirmation-of-outcome-validity-population-c">4.
+Module C1 — confirmation of outcome validity (population C)</h2>
+<h3 id="outcomes">Outcomes</h3>
+<ul>
+<li><strong>O1. Prolonged postoperative stay or in-hospital
+death.</strong>
+<ul>
+<li><p>Prolonged stay means postoperative stay above the 75th percentile
+of its procedure group, computed within population C. This is analogous
+to R0, which used procedure-type-specific 75th percentiles.</p></li>
+<li><p>Postoperative stay runs from leaving the operating room to
+discharge.</p></li>
+<li><p>In-hospital death counts as an event.</p></li>
+<li><p>As in the R0 code:</p>
+<ul>
+<li>the stay is missing if the discharge time is missing or earlier than
+leaving the operating room;</li>
+<li>the 75th percentile uses R’s default quantile algorithm (type 7)
+among patients with a computable stay, including those who died.</li>
+</ul></li>
+<li><p>R0 had no patient with an uncomputable stay. In population C, a
+patient with an uncomputable stay who died in hospital counts as an
+event; other such patients are excluded from O1. Both groups are counted
+and reported.</p></li>
+<li><p>The eight procedure groups are fixed before outcomes are read (r3
+counts, total 1,690):</p>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>n</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>colorectal</td>
+<td>413</td>
+</tr>
+<tr>
+<td>upper gastrointestinal</td>
+<td>45</td>
+</tr>
+<tr>
+<td>hepatopancreatobiliary</td>
+<td>119</td>
+</tr>
+<tr>
+<td>cystectomy</td>
+<td>57</td>
+</tr>
+<tr>
+<td>nephrectomy or nephroureterectomy</td>
+<td>341</td>
+</tr>
+<tr>
+<td>prostatectomy</td>
+<td>79</td>
+</tr>
+<tr>
+<td>hysterectomy</td>
+<td>413</td>
+</tr>
+<tr>
+<td>exenteration, cytoreduction or HIPEC</td>
+<td>223</td>
+</tr>
+</tbody>
+</table></li>
+<li><p>Hepatobiliary resections are combined with pancreatic resections
+because they are too few to stand alone (24 cases in r2).</p></li>
+</ul></li>
+<li><strong>O2. Non-home discharge among survivors.</strong> Disposition
+not beginning with “Home”. This is the R0 pre-specified classification,
+under which discharge to hospice at home is non-home. As in the R0 code,
+patients with a missing disposition and patients who died are excluded
+from the denominator. Missing dispositions are counted and
+reported.</li>
+<li><strong>O3. Return to the operating room for a surgical procedure
+during the index admission.</strong>
+<ul>
+<li>A further procedure record for the same patient after leaving the
+operating room and before discharge.</li>
+<li>Excluded: minor procedures (as in the U24 sensitivity definition),
+and interventional radiology, endoscopic, drain-insertion and other
+non-operative procedures.</li>
+<li>This is the U24b H2c definition; the excluded names are listed in
+Appendix B.</li>
+<li>The name rules were derived in gastrointestinal surgery and are
+applied mechanically to all procedure names, including urological and
+gynaecological ones. No outcome-based review of names is made before
+registration. Any later clinical review of the name rules is reported as
+a sensitivity analysis and does not change this definition. MOVER is
+de-identified and provides no medical records, so O3 cannot be validated
+by chart review; any such review is described as a plausibility review
+of procedure names.</li>
+<li>If the discharge time is missing or earlier than leaving the
+operating room, O3 is missing and the patient is excluded from O3; such
+patients are counted and reported. (R0 had none.)</li>
+</ul></li>
+<li><strong>O4. Composite.</strong> In-hospital death, O3 or O2.
+<ul>
+<li>O4 is an event if any component is an event, and a non-event only if
+every component is a known non-event. Otherwise it is missing, and the
+patient is excluded from O4 and counted.</li>
+<li>Acute kidney injury is not included, because creatinine is measured
+in a minority of patients and unmeasured cases cannot be treated as
+event-free.</li>
+<li>O4 differs from the R0 composite (U24 H4), which used any further
+procedure and an AKI component. Its R0 counterpart is U26 H4c (post
+hoc).</li>
+</ul></li>
+</ul>
+<h3 id="covariates">Covariates</h3>
+<p>Covariate sets contain covariates only; each model adds its exposure
+term(s).</p>
+<ul>
+<li><strong>Full covariate set</strong> (19 df):
+<ul>
+<li>age (linear); sex; ASA class (1–2, 3, 4–5; 2 df);</li>
+<li>procedure group (eight groups; 7 df); approach (open vs minimally
+invasive); log case duration;</li>
+<li>hypertension; diabetes; chronic kidney disease; anaemia; any
+malignancy;</li>
+<li>non-elective status (C0b definition; Appendix A).</li>
+</ul></li>
+<li><strong>Core covariate set</strong> (8 df):
+<ul>
+<li>age (linear); ASA class (2 df); log case duration; approach;</li>
+<li>procedure in four broad groups (3 df): gastrointestinal (colorectal,
+upper gastrointestinal, hepatopancreatobiliary; 577); urological
+(cystectomy, nephrectomy or nephroureterectomy, prostatectomy; 477);
+hysterectomy (413); exenteration, cytoreduction or HIPEC (223).</li>
+</ul></li>
+<li>A model with linear exposure therefore has 20 df with the full set
+and 9 df with the core set. “Full set” and “core set” below refer to
+these covariate sets.</li>
+<li>Case duration is kept in every set. It reflects both the opportunity
+for hypotension to accumulate and surgical complexity, and dropping it
+would make the estimates not comparable with R0.</li>
+</ul>
+<p><strong>Any malignancy.</strong> This is defined from diagnoses of
+the index visit or any diagnosis record of the patient:</p>
+<ul>
+<li>ICD-9 140–208, ICD-10 C00–C96, or a diagnosis name containing
+malignant, carcinoma, cancer, sarcoma, lymphoma, leukemia, myeloma,
+melanoma or neoplasm debulking;</li>
+<li>names containing history of, family history, benign, in situ,
+uncertain, screening, hypertens or increased cancer syndrome are
+excluded.</li>
+<li>The 40 most frequent names were reviewed (Appendix A). The
+definition is broader than R0’s gastrointestinal-cancer criterion, which
+fewer than 4% of population C meet.</li>
+</ul>
+<p>Under these coding rules the analysis matrix of population C has no
+missing values: comorbidities and malignancy are coded as absent when no
+qualifying diagnosis is recorded. Unrecorded conditions are therefore
+classified as absent, which may misclassify some patients.</p>
+<h3 id="confirmatory-hypotheses">Confirmatory hypotheses</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>Outcome</th>
+<th>Null hypothesis</th>
+<th>Model and test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CH1</strong></td>
+<td>O1</td>
+<td>OR per 10 minutes = 1</td>
+<td>Logistic regression: linear minutes + full set; Wald test and Wald
+CI</td>
+</tr>
+<tr>
+<td><strong>CH2</strong></td>
+<td>O1</td>
+<td>Given the ≥15-minute indicator, linear minutes add nothing
+(coefficient = 0)</td>
+<td>Likelihood-ratio test (1 df) of model b (indicator + linear minutes
++ full set) against model a (indicator + full set, no minutes term);
+Wald CI for the minutes coefficient</td>
+</tr>
+<tr>
+<td><strong>CH3a</strong></td>
+<td>O2</td>
+<td>OR per 10 minutes = 1</td>
+<td>Logistic regression, adjustment set chosen by the event rule; Wald
+test and Wald CI</td>
+</tr>
+<tr>
+<td><strong>CH3b</strong></td>
+<td>O3</td>
+<td>OR per 10 minutes = 1</td>
+<td>Firth logistic regression, adjustment set chosen by the event rule;
+penalised likelihood-ratio test and profile-likelihood CI</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>After a Firth fallback</strong> (below), the test is the
+penalised likelihood-ratio test and the CI is the profile-likelihood
+CI.</li>
+<li><strong>Two-sided tests, directional confirmation.</strong> All
+tests are two-sided. A hypothesis is confirmed only if the procedure
+below rejects it and the estimate lies in the direction seen in R0 (OR
+&gt; 1; for CH2, a positive coefficient for minutes). Each confirmation
+is therefore at most a one-sided 0.025-level decision.</li>
+<li><strong>Scope of CH2.</strong> CH2 asks only whether, once it is
+known whether a patient reached 15 minutes, the number of minutes still
+adds information about the outcome. It does not show that risk rises
+monotonically, that no biological threshold exists, or that a 15-minute
+quality indicator is invalid.</li>
+</ul>
+<p><strong>Multiplicity: CH1 as gatekeeper, then Holm.</strong></p>
+<ol type="1">
+<li>CH1 is tested at α = 0.05. If CH1 is not confirmed, CH2, CH3a and
+CH3b are not tested; their estimates are reported as descriptive.</li>
+<li>If CH1 is confirmed, the hypotheses among CH2, CH3a and CH3b that
+are not skipped (below) are tested with Holm’s procedure at a total α of
+0.05:
+<ul>
+<li>Order the k P values from smallest to largest.</li>
+<li>Reject the j-th while P(j) &lt; 0.05 / (k − j + 1).</li>
+<li>Stop at the first non-rejection; the remaining hypotheses are not
+rejected.</li>
+<li>A rejected hypothesis whose estimate is in the wrong direction is
+not confirmed, but the procedure continues.</li>
+<li>A hypothesis whose model fails (below) enters with P = 1.</li>
+</ul></li>
+<li><strong>Familywise error.</strong> CH1 is tested at full α, and the
+second family is entered only if it is rejected; Holm controls the
+familywise error within that family under any dependence. Together the
+two steps control the familywise error rate for the point null
+hypotheses at 0.05. A false confirmation of a positive association when
+the true association is negative would also require a directional error;
+for Holm this is guaranteed to be controlled only under independence
+(Shaffer 1980). U27 included no scenario with a negative association,
+and one is added to the pre-freeze tests (§7).</li>
+<li><strong>Choice of this procedure.</strong> It was chosen before
+registration in a simulation with simulated outcomes only (U27), and the
+choice was confirmed when the simulation was re-run with the registered
+procedure grouping (U27 r2; §9). The figures below are from U27 r2.
+<ul>
+<li>The selection rule was committed before any simulation result was
+seen (commit a2f7b19). A later commit before the formal run changed only
+result saving and the run driver (264665e). U27 r2 changed only the
+grouping and was committed before it was run (tag
+u27-power-r2-plan).</li>
+<li>Seven procedures were compared: the six fixed sequences with CH1
+first, and this one.</li>
+<li>A procedure was eligible if its probability of falsely confirming at
+least one true-null hypothesis was at most 0.05 + 2 Monte Carlo standard
+errors (0.0638) in each of five null, partial-null and step-only
+scenarios. All seven were eligible (largest value per procedure
+0.030–0.041).</li>
+<li>The eligible procedure with the largest expected number of confirmed
+hypotheses in the primary planning scenario was chosen: 2.51, against
+2.21–2.30 for the fixed sequences.</li>
+<li>The procedure is fixed here and cannot change once real outcomes are
+analysed.</li>
+</ul></li>
+</ol>
+<p><strong>Pre-specified model comparison (descriptive, outside the
+testing procedure).</strong></p>
+<ul>
+<li>AIC(indicator) − AIC(linear) for O1, with a difference ≥ 2 read as
+distinguishable.</li>
+<li>Its bootstrap distribution (2,000 resamples).</li>
+<li>The same comparison with the &gt;15-minute (BP-03) indicator.</li>
+</ul>
+<h3 id="adjustment-sets-sparse-outcomes-and-the-event-count">Adjustment
+sets, sparse outcomes and the event count</h3>
+<ul>
+<li><strong>Frozen in advance.</strong> The adjustment sets, the
+four-group mapping, the event thresholds and the skip rule are frozen
+with the code before any outcome of population C is counted, apart from
+the masked runs of §7, whose counts are computed on permuted outcomes
+and not displayed.</li>
+<li><strong>Event count.</strong>
+<ul>
+<li>This step reads real outcomes and is recorded separately.</li>
+<li>The first step of the frozen pipeline outputs only the marginal
+totals of O1–O4 in population C, with no exposure or covariate, to a
+dated log. The log is committed (tag c1-eventcount-r1) before any model
+is fitted.</li>
+<li>The adjustment sets are then selected automatically.</li>
+</ul></li>
+<li><strong>O1</strong> uses the full set.</li>
+<li><strong>O2, O3 and O4</strong> (O4 is secondary):
+<ul>
+<li>at least 200 events (10 per df of the 20-df full model): full
+set;</li>
+<li>45 to 199 events: core set;</li>
+<li>fewer than 45 events (fewer than 5 per df of the 9-df core model):
+the hypothesis is <strong>skipped</strong>. It is removed from the Holm
+family before testing, and its estimate is reported as exploratory, from
+Firth regression with the core set.</li>
+</ul></li>
+<li><strong>Skipping and the choice of adjustment set.</strong> Both
+depend only on outcome totals, read before any exposure–outcome model is
+fitted. Under the null hypothesis the total carries approximately no
+information about the exposure coefficient, so each test is expected to
+remain approximately level α conditional on it. This is an approximate
+argument, not a guarantee. Holm’s procedure controls the familywise
+error rate for the tests it is given; it does not by itself cover the
+data-dependent choice of models. The whole procedure (choice of
+adjustment set, skipping, Firth fallback and Holm) was checked
+empirically in U27, under the simulated scenarios only (§4, Power).</li>
+<li><strong>Planning note.</strong>
+<ul>
+<li>During an earlier feasibility check, marginal totals were seen for
+an earlier, overlapping definition of population C (1,966 operations;
+§9): 104 non-home discharges among survivors (5.3%) and 68 returns to
+the operating room (3.5%).</li>
+<li>That definition also included bariatric and donor operations and
+cases without intraoperative MAP, so the non-home proportion in
+population C may be higher.</li>
+<li>At these proportions, about 90 and 58 events are expected. Both O2
+and O3 would use the core set. In U27, O3 was skipped in 3.0% of
+replicates, and in 18.5% at 0.75 times the R0 rate.</li>
+</ul></li>
+<li><strong>Model failure.</strong>
+<ul>
+<li><strong>Logistic models</strong> (O1, O2, O4). A model fails if it
+does not converge, or does not pass the v2.0 stability check: after a
+fit that converges, the model is refitted from the converged estimates
+with a stricter tolerance, and the fit fails if the exposure coefficient
+changes by more than 1e-6 in relative terms. A failed model is refitted
+with Firth regression on the same adjustment set.</li>
+<li><strong>CH2.</strong> If model a or model b fails, model b is
+refitted with Firth regression. The P value is the penalised
+likelihood-ratio test of model b against model b with the minutes
+coefficient fixed at 0, so both use the same penalty. Separately fitted
+Firth models a and b are not compared, because their penalties
+differ.</li>
+<li><strong>Firth models.</strong> A Firth model fails if logistf’s own
+convergence criteria are not met, if the constrained model used for the
+P value reaches its iteration limit, or if the fit returns an error. The
+hypothesis then enters the testing procedure with P = 1, and it is
+reported as tested and not confirmed.</li>
+<li>All failures are reported.</li>
+</ul></li>
+<li>Firth regression handles separation but does not add information, so
+it does not relax these rules.</li>
+<li>Model degrees of freedom and events are reported for every
+model.</li>
+</ul>
+<h3 id="interpretation-of-each-hypothesis-fixed-in-advance">Interpretation
+of each hypothesis (fixed in advance)</h3>
+<p>Three items are recorded separately for each hypothesis.</p>
+<ol type="1">
+<li><strong>Directional confirmation.</strong> One of four states:
+<ul>
+<li>confirmed;</li>
+<li>not confirmed;</li>
+<li>skipped (too few events);</li>
+<li>not tested (CH1 not confirmed).</li>
+</ul></li>
+<li><strong>Compatibility of the effect size with R0.</strong>
+<ul>
+<li>Measure: the ratio OR_C / OR_R0, with a 95% CI from the two standard
+errors of the log ORs combined, SE = √(SE_C² + SE_R0²); the cohorts are
+independent.</li>
+<li>Compatible if the CI includes 1; otherwise smaller or larger than
+R0.</li>
+<li>The R0 value is taken from the R0 model that corresponds to the
+adjustment set used in population C (table below).</li>
+<li>For Firth models, the SE is the Wald-type SE from the penalised
+information matrix, in both cohorts. If a model in population C falls
+back to Firth and the R0 reference in the table is not a Firth estimate,
+the corresponding R0 model is refitted with Firth (post hoc) for this
+ratio.</li>
+<li>Two limits apply. This comparison has low power, so “compatible”
+does not mean equivalent. And the R0 estimates for CH2, O2 and O3 were
+selected after the data were examined and may be inflated.</li>
+</ul></li>
+<li><strong>Estimate.</strong> Reported with its CI whether or not it
+was tested, labelled descriptive when not tested.</li>
+</ol>
+<p><strong>R0 reference values</strong> (fixed here; R0 outcomes are
+already known; U26):</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Hypothesis</th>
+<th>Set used in population C</th>
+<th>R0 OR per 10 minutes (95% CI)</th>
+<th>SE of log OR</th>
+<th>R0 source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CH1 (O1)</td>
+<td>full</td>
+<td>1.10 (1.04–1.17)</td>
+<td>0.0289</td>
+<td>primary analysis, linear full model</td>
+</tr>
+<tr>
+<td>CH2 (O1)</td>
+<td>full</td>
+<td>1.12 (1.04–1.20)</td>
+<td>0.0344</td>
+<td>U26 item 5 (= Supplementary Table S21a model 4; post hoc)</td>
+</tr>
+<tr>
+<td>CH3a (O2)</td>
+<td>full</td>
+<td>1.12 (1.05–1.20)</td>
+<td>0.0344</td>
+<td>U24 H3, R0 classification, full model (post hoc)</td>
+</tr>
+<tr>
+<td>CH3a (O2)</td>
+<td>core</td>
+<td>1.08 (1.02–1.15)</td>
+<td>0.0315</td>
+<td>U26 item 6, core-set analogue (post hoc)</td>
+</tr>
+<tr>
+<td>CH3b (O3)</td>
+<td>full</td>
+<td>1.14 (1.04–1.23)</td>
+<td>0.0401</td>
+<td>U24b H2c, Firth (exploratory)</td>
+</tr>
+<tr>
+<td>CH3b (O3)</td>
+<td>core</td>
+<td>1.11 (1.03–1.20)</td>
+<td>0.0386</td>
+<td>U26 item 6, Firth core-set analogue (post hoc)</td>
+</tr>
+<tr>
+<td>O4 (secondary)</td>
+<td>full</td>
+<td>1.12 (1.05–1.19)</td>
+<td>0.0316</td>
+<td>U26 H4c (post hoc)</td>
+</tr>
+<tr>
+<td>O4 (secondary)</td>
+<td>core</td>
+<td>1.08 (1.03–1.15)</td>
+<td>0.0288</td>
+<td>U26 H4c core-set analogue (post hoc)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The R0 full model has 15 df with five procedure groups. In the R0
+core-set analogue the four broad groups are constant (all
+gastrointestinal) and are omitted.</li>
+<li>The pre-specified R0 reduced model for non-home discharge (1.11,
+1.05–1.18) has no case duration and is quoted as context only.</li>
+</ul>
+<h3 id="secondary-analyses-not-confirmatory">Secondary analyses (not
+confirmatory)</h3>
+<ol type="1">
+<li>O4, with the adjustment set chosen by the event rule.</li>
+<li>Spline models for O1, O2 and O4, with the R0 knots at 1, 15 and 73.9
+minutes (absolute values) and the adjustment sets of the main
+analysis.</li>
+<li>≥30-minute indicator vs linear minutes for O2 and O4, by AIC. This
+examines the post hoc hint from U24c and is descriptive.</li>
+<li>Subgroups, for O1 only, with the full set minus covariates that are
+constant within the subgroup: gastrointestinal procedures; malignant
+indications; arterial-line cases (§2).</li>
+<li>The Module M exposure (specification minutes) in place of the engine
+exposure, for the models of CH1, CH3a, CH3b and O4.</li>
+<li>E-values for the per-10-minute ORs of O1–O4 and their confidence
+limits. Because O1 is common, the OR is first converted to an
+approximate risk ratio by the square-root transformation.</li>
+<li>CH1–CH3b repeated after excluding the 33 patients who were part of
+the N4/N5 screening (§2), with the same adjustment sets as the main
+analysis.</li>
+</ol>
+<h3 id="power-u27-simulated-outcomes-only">Power (U27; simulated
+outcomes only)</h3>
+<p>Power and error rates were estimated before registration with
+simulated outcomes, using the exposures and covariates of population C
+(U27 r2, tag u27-power-r2, with the registered procedure grouping; the
+first run, tag u27-power-r1, is retained; summary in Appendix D). No
+real outcome of population C was read.</p>
+<ul>
+<li><strong>Primary planning scenario</strong> (fixed before the
+simulation was run):
+<ul>
+<li>continuous dose-response, OR 1.08 per 10 minutes for O1, O2 and O3,
+with no additional step at 15 minutes;</li>
+<li>O1 proportion 25% within each procedure group;</li>
+<li>O2 and O3 at the proportions of the earlier marginal totals (5.3%
+and 3.5%); deaths were not simulated, so all 1,690 patients counted for
+O2;</li>
+<li>covariate effects from R0 for the covariates shared with R0, and no
+effect for covariates and procedure groups absent from R0 (stated as an
+assumption);</li>
+<li>outcome correlation 0.2 on the latent normal scale.</li>
+</ul></li>
+<li><strong>Sensitivity scenarios.</strong> Each changes one feature of
+the primary scenario:
+<ul>
+<li>OR 1.05 or 1.10;</li>
+<li>O2 and O3 at 0.75, 1 or 1.25 times the R0 rates (for O2, 6.6%–11.0%,
+all above the primary 5.3%; for O3, 3.0%–5.0%);</li>
+<li>outcome correlation 0 or 0.4;</li>
+<li>a pure step at 15 minutes (OR 1.3 or 1.5) with no continuous
+effect;</li>
+<li>three null or partial-null scenarios.</li>
+</ul></li>
+<li><strong>Results, primary scenario</strong> (1,000 replicates; Monte
+Carlo SE ≤ 1.6 percentage points):
+<ul>
+<li>stand-alone power: CH1 85.0%, CH2 67.4%, CH3a 71.4%, CH3b
+69.5%;</li>
+<li>probability of confirmation under the registered procedure: CH1
+85.0%, CH2 59.0%, CH3a 55.2%, CH3b 51.8%; expected number confirmed
+2.51;</li>
+<li>O2 used the core set in all replicates; O3 used the core set in
+97.0% and was skipped in 3.0%;</li>
+<li>no model failed in any of the 13,000 replicates.</li>
+</ul></li>
+<li><strong>Results, error rates.</strong>
+<ul>
+<li>The type I error of CH2 under the pure-step mechanism was 3.1% and
+2.8% (directional; 6.0% two-sided).</li>
+<li>Under the registered procedure, the probability of falsely
+confirming at least one true-null hypothesis was 0.021–0.033 across the
+null, partial-null and step-only scenarios (Monte Carlo SE about 0.006).
+These figures describe the simulated scenarios only.</li>
+</ul></li>
+<li><strong>Range across sensitivity scenarios</strong> (registered
+procedure, scenarios in which all three associations are present):
+expected number confirmed 0.96 (OR 1.05) to 3.39 (OR 1.10); 2.41–2.76
+when only the event rates or the outcome correlation change.</li>
+</ul>
+<p>The power of CH2, CH3a and CH3b is modest, so a result that is not
+confirmed is read as inconclusive, not as evidence of no
+association.</p>
+<h2 id="module-m-the-published-specification-mover-and-vitaldb-exposure-data-only">5.
+Module M — the published specification (MOVER and VitalDB; exposure data
+only)</h2>
+<p>Module M keeps two things apart:</p>
+<ul>
+<li>recomputation of BP-03 under a stated version of the published
+specification (population, timing window, blood-pressure source,
+artefact handling, carry-forward, threshold);</li>
+<li>data-processing experiments that no specification prescribes, such
+as five-minute medians.</li>
+</ul>
+<p>A 5-minute carry-forward limit (each reading counts for at most 5
+minutes) and five-minute median processing (one value per 5-minute
+window) are different operations.</p>
+<p><strong>Rule table</strong> (specification as accessed on 21 October
+2026: BP-03 published 2019, revised 2021–2022, last reviewed 26
+September 2022; text record in Appendix C):</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr>
+<th>Element</th>
+<th>R0 engine</th>
+<th>BP-03 specification</th>
+<th>Processing experiment</th>
+<th>Implementable in MOVER</th>
+<th>Implementable in VitalDB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Population</td>
+<td>Study cohort</td>
+<td>All adults requiring anaesthesia; valid-case phenotype; exclusions
+recorded only in the revision history (obstetric anaesthesia, valid
+measure duration, preoperative baseline mean BP) and not publicly
+defined</td>
+<td>—</td>
+<td>Approximate (valid-case phenotype not public in full)</td>
+<td>Approximate</td>
+</tr>
+<tr>
+<td>Window start</td>
+<td>Operating-room entry</td>
+<td>First reading after the latest of anaesthesia start, patient in room
+and data-capture start</td>
+<td>—</td>
+<td>Approximate (data-capture start not available)</td>
+<td>Approximate (no patient-in-room field; later of anaesthesia start
+and recording start)</td>
+</tr>
+<tr>
+<td>Window end</td>
+<td>Operating-room exit</td>
+<td>Patient out of room (else data-capture end, else anaesthesia
+end)</td>
+<td>—</td>
+<td>Yes</td>
+<td>Approximate (no out-of-room field; recording end)</td>
+</tr>
+<tr>
+<td>Source</td>
+<td>Invasive source for the whole case when the arterial-line condition
+(§2) is met</td>
+<td>Higher MAP when two methods are present</td>
+<td>—</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Artefacts</td>
+<td>R0 artefact rules</td>
+<td>Specification artefact phenotype</td>
+<td>—</td>
+<td>Approximate (phenotype thresholds not fully public)</td>
+<td>Approximate</td>
+</tr>
+<tr>
+<td>Carry-forward</td>
+<td>Up to 15 minutes</td>
+<td>Up to 5 minutes; at the end, up to 5 minutes or the window end</td>
+<td>—</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Threshold</td>
+<td>&gt;15 minutes (engine indicator)</td>
+<td>Success if MAP &lt;65 “does not exceed cumulative time of 15
+minutes” (description: “&lt;15 minutes cumulatively”); failure taken as
+&gt;15, with ≥15 as sensitivity</td>
+<td>—</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Resolution</td>
+<td>Recorded readings</td>
+<td>Recorded readings</td>
+<td>Five-minute medians (version D3 of Module A in v1.1: the median of
+each 5-minute window, valid when at least 80% of the window is observed;
+five window starts)</td>
+<td>Yes, in arterial-line cases</td>
+<td>Yes, in arterial-line cases</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>In VitalDB, “recorded readings” means the per-minute series built
+from the native signal, as in Module A.</li>
+<li>Elements marked approximate are reported as an approximate
+recomputation, not as the official measure.</li>
+</ul>
+<p><strong>Processing algorithm</strong> (applied in this order for
+every rule combination; each step is unit-tested, §7):</p>
+<ol type="1">
+<li><strong>Readings.</strong> MAP from direct records or computed from
+systolic and diastolic pressure; values outside 20–200 mmHg and
+artefacts are removed with the R0 rules, separately for each
+source.</li>
+<li><strong>Window.</strong> As defined by the rule in use: the engine
+window (operating-room entry to exit, with the anaesthesia fallback), or
+the specification window (§3), whose start is located on the valid
+readings from step 1.</li>
+<li><strong>One value per source per time point.</strong>
+<ul>
+<li>MOVER: each timestamp is assigned to the minute in which it falls
+(rounded down), after the window has been located on the exact
+timestamps. Readings of one source in the same minute are then combined
+as in the engine (the directly recorded MAP when present, then the
+median).</li>
+<li>In R0 all timestamps fall on whole minutes. In population C, 961
+manually entered cuff records in 104 cases do not; each is moved back by
+less than 60 seconds.</li>
+<li>The engine exposure keeps exact timestamps, as frozen at tag
+c0b-exposure-r3. In item 1, the engine–specification comparison for
+these 104 cases therefore also includes this assignment to minutes; the
+number of these cases is reported with item 1.</li>
+<li>VitalDB: each minute takes the median of the valid values of that
+source.</li>
+</ul></li>
+<li><strong>Resolution</strong> (processing experiment only).
+<ul>
+<li>Five-minute medians (version D3) replace the arterial per-minute
+series only; cuff readings are left unchanged.</li>
+<li>A window is valid if the arterial series is observed for at least
+240 seconds of it and has at least one reading, with observed time
+computed by the Module A interval engine of v1.1, unchanged. Each valid
+median covers its own 5-minute window. An invalid window is not covered
+by the arterial series; under the specification source rule a cuff value
+may still cover it (steps 5–6).</li>
+<li>As in Module A, medians are not carried forward; the carry-forward
+limit in step 6 applies to the other values.</li>
+</ul></li>
+<li><strong>Source.</strong>
+<ul>
+<li>Engine rule: as in the engine (§2, §3).</li>
+<li>Specification rule: in each minute in which both sources have a
+value from step 3 or 4, the higher value is used; in other minutes, the
+value of the one source present. Sources are combined before
+carry-forward.</li>
+</ul></li>
+<li><strong>Carry-forward.</strong> Each value of the combined series is
+carried forward, as in the engine, from its timestamp until the earliest
+of the next value, the limit in use (5 or 15 minutes) or the window end.
+Time beyond the limit is uncovered, and values before the window start
+are not carried into it.</li>
+<li><strong>Counting.</strong> H and U (item 4) and the classification
+(&gt;15 minutes; ≥15 as sensitivity).</li>
+</ol>
+<p><strong>Sensitivity analysis for the order of steps 5 and 6</strong>
+(item 1 only, specification combination). Each source is carried forward
+separately and the higher value is then taken in each minute. Because a
+carried-forward cuff value is available in most minutes, this order can
+raise MAP in arterial-line cases, and the two orders are reported side
+by side.</p>
+<p><strong>Populations.</strong> Each item is reported separately for
+MOVER R0, MOVER population C and VitalDB, each overall and for its
+arterial-line cases (§2).</p>
+<ol type="1">
+<li><strong>Agreement.</strong> Compare the following with the
+engine-based classification:
+<ul>
+<li>BP-03 status under the published specification;</li>
+<li>the specification’s cumulative minutes.</li>
+</ul>
+For every comparison in this module, report:
+<ul>
+<li>the number flagged → not flagged and not flagged → flagged;</li>
+<li>the total proportion reclassified;</li>
+<li>the net difference in the flagged proportion, with a 95% CI from a
+patient-level bootstrap (2,000 resamples, percentile);</li>
+<li>kappa;</li>
+<li>the same counts separately for cases with 10–20 engine minutes, near
+the threshold.</li>
+</ul>
+<strong>Exclusion sensitivity</strong> (item 1, specification
+combination). The baseline-BP exclusion recorded in the BP-03 revision
+history is not publicly defined. Item 1 is repeated after excluding
+cases whose first valid MAP in the specification window is below 65
+mmHg, as an approximation of that exclusion based on its stated backup
+value. The obstetric exclusion does not apply, because the study
+populations contain no obstetric anaesthesia. The valid-measure-duration
+exclusion is not defined publicly and is not applied.</li>
+<li><strong>Processing.</strong> In arterial-line cases, compute BP-03
+failure under the published specification:
+<ul>
+<li>with full-resolution data;</li>
+<li>with five-minute median data, at each of the five window
+starts.</li>
+</ul>
+Report the net change at the first window start and its range across the
+five.</li>
+<li><strong>Which rule causes the change.</strong> In arterial-line
+cases, compute all 2 × 2 × 2 = 8 combinations for the same patients:
+<ul>
+<li>source rule: invasive preferred (engine) or higher of two values
+(specification);</li>
+<li>carry-forward: 15 or 5 minutes;</li>
+<li>resolution: recorded readings or five-minute medians.</li>
+</ul>
+The window and artefact rules are held at the specification version, and
+five-minute medians use the first window start. Each combination is
+compared with the specification combination (higher value, 5 minutes,
+recorded readings) using the reclassification measures above. Because
+the effect of changing one rule can depend on the others, effects are
+reported for every path through the factorial, not for a single
+order.</li>
+<li><strong>Monitoring gaps.</strong> For each case, under the rule in
+use:
+<ul>
+<li>H = minutes counted below 65 mmHg;</li>
+<li>U = minutes within the measure window not covered by any valid
+reading after the carry-forward rule has been applied, counted once (the
+union of uncovered intervals);</li>
+<li>with five-minute medians, minutes in a window without a valid median
+count in U unless a value of the other source covers them under the rule
+in use.</li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Boundary</th>
+<th>Flagged regardless of the gaps</th>
+<th>Not flagged regardless of the gaps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&gt;15 minutes</td>
+<td>H &gt; 15</td>
+<td>H + U ≤ 15</td>
+</tr>
+<tr>
+<td>≥15 minutes</td>
+<td>H ≥ 15</td>
+<td>H + U &lt; 15</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>All other cases are indeterminate.</li>
+<li>The bounds hold only for the carry-forward and artefact rules in
+use; they are not assumption-free bounds on physiological
+hypotension.</li>
+<li>Report the indeterminate proportion, by population, monitoring
+modality, rule combination and resolution.</li>
+<li>Report the possible range of the flagged proportion: lower =
+flagged-regardless / N; upper = (flagged-regardless + indeterminate) /
+N.</li>
+</ul></li>
+<li><strong>Monitoring modality.</strong> Report the failure rate for
+arterial-line cases and for the other cases. Invasive monitoring records
+MAP every minute, whereas cuff readings are typically several minutes
+apart, so the measure may depend on monitoring modality. In VitalDB,
+results for cuff readings carry the storage caveat in §2.</li>
+<li><strong>Reproduction across databases.</strong> For items 1–5,
+report the MOVER and VitalDB results side by side, with their CIs. The
+description says whether each rule change moves the flagged proportion
+in the same direction in both databases and whether the CIs overlap.
+This reading is qualitative. No formal test is made: the databases
+differ in population, recording system and window fields.</li>
+</ol>
+<p>Module M is descriptive and has no hypothesis tests beyond the CIs
+stated. It uses no outcome data; outcome analyses that use its measures
+are in secondary analysis 5 of C1 and in Module L.</p>
+<h2 id="module-l-reclassification-and-outcomes-bridge-between-m-and-c1">6.
+Module L — reclassification and outcomes (bridge between M and C1)</h2>
+<p>Module L asks whether the patients whose classification depends on
+the rules are only borderline cases with little risk, or patients with
+substantial hypotension and outcome risk. It is descriptive and is not
+part of the confirmatory family.</p>
+<p><strong>Contrasts (fixed).</strong></p>
+<ul>
+<li><strong>Primary contrast.</strong> The reference rule (engine,
+&gt;15 minutes) against the comparison rule (published specification,
+&gt;15 minutes), in all patients.</li>
+<li><strong>Secondary contrast.</strong> Specification at full
+resolution against specification with five-minute medians (first window
+start only), in arterial-line cases.</li>
+<li>The reference rule is a computational baseline. Disagreement is not
+called a missed or false diagnosis.</li>
+</ul>
+<p><strong>Populations.</strong></p>
+<ul>
+<li>Population C, pre-specified here before any outcome is linked.</li>
+<li>R0 and VitalDB, with the same code, labelled post hoc and
+exploratory because their outcomes are already known. In VitalDB only
+the primary outcome is available.</li>
+</ul>
+<p><strong>Groups.</strong> Concordant not flagged; concordant flagged;
+flagged only under the reference rule; flagged only under the comparison
+rule.</p>
+<p><strong>Report for each group:</strong></p>
+<ul>
+<li>the number of patients;</li>
+<li>minutes below 65 mmHg under each rule (median, IQR);</li>
+<li>minutes below 55 mmHg, under the reference rule;</li>
+<li>the lowest one-minute MAP after artefact removal, under the
+reference rule;</li>
+<li>the number of hypotension episodes (runs of consecutive minutes
+below 65 mmHg under the reference rule) and the longest episode;</li>
+<li>case duration;</li>
+<li>the proportion of arterial-line cases;</li>
+<li>uncovered minutes U;</li>
+<li>the O1 risk (events / n);</li>
+<li>O2–O4 event counts (MOVER only).</li>
+</ul>
+<p><strong>Adjusted risk.</strong></p>
+<ul>
+<li>Model: O1 on the four concordance groups (reference: concordant not
+flagged) and the core covariate set, with no minutes term.
+<ul>
+<li>Outside population C, the core covariate set is replaced by its
+analogue: in R0 the U26 core-set analogue; in VitalDB the Module A
+covariates (age, ASA class, procedure group, approach and log case
+duration).</li>
+</ul></li>
+<li>Standardised risks for each group by g-computation, standardised to
+the covariate distribution of the whole cohort, with 2,000-resample
+bootstrap CIs.</li>
+<li>The standardised risk of a discordant group is reported only if that
+group has at least 40 patients and at least 10 O1 events. The rule is
+applied to each group separately; otherwise the group is described
+only.</li>
+<li>The R0 secondary contrast (about 7–8% of 320 patients) is expected
+to fall below this rule.</li>
+<li>If a group has zero events or the model shows separation, the model
+is fitted with Firth regression; a group with zero events is described
+only.</li>
+<li>In VitalDB the adjusted models are complete-case (1,326 of the 1,363
+primary-population cases; 738 of the 745 arterial cases for the
+secondary contrast).</li>
+</ul>
+<p><strong>Association of each rule’s flag with the
+outcome.</strong></p>
+<ul>
+<li>The OR of O1 for flagged vs not flagged under each rule, with the
+core covariate set and no minutes term.</li>
+<li>The ratio of the two ORs, with a paired bootstrap 95% CI (2,000
+resamples).</li>
+<li>A ratio of ORs for two binary flags also depends on how common each
+flag is. It is therefore read together with the continuous estimate in
+secondary analysis 5 of C1.</li>
+</ul>
+<p><strong>No P values.</strong> Differences are reported as estimates
+with 95% CIs, and their size and precision are described. A CI that
+includes no difference is not read as evidence of no difference or of
+limited consequence, and a wide CI is described as uncertain. No
+equivalence margin is pre-specified, so no difference is described as
+negligible, and overlapping CIs are not read as equal risks. “Close to
+the threshold” means 10–20 engine minutes. The description answers these
+questions, recorded in advance; where the data do not answer one
+clearly, this is stated:</p>
+<ul>
+<li>Do the discordant patients lie mainly close to the threshold, and
+where do their estimated risks lie relative to the two concordant
+groups?</li>
+<li>Is the estimated risk of each discordant group nearer to that of the
+concordant flagged group or of the concordant not-flagged group, and how
+precise is that estimate?</li>
+<li>How large is the ratio of the two flags’ ORs, how precise is it, and
+how does it compare with the change in the continuous association
+(secondary analysis 5 of C1)?</li>
+</ul>
+<h2 id="integrity-procedures">7. Integrity procedures</h2>
+<p>The v2.0 procedures apply, with the following additions.</p>
+<ol type="1">
+<li><strong>Checks before freezing.</strong> The code is checked in
+three ways, and no real outcome of population C is displayed:
+<ul>
+<li><strong>Unit tests</strong> on constructed blood-pressure series
+with hand-calculable answers, covering every BP-03 rule and the gap
+bounds.</li>
+<li><strong>Simulated outcomes.</strong> The C1 decision process is run
+on outcomes simulated with the U27 generator, including scenarios that
+force a skip, CH1 not confirmed, a Firth fallback, a Firth failure, and
+a negative association for one hypothesis in the Holm family.</li>
+<li><strong>Masked runs on real data.</strong>
+<ul>
+<li>For C1 and L, patient-level outcome quantities (postoperative stay
+in hours, in-hospital death, disposition class, return to the operating
+room) are derived in memory and then permuted jointly across patients,
+before O1–O4 are formed. The code is run twice.</li>
+<li>Modules M and L are run twice on the real exposure data, with the
+permuted outcomes for L.</li>
+<li>Permutation preserves the outcome totals, so the masked output,
+including the event-count log and the choice of adjustment set, contains
+the real totals of population C. This is why nothing from it is
+displayed.</li>
+<li>Both runs use the same permutation seed, fixed in the code.</li>
+<li>All output, including the event-count step, warnings and error
+messages, goes to a masked directory excluded from git. Only completion
+and whether the SHA-256 hashes of the two outputs agree are displayed.
+Run times are not inspected.</li>
+<li>The masked outputs are deleted unopened after freezing.</li>
+<li>A failure is shown only as a failure flag, and it or a hash mismatch
+is investigated only with simulated outcomes, never by opening masked
+output.</li>
+</ul></li>
+</ul></li>
+<li><strong>Freezing.</strong> The code is frozen (tag
+v3-prereal-freeze-r2). The commit hash and the SHA-256 hashes of the
+analysis files are listed in Appendix E. An earlier freeze (tag
+v3-prereal-freeze) differs only in the text of this protocol; the
+analysis code is identical (§9).</li>
+<li><strong>Registration copy.</strong> The registration copy of this
+protocol, with its appendices, is committed separately (tag
+v3-registration-copy-r3; earlier registration copies, before the text
+revision in §9, are kept under their own tags).</li>
+<li><strong>Registration.</strong> The protocol is registered on
+OSF.</li>
+<li><strong>Event count.</strong> The event count is run and committed
+(tag c1-eventcount-r1).</li>
+<li><strong>Real analysis.</strong> The real analysis (C1, M and L) is
+run twice in independent processes, and the runs must agree to within
+1e-12.
+<ul>
+<li>If they do not, the analysis stops, the cause is investigated with
+simulated data, and the deviation is recorded before the analysis is
+re-run.</li>
+<li>The results are tagged v3-real-r1.</li>
+</ul></li>
+<li><strong>Reporting.</strong> All results are reported, whatever their
+direction.</li>
+</ol>
+<p><strong>Commitment on other populations.</strong> In MOVER operations
+outside R0 and population C, no intraoperative hypotension or monitoring
+measure has been compared between times of day or care contexts, and
+none will be unless a separate protocol is registered first. Feasibility
+checks N1 and N2 reported overall cuff and arterial coverage and reading
+intervals, in all adult operations, in emergency abdominal cohorts and
+in all non-elective operations, without any time-of-day breakdown.</p>
+<h2 id="deviations">8. Deviations</h2>
+<p>Any departure is recorded in deviations.md with its date and reason,
+and is reported in the manuscript.</p>
+<h2 id="disclosures-and-changes-before-registration">9. Disclosures and
+changes before registration</h2>
+<ol type="1">
+<li><strong>Rule on computing exposure.</strong> The U24b §1.5 rule was
+revised on 2026-10-20: exposure may be computed before registration, but
+outcomes may not be linked to exposure.</li>
+<li><strong>Earlier outcome information for population C.</strong>
+<ul>
+<li>U24b feasibility check (20 October 2026). For an earlier,
+overlapping definition of population C (1,966 operations), outcome
+totals were tabulated without any exposure, overall and by broad
+procedure group: in-hospital deaths 17, non-home discharges among
+survivors 104, reoperations 130 and returns to the operating room 68.
+<ul>
+<li>1,408 of the 1,690 index operations (1,421 patients) were among
+these operations; none of the prostatectomies.</li>
+<li>The by-group totals used six groups: colorectal, upper
+gastrointestinal, hepatopancreatobiliary, urological, gynaecological and
+other.</li>
+<li>These totals were used to set the planning event rates for O2 and
+O3.</li>
+<li>The event thresholds (10 and 5 events per df) and the expectation
+that O2 and O3 would use the core set were written after these totals
+were known.</li>
+</ul></li>
+<li>Feasibility checks N1 and N2 (20 October 2026), without any exposure
+or time-of-day breakdown:
+<ul>
+<li>N1 tabulated overall totals of missing stay and disposition,
+in-hospital deaths, ICU flags, anaesthesia events and reoperations in
+three emergency abdominal cohorts.</li>
+<li>N2 tabulated in-hospital deaths, non-home discharges and missing
+data in all non-elective operations.</li>
+<li>No index operation of population C was in an N1 cohort. In N2, 119
+patients of population C had an operation, 48 of them the index
+operation (§2).</li>
+</ul></li>
+<li>33 patients contributed outcomes to the aggregate N4/N5 time-of-day
+screening (§2).</li>
+<li>No outcome of population C has been linked to any hypotension or
+vasopressor measure, apart from the masked runs of §7 (outcomes permuted
+across patients, nothing displayed, output deleted unopened). This
+statement concerns population C only: R0 was analysed with outcomes in
+the primary analysis, the two registered plans and the post hoc
+analyses, including U26, which estimated the R0 reference values used
+here.</li>
+</ul></li>
+<li><strong>Module M results.</strong> No result under the published
+specification, and no five-minute processing result in population C, has
+been viewed, apart from the feasibility counts in §2 and §3. Before
+registration these are computed only in the masked runs of §7, whose
+output is not displayed and is deleted unopened.
+<ul>
+<li>The engine side has been viewed. In population C, the C0b reports
+showed the distribution of engine minutes (including the proportions
+above 15, 30 and 60 minutes) and the number of arterial-line cases.</li>
+<li>In R0 and VitalDB, engine-based results on five-minute processing
+are known (finding 5). They overlap with Module M item 2 only in using
+five-minute medians; Module M applies the specification rules.</li>
+</ul></li>
+<li><strong>Confirmation population.</strong> The confirmation
+population was broadened from gastrointestinal surgery only (C0, n =
+590) to abdominopelvic surgery (population C), because the C0 simulation
+showed inadequate power: at OR 1.08–1.10 per 10 minutes, 56%–72% for O1,
+39%–54% for O2 and 25%–35% for O3.</li>
+<li><strong>Revisions of population C.</strong> Population C was revised
+twice before any outcome was linked to exposure:
+<ul>
+<li>r2 added robot-assisted prostatectomies whose names lacked
+“radical”;</li>
+<li>r3 removed subtotal prostatectomies, refined the malignancy
+definition and fixed the eight procedure groups.</li>
+<li>Patients added in r2 overlap with the N4/N5 screening (§2). They are
+retained, with a pre-specified sensitivity analysis.</li>
+</ul></li>
+<li><strong>Changes to the confirmatory design, all before any outcome
+of population C was linked to exposure:</strong>
+<ul>
+<li>An earlier draft tested CH2 by an AIC rule. This was replaced by the
+likelihood-ratio test because an AIC rule is not a level-α test.</li>
+<li>An earlier power simulation (C0b-2, in the r1 population, n = 1,657)
+assumed that covariates had no effect and took event rates from R0:
+power at OR 1.10 per 10 minutes 99%, 94% and 77% for O1–O3, and at OR
+1.08 94%, 76% and 52%. It is superseded by U27.</li>
+<li>An earlier draft fixed the order CH1 → CH2 → CH3a → CH3b, with a
+rule to move CH2 last if its power was below 80%. Before U27 was run,
+this was replaced by the selection among seven procedures described in
+§4, because moving CH2 last would place it behind the least powerful
+test.</li>
+<li>The earlier candidate hypothesis that risk is concentrated beyond 30
+minutes was dropped after U24b X7.</li>
+<li>U27 was first run with a different procedure grouping in the core
+set (gastrointestinal, urological, gynaecological, other). After an
+external review noted the difference, it was re-run before registration
+with the registered grouping, using the same scenarios, seeds and
+selection rule (U27 r2). The figures in §4 are from U27 r2; r1 is
+retained.</li>
+<li>After the first freeze (tag v3-prereal-freeze), an external review
+of the registration copy led to text revisions before registration: the
+interpretation of Module L, the argument for the skip rule, the record
+of the BP-03 page, the coding of missing comorbidities, VitalDB
+complete-case numbers, full references, and the U27 r2 figures. The
+analysis code was not changed; it was frozen again with the revised text
+(tag v3-prereal-freeze-r2).</li>
+</ul></li>
+<li><strong>Additions before registration.</strong> Module L and the
+VitalDB part of Module M were added after an external methodological
+review. Neither has been computed, apart from the masked runs of
+§7.</li>
+<li><strong>Module K removed.</strong> An earlier draft included a
+descriptive module on case-mix fairness of the measure across care
+contexts (after-hours vs daytime, non-elective vs elective). It was
+removed before registration, for three reasons:
+<ul>
+<li>urgency in MOVER is derived rather than recorded;</li>
+<li>the populations differ from the question of this protocol;</li>
+<li>a single-institution comparison of care contexts does not address
+the comparison of clinicians or hospitals for which quality measures are
+used.</li>
+</ul>
+No intraoperative measure has been computed for it (§7).</li>
+</ol>
+<h2 id="references">References</h2>
+<ul>
+<li>Christensen AL, Jacobs E, Maheshwari K, Xing F, Zhao X, Simon SE, et
+al. Development and evaluation of a risk-adjusted measure of
+intraoperative hypotension in patients having nonemergent, noncardiac
+surgery. Anesth Analg. 2021;133(2):445–454.
+doi:10.1213/ANE.0000000000005287</li>
+<li>Huber M, Cannesson M, Lee HC, Wuethrich PY. Intraoperative blood
+pressure and hypotension in two public anesthesiology datasets. Anesth
+Analg. 2025;141(4):911–914. doi:10.1213/ANE.0000000000007505</li>
+<li>Jacobsson M, Valadkhani A, Winski G, Bell M. Accuracy of quantifying
+hypotension during surgery using physiological sensor data. IEEE J
+Transl Eng Health Med. 2026;14:265–273.
+doi:10.1109/JTEHM.2026.3698197</li>
+<li>Kim DS, Kwon S, Bovik AC, Markey MK, Giovannucci EL, Cannesson M.
+Intraoperative blood pressure misclassification due to inaccuracy of
+noninvasive oscillometric cuff-measured blood pressure. Hypertension.
+2025;82(2):e1–e3. doi:10.1161/HYPERTENSIONAHA.123.22570</li>
+<li>Shaffer JP. Control of directional errors with stagewise multiple
+test procedures. Ann Stat. 1980;8(6):1342–1347.</li>
+<li>American Society of Anesthesiologists, Anesthesia Quality Institute.
+Quality measures: ePreop31, intraoperative hypotension (IOH) among
+non-emergent noncardiac surgical cases. 2026 QCDR measures.
+https://www.asahq.org/aqi/quality/measures (accessed 21 October
+2026).</li>
+<li>Multicenter Perioperative Outcomes Group. Measure specification
+BP-03. https://measures.mpog.org/Spec/Public/34 (text record in Appendix
+C).</li>
+</ul>
+<h2 id="appendices">Appendices</h2>
+<p>Appendices A–E follow the protocol text. They were generated from the
+frozen code and existing outputs; counts are exact, as in the
+manuscript.</p>
+<ul>
+<li><strong>A. Population C.</strong>
+<ul>
+<li>procedure-name rules, and the matched names with counts;</li>
+<li>the eight-group and four-group mappings, with counts;</li>
+<li>the definition of non-elective status;</li>
+<li>the 40 reviewed malignancy names.</li>
+<li>Source: tag c0b-exposure-r3.</li>
+</ul></li>
+<li><strong>B. O3 exclusions.</strong> The name patterns, quoted
+verbatim from the code (the U24 minor-procedure rules and the U24b H2c
+rules, including how prefixes such as IR and GI are matched). The
+appendix is built from the code, not from procedures recorded in
+population C, which are outcome data.</li>
+<li><strong>C. BP-03 specification.</strong> A text record of the page
+as displayed on 21 and 22 October 2026: URL, access dates, version
+history and key definitions. The page requires login and could not be
+archived.</li>
+<li><strong>D. U27 simulation summary.</strong> An English summary of
+U27 r2 (output_safe/U27_power_v2_r2.md), which uses the registered
+procedure grouping, with the r1–r2 comparison and the grouping used in
+r1.</li>
+<li><strong>E. Code freeze.</strong> Tag, commit hash, and the SHA-256
+hashes of the analysis files.</li>
+</ul>
+<h1 id="appendix-a.-population-c">Appendix A. Population C</h1>
+<p>Generated by <code>R/U28_appendix.R</code> from the code and data of
+tag <code>c0b-exposure-r3</code> (the population-definition scripts
+<code>R/UC0_lib.R</code>, <code>R/UC0b_lib.R</code>,
+<code>R/UC0b2_lib.R</code>, <code>R/UC0b3_lib.R</code> and
+<code>R/UC0b3_exposure.R</code> are unchanged since that tag).
+Exposure-side information only; no outcome was read. Counts are exact.
+Group labels in the code are in Chinese; English labels are given in the
+tables.</p>
+<h2 id="a.1-procedure-name-rules">A.1 Procedure-name rules</h2>
+<p>Gastrointestinal procedures follow the R0 name rules without the
+cancer criterion; urological, gynaecological and other procedures follow
+the C0b rules. Matching is case-insensitive (names are upper-cased, or
+lower-cased for the R0 patterns); <code>UC0B_W()</code> matches whole
+words.</p>
+<p><code>R/UC0_lib.R</code>, lines 14–23 (verbatim):</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>  <span class="dv">14</span> <span class="sc">|</span> UC0_PROC_GROUPS <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="dv">15</span> <span class="sc">|</span>   <span class="st">&quot;食管&quot;</span> <span class="ot">=</span> <span class="st">&quot;esophagectomy|esophagogastrectomy|ivor lewis|mckeown&quot;</span>,</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="dv">16</span> <span class="sc">|</span>   <span class="st">&quot;胃&quot;</span>   <span class="ot">=</span> <span class="st">&quot;gastrectomy&quot;</span>,</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="dv">17</span> <span class="sc">|</span>   <span class="st">&quot;胰腺&quot;</span> <span class="ot">=</span> <span class="st">&quot;pancreaticoduodenectomy|whipple|pancreatectomy&quot;</span>,</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="dv">18</span> <span class="sc">|</span>   <span class="st">&quot;肝胆&quot;</span> <span class="ot">=</span> <span class="st">&quot;hepatectomy|hepatic lobectomy|liver resection|radical cholecystectomy|bile duct excision&quot;</span>,</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="dv">19</span> <span class="sc">|</span>   <span class="st">&quot;结直肠&quot;</span> <span class="ot">=</span> <span class="st">&quot;colectomy|sigmoidectomy|low anterior|abdominoperineal|proctectomy|proctocolectomy|rectal resection|resection, (colon|rectum|rectosigmoid)&quot;</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  <span class="dv">20</span> <span class="sc">|</span> )</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>  <span class="dv">21</span> <span class="sc">|</span> UC0_PROC_EXCL <span class="ot">&lt;-</span> <span class="st">&quot;sleeve|bariatric|gastric bypass|roux-en-y gastric|closure, (ileostomy|colostomy)|takedown&quot;</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>  <span class="dv">22</span> <span class="sc">|</span> UC0_BARIATRIC <span class="ot">&lt;-</span> <span class="st">&quot;</span><span class="sc">\\</span><span class="st">b(SLEEVE|BYPASS|BARIATRIC|ROUX-EN-Y GASTRIC)</span><span class="sc">\\</span><span class="st">b&quot;</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>  <span class="dv">23</span> <span class="sc">|</span> UC0_TRANSPLANT <span class="ot">&lt;-</span> <span class="st">&quot;</span><span class="sc">\\</span><span class="st">b(TRANSPLANT[A-Z]*|DONOR|PROCUREMENT)</span><span class="sc">\\</span><span class="st">b&quot;</span></span></code></pre></div>
+<p><code>R/UC0b_lib.R</code>, lines 13–13 (verbatim):</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>  <span class="dv">13</span> <span class="sc">|</span> UC0B_W <span class="ot">&lt;-</span> <span class="cf">function</span>(...) <span class="fu">paste0</span>(<span class="st">&quot;</span><span class="sc">\\</span><span class="st">b(&quot;</span>, <span class="fu">paste</span>(<span class="fu">c</span>(...), <span class="at">collapse =</span> <span class="st">&quot;|&quot;</span>), <span class="st">&quot;)</span><span class="sc">\\</span><span class="st">b&quot;</span>)</span></code></pre></div>
+<p><code>R/UC0b2_lib.R</code>, lines 7–7 (verbatim):</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>   <span class="dv">7</span> <span class="sc">|</span> uc0b2_prostatectomy <span class="ot">&lt;-</span> <span class="cf">function</span>(P) <span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;PROSTATECTOMY&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>) <span class="sc">&amp;</span> <span class="sc">!</span><span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;TRANSURETHRAL&quot;</span>, <span class="st">&quot;SIMPLE&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>)</span></code></pre></div>
+<p><code>R/UC0b3_lib.R</code>, lines 10–38 (verbatim):</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>  <span class="dv">10</span> <span class="sc">|</span> uc0b3_prostatectomy <span class="ot">&lt;-</span> <span class="cf">function</span>(P) <span class="fu">uc0b2_prostatectomy</span>(P) <span class="sc">&amp;</span> <span class="sc">!</span>(<span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;SUPRAPUBIC&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>) <span class="sc">&amp;</span> <span class="sc">!</span><span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;RADICAL&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>))</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="dv">11</span> <span class="sc">|</span> uc0b3_category <span class="ot">&lt;-</span> <span class="cf">function</span>(P, pn) {</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="dv">12</span> <span class="sc">|</span>   gi <span class="ot">&lt;-</span> <span class="fu">rep</span>(<span class="cn">NA_character_</span>, <span class="fu">length</span>(P))</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>  <span class="dv">13</span> <span class="sc">|</span>   <span class="cf">for</span> (g <span class="cf">in</span> <span class="fu">names</span>(UC0_PROC_GROUPS)) gi[<span class="fu">is.na</span>(gi) <span class="sc">&amp;</span> <span class="fu">grepl</span>(UC0_PROC_GROUPS[[g]], pn) <span class="sc">&amp;</span> <span class="sc">!</span><span class="fu">grepl</span>(UC0_PROC_EXCL, pn)] <span class="ot">&lt;-</span> g</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  <span class="dv">14</span> <span class="sc">|</span>   uro <span class="ot">&lt;-</span> <span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;CYSTECTOMY&quot;</span>, <span class="st">&quot;NEPHRECTOMY&quot;</span>, <span class="st">&quot;NEPHROURETERECTOMY&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>) <span class="sc">|</span> <span class="fu">uc0b3_prostatectomy</span>(P)          <span class="co"># r3：前列腺切除的规则</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  <span class="dv">15</span> <span class="sc">|</span>   gyn <span class="ot">&lt;-</span> (<span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;HYSTERECTOMY&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>) <span class="sc">&amp;</span> <span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;ABDOMINAL&quot;</span>, <span class="st">&quot;RADICAL&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>)) <span class="sc">|</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>  <span class="dv">16</span> <span class="sc">|</span>          (<span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;EXENTERATION&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>) <span class="sc">&amp;</span> <span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;PELVIS&quot;</span>, <span class="st">&quot;PELVIC&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>)) <span class="sc">|</span> <span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;CYTOREDUCTIVE&quot;</span>, <span class="st">&quot;DEBULKING&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>  <span class="dv">17</span> <span class="sc">|</span>   oth <span class="ot">&lt;-</span> (<span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;RETROPERITONEAL&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>) <span class="sc">&amp;</span> <span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;RESECTION&quot;</span>, <span class="st">&quot;EXCISION&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>)) <span class="sc">|</span> <span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;HIPEC&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>  <span class="dv">18</span> <span class="sc">|</span>   big <span class="ot">&lt;-</span> <span class="fu">fifelse</span>(<span class="sc">!</span><span class="fu">is.na</span>(gi), <span class="st">&quot;胃肠&quot;</span>, <span class="fu">fifelse</span>(uro, <span class="st">&quot;泌尿&quot;</span>, <span class="fu">fifelse</span>(gyn, <span class="st">&quot;妇科&quot;</span>, <span class="fu">fifelse</span>(oth, <span class="st">&quot;其他&quot;</span>, <span class="cn">NA_character_</span>))))</span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>  <span class="dv">19</span> <span class="sc">|</span>   <span class="fu">list</span>(<span class="at">big =</span> big, <span class="at">sub =</span> <span class="fu">fifelse</span>(<span class="sc">!</span><span class="fu">is.na</span>(gi), gi, big))</span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>  <span class="dv">20</span> <span class="sc">|</span> }</span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>  <span class="dv">21</span> <span class="sc">|</span> uc0b3_candidates <span class="ot">&lt;-</span> <span class="cf">function</span>(r0_mrns) {                                           <span class="co"># 与 uc0b2_candidates 相同，只换归类函数</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>  <span class="dv">22</span> <span class="sc">|</span>   info <span class="ot">&lt;-</span> <span class="fu">unique</span>(<span class="fu">fread</span>(<span class="fu">find_file</span>(<span class="st">&quot;patient_information&quot;</span>), <span class="at">select =</span> UC0_INFO_COLS, <span class="at">colClasses =</span> <span class="st">&quot;character&quot;</span>, <span class="at">na.strings =</span> NA_STRINGS, <span class="at">showProgress =</span> <span class="cn">FALSE</span>), <span class="at">by =</span> <span class="st">&quot;LOG_ID&quot;</span>)</span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>  <span class="dv">23</span> <span class="sc">|</span>   P <span class="ot">&lt;-</span> <span class="fu">toupper</span>(info<span class="sc">$</span>PRIMARY_PROCEDURE_NM); pn <span class="ot">&lt;-</span> <span class="fu">tolower</span>(info<span class="sc">$</span>PRIMARY_PROCEDURE_NM)</span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>  <span class="dv">24</span> <span class="sc">|</span>   cg <span class="ot">&lt;-</span> <span class="fu">uc0b3_category</span>(P, pn); info[, <span class="st">`</span><span class="at">:=</span><span class="st">`</span>(<span class="at">big =</span> cg<span class="sc">$</span>big, <span class="at">proc_group =</span> cg<span class="sc">$</span>sub)]</span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>  <span class="dv">25</span> <span class="sc">|</span>   info[, <span class="st">`</span><span class="at">:=</span><span class="st">`</span>(<span class="at">age =</span> <span class="fu">suppressWarnings</span>(<span class="fu">as.numeric</span>(BIRTH_DATE)), <span class="at">bariatric =</span> <span class="fu">grepl</span>(UC0_BARIATRIC, P, <span class="at">perl =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>  <span class="dv">26</span> <span class="sc">|</span>               <span class="at">transplant =</span> <span class="fu">grepl</span>(<span class="st">&quot;</span><span class="sc">\\</span><span class="st">bTRANSPLANT[A-Z]*</span><span class="sc">\\</span><span class="st">b|</span><span class="sc">\\</span><span class="st">bPROCUREMENT</span><span class="sc">\\</span><span class="st">b&quot;</span>, P, <span class="at">perl =</span> <span class="cn">TRUE</span>), <span class="at">donor =</span> <span class="fu">grepl</span>(<span class="st">&quot;</span><span class="sc">\\</span><span class="st">bDONOR</span><span class="sc">\\</span><span class="st">b&quot;</span>, P, <span class="at">perl =</span> <span class="cn">TRUE</span>))]</span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>  <span class="dv">27</span> <span class="sc">|</span>   g <span class="ot">&lt;-</span> info[<span class="sc">!</span><span class="fu">is.na</span>(big)]</span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>  <span class="dv">28</span> <span class="sc">|</span>   flow <span class="ot">&lt;-</span> <span class="fu">data.table</span>(步骤 <span class="ot">=</span> <span class="st">&quot;腹盆腔大手术（胃肠：R0 的名称规则；泌尿、妇科、其他：C0b 的名称规则；前列腺切除用 r3 规则）&quot;</span>, 手术数 <span class="ot">=</span> <span class="fu">nrow</span>(g), 患者数 <span class="ot">=</span> <span class="fu">uniqueN</span>(g<span class="sc">$</span>MRN))</span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>  <span class="dv">29</span> <span class="sc">|</span>   st <span class="ot">&lt;-</span> <span class="cf">function</span>(x, lab) { flow <span class="ot">&lt;&lt;-</span> <span class="fu">rbind</span>(flow, <span class="fu">data.table</span>(步骤 <span class="ot">=</span> lab, 手术数 <span class="ot">=</span> <span class="fu">nrow</span>(x), 患者数 <span class="ot">=</span> <span class="fu">uniqueN</span>(x<span class="sc">$</span>MRN))); x }</span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>  <span class="dv">30</span> <span class="sc">|</span>   g <span class="ot">&lt;-</span> <span class="fu">st</span>(g[<span class="sc">!</span>MRN <span class="sc">%in%</span> r0_mrns], <span class="st">&quot;排除 R0 队列的病人（按 MRN）&quot;</span>)</span>
+<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>  <span class="dv">31</span> <span class="sc">|</span>   g <span class="ot">&lt;-</span> <span class="fu">st</span>(g[bariatric <span class="sc">==</span> <span class="cn">FALSE</span>], <span class="st">&quot;排除减重手术&quot;</span>)</span>
+<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a>  <span class="dv">32</span> <span class="sc">|</span>   g <span class="ot">&lt;-</span> <span class="fu">st</span>(g[transplant <span class="sc">==</span> <span class="cn">FALSE</span>], <span class="st">&quot;排除移植手术（TRANSPLANT…、PROCUREMENT）&quot;</span>)</span>
+<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a>  <span class="dv">33</span> <span class="sc">|</span>   g <span class="ot">&lt;-</span> <span class="fu">st</span>(g[donor <span class="sc">==</span> <span class="cn">FALSE</span>], <span class="st">&quot;排除活体供体手术（DONOR）&quot;</span>)</span>
+<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a>  <span class="dv">34</span> <span class="sc">|</span>   g <span class="ot">&lt;-</span> <span class="fu">st</span>(g[<span class="sc">!</span>PATIENT_CLASS_NM <span class="sc">%in%</span> <span class="st">&quot;Hospital Outpatient Surgery&quot;</span>], <span class="st">&quot;排除门诊手术（Hospital Outpatient Surgery）&quot;</span>)</span>
+<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>  <span class="dv">35</span> <span class="sc">|</span>   g <span class="ot">&lt;-</span> <span class="fu">st</span>(g[(age <span class="sc">&gt;=</span> <span class="dv">18</span>) <span class="sc">%in%</span> <span class="cn">TRUE</span>], <span class="st">&quot;年龄 ≥18 岁&quot;</span>)</span>
+<span id="cb4-27"><a href="#cb4-27" aria-hidden="true" tabindex="-1"></a>  <span class="dv">36</span> <span class="sc">|</span>   <span class="fu">list</span>(<span class="at">d =</span> g, <span class="at">flow =</span> flow)</span>
+<span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a>  <span class="dv">37</span> <span class="sc">|</span> }</span>
+<span id="cb4-29"><a href="#cb4-29" aria-hidden="true" tabindex="-1"></a>  <span class="dv">38</span> <span class="sc">|</span> <span class="co"># 术式 8 组（固定；不再按台数合并）。泌尿按膀胱 → 肾 → 前列腺；妇科中廓清、减灭先于子宫切除；「其他」（腹膜后切除、HIPEC）归廓清/减灭/HIPEC</span></span></code></pre></div>
+<p>The remaining steps of <code>R/UC0b3_exposure.R</code> keep
+operations with adequate intraoperative blood-pressure data (at least 10
+readings and coverage of at least 50% of the case; R0 rule), exclude
+patients with a dialysis or end-stage kidney disease diagnosis, and keep
+the first eligible operation per patient (1,776 → 1,733 → 1,690
+operations).</p>
+<h2 id="a.2-eight-groups-and-four-broad-groups">A.2 Eight groups and
+four broad groups</h2>
+<p><code>R/UC0b3_lib.R</code>, lines 39–46 (verbatim):</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>  <span class="dv">39</span> <span class="sc">|</span> G8 <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;结直肠&quot;</span>, <span class="st">&quot;上消化道&quot;</span>, <span class="st">&quot;肝胆胰&quot;</span>, <span class="st">&quot;膀胱切除&quot;</span>, <span class="st">&quot;肾或肾输尿管切除&quot;</span>, <span class="st">&quot;前列腺切除&quot;</span>, <span class="st">&quot;子宫切除&quot;</span>, <span class="st">&quot;廓清/减灭/HIPEC&quot;</span>)</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  <span class="dv">40</span> <span class="sc">|</span> uc0b3_group8 <span class="ot">&lt;-</span> <span class="cf">function</span>(P, proc_group, big) {</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="dv">41</span> <span class="sc">|</span>   <span class="fu">fcase</span>(proc_group <span class="sc">==</span> <span class="st">&quot;结直肠&quot;</span>, G8[<span class="dv">1</span>], proc_group <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;胃&quot;</span>, <span class="st">&quot;食管&quot;</span>), G8[<span class="dv">2</span>], proc_group <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;胰腺&quot;</span>, <span class="st">&quot;肝胆&quot;</span>), G8[<span class="dv">3</span>],</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  <span class="dv">42</span> <span class="sc">|</span>         big <span class="sc">==</span> <span class="st">&quot;泌尿&quot;</span> <span class="sc">&amp;</span> <span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;CYSTECTOMY&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>), G8[<span class="dv">4</span>], big <span class="sc">==</span> <span class="st">&quot;泌尿&quot;</span> <span class="sc">&amp;</span> <span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;NEPHRECTOMY&quot;</span>, <span class="st">&quot;NEPHROURETERECTOMY&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>), G8[<span class="dv">5</span>],</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>  <span class="dv">43</span> <span class="sc">|</span>         big <span class="sc">==</span> <span class="st">&quot;泌尿&quot;</span> <span class="sc">&amp;</span> <span class="fu">uc0b3_prostatectomy</span>(P), G8[<span class="dv">6</span>], big <span class="sc">==</span> <span class="st">&quot;妇科&quot;</span> <span class="sc">&amp;</span> <span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;EXENTERATION&quot;</span>, <span class="st">&quot;CYTOREDUCTIVE&quot;</span>, <span class="st">&quot;DEBULKING&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>), G8[<span class="dv">8</span>],</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>  <span class="dv">44</span> <span class="sc">|</span>         big <span class="sc">==</span> <span class="st">&quot;妇科&quot;</span> <span class="sc">&amp;</span> <span class="fu">grepl</span>(<span class="fu">UC0B_W</span>(<span class="st">&quot;HYSTERECTOMY&quot;</span>), P, <span class="at">perl =</span> <span class="cn">TRUE</span>), G8[<span class="dv">7</span>], big <span class="sc">==</span> <span class="st">&quot;其他&quot;</span>, G8[<span class="dv">8</span>], <span class="at">default =</span> <span class="st">&quot;未归入&quot;</span>)</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>  <span class="dv">45</span> <span class="sc">|</span> }</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>  <span class="dv">46</span> <span class="sc">|</span> <span class="co"># 「任何恶性肿瘤」r3：命中规则同 R/UC0b_lib.R，排除词加 hypertens、increased cancer syndrome</span></span></code></pre></div>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>group (code label)</th>
+<th>eight groups</th>
+<th>four broad groups</th>
+<th>operations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>结直肠</td>
+<td>colorectal</td>
+<td>gastrointestinal</td>
+<td>413</td>
+</tr>
+<tr>
+<td>上消化道</td>
+<td>upper gastrointestinal</td>
+<td>gastrointestinal</td>
+<td>45</td>
+</tr>
+<tr>
+<td>肝胆胰</td>
+<td>hepatopancreatobiliary</td>
+<td>gastrointestinal</td>
+<td>119</td>
+</tr>
+<tr>
+<td>膀胱切除</td>
+<td>cystectomy</td>
+<td>urological</td>
+<td>57</td>
+</tr>
+<tr>
+<td>肾或肾输尿管切除</td>
+<td>nephrectomy or nephroureterectomy</td>
+<td>urological</td>
+<td>341</td>
+</tr>
+<tr>
+<td>前列腺切除</td>
+<td>prostatectomy</td>
+<td>urological</td>
+<td>79</td>
+</tr>
+<tr>
+<td>子宫切除</td>
+<td>hysterectomy</td>
+<td>hysterectomy</td>
+<td>413</td>
+</tr>
+<tr>
+<td>廓清/减灭/HIPEC</td>
+<td>exenteration, cytoreduction or HIPEC</td>
+<td>exenteration, cytoreduction or HIPEC</td>
+<td>223</td>
+</tr>
+</tbody>
+</table>
+<p>Four broad groups: gastrointestinal 577; urological 477; hysterectomy
+413; exenteration, cytoreduction or HIPEC 223.</p>
+<h2 id="a.3-matched-procedure-names-index-operations-of-population-c">A.3
+Matched procedure names (index operations of population C)</h2>
+<p>63 distinct names, 1,690 operations.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>group</th>
+<th>procedure name</th>
+<th>operations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>colorectal</td>
+<td>COLECTOMY, SIGMOID, LAPAROSCOPY-ASSISTED</td>
+<td>107</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>ILEOCOLECTOMY, LAPAROSCOPIC ASSISTED</td>
+<td>45</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>PROCTOCOLECTOMY, TOTAL, LAPAROSCOPIC, ROBOT-ASSISTED</td>
+<td>39</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>COLECTOMY, PARTIAL, LAPAROSCOPIC, WITH END COLOSTOMY CREATION</td>
+<td>36</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>COLECTOMY, RIGHT, PARTIAL, LAPAROSCOPIC, WITH TERMINAL ILEUM REMOVAL
+AND ILEOCOLOSTOMY</td>
+<td>27</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>COLECTOMY, TOTAL, ABDOMINAL, WITH ILEOSTOMY OR ILEOPROCTOSTOMY
+CREATION, WITHOUT PROCTECTOMY</td>
+<td>23</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>COLECTOMY</td>
+<td>21</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>COLECTOMY, LEFT, LAPAROSCOPY-ASSISTED</td>
+<td>21</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>COLECTOMY, ABDOMINAL, TOTAL, WITH ILEOSTOMY OR ILEOPROCTOSTOMY</td>
+<td>16</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>HEMICOLECTOMY, RIGHT, LAPAROSCOPIC</td>
+<td>16</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>RESECTION, RECTUM, LOW ANTERIOR, ROBOT-ASSISTED</td>
+<td>16</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>RESECTION, RECTUM, LOW ANTERIOR, LAPAROSCOPIC</td>
+<td>8</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>COLECTOMY, RIGHT, LAPAROSCOPIC</td>
+<td>6</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>PROCTOCOLECTOMY, TOTAL, LAPAROSCOPY-ASSISTED</td>
+<td>6</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>COLECTOMY, SUBTOTAL, LAPAROSCOPIC-ASSISTED</td>
+<td>5</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>HEMICOLECTOMY, LEFT</td>
+<td>5</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>PROCTOCOLECTOMY</td>
+<td>5</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>RESECTION, ABDOMINOPERINEAL, ROBOT-ASSISTED</td>
+<td>5</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>RESECTION, RECTUM, LOW ANTERIOR</td>
+<td>4</td>
+</tr>
+<tr>
+<td>colorectal</td>
+<td>HEMICOLECTOMY, RIGHT</td>
+<td>2</td>
+</tr>
+<tr>
+<td>upper gastrointestinal</td>
+<td>GASTRECTOMY, PARTIAL, LAPAROSCOPIC</td>
+<td>28</td>
+</tr>
+<tr>
+<td>upper gastrointestinal</td>
+<td>GASTRECTOMY, SUBTOTAL, LAPAROSCOPIC</td>
+<td>6</td>
+</tr>
+<tr>
+<td>upper gastrointestinal</td>
+<td>GASTRECTOMY, LAPAROSCOPIC</td>
+<td>5</td>
+</tr>
+<tr>
+<td>upper gastrointestinal</td>
+<td>ESOPHAGECTOMY, PARTIAL, LAPAROSCOPIC</td>
+<td>4</td>
+</tr>
+<tr>
+<td>upper gastrointestinal</td>
+<td>ESOPHAGECTOMY</td>
+<td>1</td>
+</tr>
+<tr>
+<td>upper gastrointestinal</td>
+<td>GASTRECTOMY, TOTAL</td>
+<td>1</td>
+</tr>
+<tr>
+<td>hepatopancreatobiliary</td>
+<td>PANCREATECTOMY, DISTAL, SUBTOTAL, WITH SPLENECTOMY</td>
+<td>39</td>
+</tr>
+<tr>
+<td>hepatopancreatobiliary</td>
+<td>WHIPPLE PROCEDURE, LAPAROSCOPIC</td>
+<td>33</td>
+</tr>
+<tr>
+<td>hepatopancreatobiliary</td>
+<td>WHIPPLE PROCEDURE</td>
+<td>19</td>
+</tr>
+<tr>
+<td>hepatopancreatobiliary</td>
+<td>LAPAROSCOPY, DIAGNOSTIC, WITH EXPLORATORY LAPAROTOMY AND LIVER
+RESECTION</td>
+<td>14</td>
+</tr>
+<tr>
+<td>hepatopancreatobiliary</td>
+<td>LAPAROSCOPY, EXPLORATORY, WITH LIVER RESECTION</td>
+<td>10</td>
+</tr>
+<tr>
+<td>hepatopancreatobiliary</td>
+<td>PANCREATECTOMY, LAPAROSCOPIC</td>
+<td>3</td>
+</tr>
+<tr>
+<td>hepatopancreatobiliary</td>
+<td>PANCREATECTOMY, OPEN</td>
+<td>1</td>
+</tr>
+<tr>
+<td>cystectomy</td>
+<td>CYSTECTOMY</td>
+<td>37</td>
+</tr>
+<tr>
+<td>cystectomy</td>
+<td>CYSTECTOMY, TOTAL, WITH ILEAL CONDUIT CONSTRUCTION</td>
+<td>13</td>
+</tr>
+<tr>
+<td>cystectomy</td>
+<td>CYSTECTOMY, LAPAROSCOPIC</td>
+<td>7</td>
+</tr>
+<tr>
+<td>nephrectomy or nephroureterectomy</td>
+<td>NEPHRECTOMY, RADICAL, LAPAROSCOPIC</td>
+<td>71</td>
+</tr>
+<tr>
+<td>nephrectomy or nephroureterectomy</td>
+<td>NEPHRECTOMY, PARTIAL, ROBOT-ASSISTED, LAPAROSCOPIC</td>
+<td>61</td>
+</tr>
+<tr>
+<td>nephrectomy or nephroureterectomy</td>
+<td>NEPHRECTOMY, LAPAROSCOPIC</td>
+<td>52</td>
+</tr>
+<tr>
+<td>nephrectomy or nephroureterectomy</td>
+<td>NEPHRECTOMY, RADICAL</td>
+<td>37</td>
+</tr>
+<tr>
+<td>nephrectomy or nephroureterectomy</td>
+<td>NEPHROURETERECTOMY, LAPAROSCOPIC</td>
+<td>31</td>
+</tr>
+<tr>
+<td>nephrectomy or nephroureterectomy</td>
+<td>NEPHRECTOMY, PARTIAL, LAPAROSCOPIC</td>
+<td>30</td>
+</tr>
+<tr>
+<td>nephrectomy or nephroureterectomy</td>
+<td>NEPHRECTOMY</td>
+<td>26</td>
+</tr>
+<tr>
+<td>nephrectomy or nephroureterectomy</td>
+<td>NEPHRECTOMY, PARTIAL, OPEN</td>
+<td>15</td>
+</tr>
+<tr>
+<td>nephrectomy or nephroureterectomy</td>
+<td>NEPHROURETERECTOMY, LAPAROSCOPIC, ROBOT-ASSISTED</td>
+<td>9</td>
+</tr>
+<tr>
+<td>nephrectomy or nephroureterectomy</td>
+<td>DA VINCI XI- NEPHRECTOMY, RADICAL, ROBOT-ASSISTED</td>
+<td>6</td>
+</tr>
+<tr>
+<td>nephrectomy or nephroureterectomy</td>
+<td>NEPHRECTOMY, LAPAROSCOPIC, WITH TOTAL URETERECTOMY</td>
+<td>2</td>
+</tr>
+<tr>
+<td>nephrectomy or nephroureterectomy</td>
+<td>NEPHRECTOMY, LAPAROSCOPIC, WITH RETROPERITONEAL LYMPHADENECTOMY</td>
+<td>1</td>
+</tr>
+<tr>
+<td>prostatectomy</td>
+<td>DA VINCI XI- PROSTATECTOMY, RADICAL, ROBOT-ASSISTED</td>
+<td>36</td>
+</tr>
+<tr>
+<td>prostatectomy</td>
+<td>PROSTATECTOMY, ROBOT-ASSISTED</td>
+<td>33</td>
+</tr>
+<tr>
+<td>prostatectomy</td>
+<td>DA VINCI SI- PROSTATECTOMY, RADICAL, ROBOT-ASSISTED</td>
+<td>8</td>
+</tr>
+<tr>
+<td>prostatectomy</td>
+<td>PROSTATECTOMY, RADICAL</td>
+<td>2</td>
+</tr>
+<tr>
+<td>hysterectomy</td>
+<td>HYSTERECTOMY, TOTAL, ABDOMINAL, ROBOT-ASSISTED, LAPAROSCOPIC, WITH
+BSO</td>
+<td>148</td>
+</tr>
+<tr>
+<td>hysterectomy</td>
+<td>HYSTERECTOMY, TOTAL, ABDOMINAL</td>
+<td>130</td>
+</tr>
+<tr>
+<td>hysterectomy</td>
+<td>HYSTERECTOMY, TOTAL ABDOMINAL, WITH BILATERAL SALPINGO-OOPHORECTOMY,
+WITH LYMPHADENECTOMY</td>
+<td>77</td>
+</tr>
+<tr>
+<td>hysterectomy</td>
+<td>HYSTERECTOMY, TOTAL, ABDOMINAL, WITH BILATERAL
+SALPINGO-OOPHORECTOMY</td>
+<td>22</td>
+</tr>
+<tr>
+<td>hysterectomy</td>
+<td>HYSTERECTOMY, RADICAL, WITH LYMPHADENECTOMY</td>
+<td>15</td>
+</tr>
+<tr>
+<td>hysterectomy</td>
+<td>HYSTERECTOMY, ABDOMINAL, LAPAROSCOPIC</td>
+<td>12</td>
+</tr>
+<tr>
+<td>hysterectomy</td>
+<td>HYSTERECTOMY, TOTAL, ABDOMINAL, RADICAL</td>
+<td>7</td>
+</tr>
+<tr>
+<td>hysterectomy</td>
+<td>HYSTERECTOMY, TOTAL, ABDOMINAL, WITH BILATERAL
+SALPINGO-OOPHORECTOMY, WITH OMENTECTOMY AND LYMPHADENECTOMY</td>
+<td>2</td>
+</tr>
+<tr>
+<td>exenteration, cytoreduction or HIPEC</td>
+<td>HYSTERECTOMY, TOTAL, ABDOMINAL, WITH BSO AND NEOPLASM DEBULKING</td>
+<td>161</td>
+</tr>
+<tr>
+<td>exenteration, cytoreduction or HIPEC</td>
+<td>HIPEC - CHEMOTHERAPY, INTRAPERITONEAL, HYPERTHERMIC</td>
+<td>43</td>
+</tr>
+<tr>
+<td>exenteration, cytoreduction or HIPEC</td>
+<td>EXENTERATION, PELVIS</td>
+<td>19</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a.4-non-elective-status">A.4 Non-elective status</h2>
+<p>Non-elective = D1 or D3. D1: an emergency-department vital-signs
+flowsheet record (FLO_NAME or FLO_DISPLAY_NAME matching
+<code>ED Vitals</code> or <code>ED Tech Vitals</code> as whole words) in
+the 24 hours before operating-room entry. D3: patient class Inpatient
+Admission with admission 0–24 hours before operating-room entry.</p>
+<p><code>R/UC0b_extract.R</code>, lines 41–41 (verbatim):</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>  <span class="dv">41</span> <span class="sc">|</span>       x[, ed <span class="sc">:=</span> LOG_ID <span class="sc">%in%</span> ids_c0 <span class="sc">&amp;</span> (<span class="fu">grepl</span>(<span class="st">&quot;</span><span class="sc">\\</span><span class="st">bED (TECH )?VITALS</span><span class="sc">\\</span><span class="st">b&quot;</span>, <span class="fu">toupper</span>(FLO_NAME), <span class="at">perl =</span> <span class="cn">TRUE</span>) <span class="sc">|</span> <span class="fu">grepl</span>(<span class="st">&quot;</span><span class="sc">\\</span><span class="st">bED (TECH )?VITALS</span><span class="sc">\\</span><span class="st">b&quot;</span>, <span class="fu">toupper</span>(FLO_DISPLAY_NAME), <span class="at">perl =</span> <span class="cn">TRUE</span>))]</span></code></pre></div>
+<p><code>R/UC0b3_exposure.R</code>, lines 71–75 (verbatim):</p>
+<div class="sourceCode" id="cb7"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>  <span class="dv">71</span> <span class="sc">|</span> ed <span class="ot">&lt;-</span> <span class="fu">rbind</span>(<span class="fu">rd_parts</span>(<span class="st">&quot;uc0b_ed_parts&quot;</span>), <span class="fu">rd_parts</span>(<span class="st">&quot;uc0b2_ed_parts&quot;</span>), <span class="at">fill =</span> <span class="cn">TRUE</span>)[LOG_ID <span class="sc">%in%</span> d<span class="sc">$</span>LOG_ID]; ed[, t <span class="sc">:=</span> <span class="fu">parse_dt</span>(RECORDED_TIME, <span class="st">&quot;RECORDED_TIME&quot;</span>)]</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>  <span class="dv">72</span> <span class="sc">|</span> ed <span class="ot">&lt;-</span> <span class="fu">merge</span>(<span class="fu">unique</span>(ed), d[, .(LOG_ID, in_or)], <span class="at">by =</span> <span class="st">&quot;LOG_ID&quot;</span>)[<span class="sc">!</span><span class="fu">is.na</span>(t) <span class="sc">&amp;</span> <span class="sc">!</span><span class="fu">is.na</span>(in_or) <span class="sc">&amp;</span> t <span class="sc">&gt;=</span> in_or <span class="sc">-</span> <span class="dv">86400</span> <span class="sc">&amp;</span> t <span class="sc">&lt;</span> in_or]</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>  <span class="dv">73</span> <span class="sc">|</span> d[, <span class="st">`</span><span class="at">:=</span><span class="st">`</span>(<span class="at">D1 =</span> <span class="fu">as.integer</span>(LOG_ID <span class="sc">%in%</span> ed<span class="sc">$</span>LOG_ID), <span class="at">adm2or =</span> <span class="fu">as.numeric</span>(<span class="fu">difftime</span>(in_or, adm, <span class="at">units =</span> <span class="st">&quot;hours&quot;</span>)))]</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>  <span class="dv">74</span> <span class="sc">|</span> d[, D3 <span class="sc">:=</span> <span class="fu">as.integer</span>(PATIENT_CLASS_NM <span class="sc">%in%</span> <span class="st">&quot;Inpatient Admission&quot;</span> <span class="sc">&amp;</span> <span class="sc">!</span><span class="fu">is.na</span>(adm2or) <span class="sc">&amp;</span> adm2or <span class="sc">&gt;=</span> <span class="dv">0</span> <span class="sc">&amp;</span> adm2or <span class="sc">&lt;=</span> <span class="dv">24</span>)]</span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>  <span class="dv">75</span> <span class="sc">|</span> d[, nonelective <span class="sc">:=</span> <span class="fu">as.integer</span>(D1 <span class="sc">==</span> <span class="dv">1</span> <span class="sc">|</span> D3 <span class="sc">==</span> <span class="dv">1</span>)]</span></code></pre></div>
+<p>In population C: D1 36, D3 30, non-elective 48 of 1,690.</p>
+<h2 id="a.5-any-malignancy">A.5 Any malignancy</h2>
+<p><code>R/UC0b_lib.R</code>, lines 42–44 (verbatim):</p>
+<div class="sourceCode" id="cb8"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>  <span class="dv">42</span> <span class="sc">|</span> UC0B_ANY_ICD <span class="ot">&lt;-</span> <span class="st">&quot;^1[4-9][0-9]|^20[0-8]|^C[0-8][0-9]|^C9[0-6]&quot;</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  <span class="dv">43</span> <span class="sc">|</span> UC0B_ANY_NAME <span class="ot">&lt;-</span> <span class="st">&quot;malignant|carcinoma|cancer|sarcoma|lymphoma|leukemia|leukaemia|myeloma|melanoma|neoplasm debulking&quot;</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>  <span class="dv">44</span> <span class="sc">|</span> UC0B_ANY_EXCL <span class="ot">&lt;-</span> <span class="st">&quot;history of|family history|benign|in situ|uncertain|screening|carcinoma in situ&quot;</span></span></code></pre></div>
+<p><code>R/UC0b3_lib.R</code>, lines 47–47 (verbatim):</p>
+<div class="sourceCode" id="cb9"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>  <span class="dv">47</span> <span class="sc">|</span> UC0B3_ANY_EXCL <span class="ot">&lt;-</span> <span class="fu">paste0</span>(UC0B_ANY_EXCL, <span class="st">&quot;|hypertens|increased cancer syndrome&quot;</span>)</span></code></pre></div>
+<p>Any malignancy (r3 definition) is recorded for 830 of the 1,690
+patients (from diagnoses of the index visit or any diagnosis record of
+the patient).</p>
+<p><strong>The 40 most frequent matched diagnosis names, as
+reviewed</strong> (revision r2 population, n = 1,691, r2 definition; the
+same code as <code>R/UC0b2_exposure.R</code>, lines 95–102; operations =
+index operations with the name in the index visit or any diagnosis
+record of the patient). After this review, r3 added the exclusion terms
+<code>hypertens</code> and <code>increased cancer syndrome</code>; names
+affected are marked.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>rank</th>
+<th>diagnosis name</th>
+<th>operations</th>
+<th>excluded in r3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>endometrial cancer (cms-hcc)</td>
+<td>123</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2</td>
+<td>prostate cancer (cms-hcc)</td>
+<td>96</td>
+<td>no</td>
+</tr>
+<tr>
+<td>3</td>
+<td>malignant neoplasm of ovary, unspecified laterality (cms-hcc)</td>
+<td>57</td>
+<td>no</td>
+</tr>
+<tr>
+<td>4</td>
+<td>renal cell carcinoma of right kidney (cms-hcc)</td>
+<td>57</td>
+<td>no</td>
+</tr>
+<tr>
+<td>5</td>
+<td>ovarian cancer (cms-hcc)</td>
+<td>53</td>
+<td>no</td>
+</tr>
+<tr>
+<td>6</td>
+<td>malignant neoplasm of trigone of urinary bladder (cms-hcc)</td>
+<td>43</td>
+<td>no</td>
+</tr>
+<tr>
+<td>7</td>
+<td>renal cell carcinoma of left kidney (cms-hcc)</td>
+<td>43</td>
+<td>no</td>
+</tr>
+<tr>
+<td>8</td>
+<td>bladder cancer (cms-hcc)</td>
+<td>28</td>
+<td>no</td>
+</tr>
+<tr>
+<td>9</td>
+<td>peritoneal carcinomatosis (cms-hcc)</td>
+<td>27</td>
+<td>no</td>
+</tr>
+<tr>
+<td>10</td>
+<td>malignant neoplasm of urinary bladder, unspecified site
+(cms-hcc)</td>
+<td>24</td>
+<td>no</td>
+</tr>
+<tr>
+<td>11</td>
+<td>endometrial adenocarcinoma (cms-hcc)</td>
+<td>23</td>
+<td>no</td>
+</tr>
+<tr>
+<td>12</td>
+<td>renal cell carcinoma, unspecified laterality (cms-hcc)</td>
+<td>21</td>
+<td>no</td>
+</tr>
+<tr>
+<td>13</td>
+<td>uterine cancer (cms-hcc)</td>
+<td>21</td>
+<td>no</td>
+</tr>
+<tr>
+<td>14</td>
+<td>cancer related pain</td>
+<td>20</td>
+<td>no</td>
+</tr>
+<tr>
+<td>15</td>
+<td>renal cell carcinoma (cms-hcc)</td>
+<td>20</td>
+<td>no</td>
+</tr>
+<tr>
+<td>16</td>
+<td>urothelial carcinoma (cms-hcc)</td>
+<td>18</td>
+<td>no</td>
+</tr>
+<tr>
+<td>17</td>
+<td>cervical cancer (cms-hcc)</td>
+<td>17</td>
+<td>no</td>
+</tr>
+<tr>
+<td>18</td>
+<td>malignant neoplasm of cervix, unspecified site (cms-hcc)</td>
+<td>16</td>
+<td>no</td>
+</tr>
+<tr>
+<td>19</td>
+<td>urothelial cancer (cms-hcc)</td>
+<td>16</td>
+<td>no</td>
+</tr>
+<tr>
+<td>20</td>
+<td>gynecologic malignancy (cms-hcc)</td>
+<td>10</td>
+<td>no</td>
+</tr>
+<tr>
+<td>21</td>
+<td>malignant neoplasm of both ovaries (cms-hcc)</td>
+<td>10</td>
+<td>no</td>
+</tr>
+<tr>
+<td>22</td>
+<td>renal pelvis transitional cell malignant neoplasm, left
+(cms-hcc)</td>
+<td>10</td>
+<td>no</td>
+</tr>
+<tr>
+<td>23</td>
+<td>carcinomatosis (cms-hcc)</td>
+<td>9</td>
+<td>no</td>
+</tr>
+<tr>
+<td>24</td>
+<td>malignant neoplasm of endocervix (cms-hcc)</td>
+<td>9</td>
+<td>no</td>
+</tr>
+<tr>
+<td>25</td>
+<td>endometrial carcinoma (cms-hcc)</td>
+<td>8</td>
+<td>no</td>
+</tr>
+<tr>
+<td>26</td>
+<td>endometrioid adenocarcinoma of uterus (cms-hcc)</td>
+<td>8</td>
+<td>no</td>
+</tr>
+<tr>
+<td>27</td>
+<td>malignant neoplasm of endometrium (cms-hcc)</td>
+<td>8</td>
+<td>no</td>
+</tr>
+<tr>
+<td>28</td>
+<td>malignant neoplasm of left ovary (cms-hcc)</td>
+<td>8</td>
+<td>no</td>
+</tr>
+<tr>
+<td>29</td>
+<td>neoplastic malignant related fatigue</td>
+<td>8</td>
+<td>no</td>
+</tr>
+<tr>
+<td>30</td>
+<td>adenocarcinoma (cms-hcc)</td>
+<td>7</td>
+<td>no</td>
+</tr>
+<tr>
+<td>31</td>
+<td>malignant gastrointestinal stromal tumor (gist) of stomach
+(cms-hcc)</td>
+<td>7</td>
+<td>no</td>
+</tr>
+<tr>
+<td>32</td>
+<td>malignant neoplasm of prostate (cms-hcc)</td>
+<td>7</td>
+<td>no</td>
+</tr>
+<tr>
+<td>33</td>
+<td>malignant neoplasm of uterus, unspecified site (cms-hcc)</td>
+<td>7</td>
+<td>no</td>
+</tr>
+<tr>
+<td>34</td>
+<td>renal cancer (cms-hcc)</td>
+<td>7</td>
+<td>no</td>
+</tr>
+<tr>
+<td>35</td>
+<td>renal pelvis transitional cell malignant neoplasm, right
+(cms-hcc)</td>
+<td>7</td>
+<td>no</td>
+</tr>
+<tr>
+<td>36</td>
+<td>cancer (cms-hcc)</td>
+<td>6</td>
+<td>no</td>
+</tr>
+<tr>
+<td>37</td>
+<td>cancer of kidney (cms-hcc)</td>
+<td>6</td>
+<td>no</td>
+</tr>
+<tr>
+<td>38</td>
+<td>leiomyosarcoma (cms-hcc)</td>
+<td>6</td>
+<td>no</td>
+</tr>
+<tr>
+<td>39</td>
+<td>malignant neoplasm of overlapping sites of cervix (cms-hcc)</td>
+<td>6</td>
+<td>no</td>
+</tr>
+<tr>
+<td>40</td>
+<td>malignant neoplasm of right ovary (cms-hcc)</td>
+<td>6</td>
+<td>no</td>
+</tr>
+</tbody>
+</table>
+<h1 id="appendix-b.-o3-name-rules-for-returns-to-the-operating-room">Appendix
+B. O3: name rules for returns to the operating room</h1>
+<p>Generated by <code>R/U28_appendix.R</code> from the code only. The
+appendix is not built from procedures recorded in population C, which
+are outcome data.</p>
+<p><strong>Further procedure records.</strong> A further procedure
+record is another operation (LOG_ID) of the same patient (MRN) whose
+operating-room entry is after the index operation’s operating-room exit
+and before the index discharge:</p>
+<p><code>R/U24_lib.R</code>, lines 89–100 (verbatim):</p>
+<div class="sourceCode" id="cb10"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>  <span class="dv">89</span> <span class="sc">|</span> <span class="co"># ---------- 同次住院再次手术 ----------</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>  <span class="dv">90</span> <span class="sc">|</span> <span class="co"># 同一 MRN 的另一个 LOG_ID，其 IN_OR_DTTM 在本台 OUT_OR_DTTM 之后、本次 HOSP_DISCH_TIME 之前（与 N1 的「同次住院再次手术」规则相同）</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>  <span class="dv">91</span> <span class="sc">|</span> REOP_EXCL <span class="ot">&lt;-</span> <span class="fu">paste0</span>(<span class="st">&quot;</span><span class="sc">\\</span><span class="st">b(&quot;</span>, <span class="fu">paste</span>(<span class="fu">c</span>(<span class="st">&quot;TRACHEOSTOMY&quot;</span>, <span class="st">&quot;GASTROSTOMY&quot;</span>, <span class="st">&quot;CENTRAL LINE&quot;</span>, <span class="st">&quot;PORT&quot;</span>, <span class="st">&quot;CATHETER&quot;</span>, <span class="st">&quot;BRONCHOSCOPY&quot;</span>, <span class="st">&quot;ENDOSCOPY&quot;</span>, <span class="st">&quot;EGD&quot;</span>, <span class="st">&quot;COLONOSCOPY&quot;</span>, <span class="st">&quot;WOUND VAC&quot;</span>, <span class="st">&quot;DRESSING&quot;</span>), <span class="at">collapse =</span> <span class="st">&quot;|&quot;</span>), <span class="st">&quot;)</span><span class="sc">\\</span><span class="st">b&quot;</span>)</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>  <span class="dv">92</span> <span class="sc">|</span> reop_pairs <span class="ot">&lt;-</span> <span class="cf">function</span>(ids) {</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>  <span class="dv">93</span> <span class="sc">|</span>   info <span class="ot">&lt;-</span> <span class="fu">unique</span>(<span class="fu">fread</span>(<span class="fu">find_file</span>(<span class="st">&quot;patient_information&quot;</span>), <span class="at">select =</span> <span class="fu">c</span>(<span class="st">&quot;LOG_ID&quot;</span>, <span class="st">&quot;MRN&quot;</span>, <span class="st">&quot;IN_OR_DTTM&quot;</span>, <span class="st">&quot;OUT_OR_DTTM&quot;</span>, <span class="st">&quot;HOSP_DISCH_TIME&quot;</span>, <span class="st">&quot;PRIMARY_PROCEDURE_NM&quot;</span>),</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>  <span class="dv">94</span> <span class="sc">|</span>                        <span class="at">colClasses =</span> <span class="st">&quot;character&quot;</span>, <span class="at">na.strings =</span> NA_STRINGS, <span class="at">showProgress =</span> <span class="cn">FALSE</span>), <span class="at">by =</span> <span class="st">&quot;LOG_ID&quot;</span>)</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>  <span class="dv">95</span> <span class="sc">|</span>   info[, <span class="st">`</span><span class="at">:=</span><span class="st">`</span>(<span class="at">in_or =</span> <span class="fu">parse_dt</span>(IN_OR_DTTM, <span class="st">&quot;IN_OR_DTTM&quot;</span>), <span class="at">out_or =</span> <span class="fu">parse_dt</span>(OUT_OR_DTTM, <span class="st">&quot;OUT_OR_DTTM&quot;</span>), <span class="at">disch =</span> <span class="fu">parse_dt</span>(HOSP_DISCH_TIME, <span class="st">&quot;HOSP_DISCH_TIME&quot;</span>))]</span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>  <span class="dv">96</span> <span class="sc">|</span>   me <span class="ot">&lt;-</span> info[LOG_ID <span class="sc">%in%</span> ids, .(LOG_ID, MRN, out_or, disch)]</span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>  <span class="dv">97</span> <span class="sc">|</span>   oth <span class="ot">&lt;-</span> info[MRN <span class="sc">%in%</span> me<span class="sc">$</span>MRN, .(MRN, <span class="at">LOG_ID2 =</span> LOG_ID, <span class="at">in_or2 =</span> in_or, <span class="at">name2 =</span> PRIMARY_PROCEDURE_NM)]</span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>  <span class="dv">98</span> <span class="sc">|</span>   x <span class="ot">&lt;-</span> <span class="fu">merge</span>(me, oth, <span class="at">by =</span> <span class="st">&quot;MRN&quot;</span>, <span class="at">allow.cartesian =</span> <span class="cn">TRUE</span>)[LOG_ID2 <span class="sc">!=</span> LOG_ID <span class="sc">&amp;</span> <span class="sc">!</span><span class="fu">is.na</span>(in_or2) <span class="sc">&amp;</span> <span class="sc">!</span><span class="fu">is.na</span>(out_or) <span class="sc">&amp;</span> <span class="sc">!</span><span class="fu">is.na</span>(disch) <span class="sc">&amp;</span> in_or2 <span class="sc">&gt;</span> out_or <span class="sc">&amp;</span> in_or2 <span class="sc">&lt;</span> disch]</span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a>  <span class="dv">99</span> <span class="sc">|</span>   x[, minor <span class="sc">:=</span> <span class="fu">grepl</span>(REOP_EXCL, <span class="fu">toupper</span>(name2), <span class="at">perl =</span> <span class="cn">TRUE</span>)]</span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a> <span class="dv">100</span> <span class="sc">|</span>   x[, .(LOG_ID, LOG_ID2, name2, minor)]</span></code></pre></div>
+<p><strong>U24 minor-procedure rule</strong> (<code>REOP_EXCL</code>,
+line 91): the upper-cased procedure name contains any of the listed
+terms as a whole word or phrase (<code>\b(...)\b</code>), for example
+TRACHEOSTOMY, PORT or DRESSING anywhere in the name.</p>
+<p><strong>U24b H2c rule</strong> (used for O3):</p>
+<p><code>R/U24b_lib.R</code>, lines 68–70 (verbatim):</p>
+<div class="sourceCode" id="cb11"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>  <span class="dv">68</span> <span class="sc">|</span> <span class="co"># ---------- 回手术室的手术（H2c）：在 U24 敏感性定义之外再排除介入、置管、诊断性操作 ----------</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>  <span class="dv">69</span> <span class="sc">|</span> REOP_EXCL2 <span class="ot">&lt;-</span> <span class="st">&quot;^(IR|GI)</span><span class="sc">\\</span><span class="st">b|</span><span class="sc">\\</span><span class="st">b(INSERTION, DRAIN|THORACENTESIS|PERICARDIOCENTESIS|ECHOCARDIOGRAM|ERCP|SIGMOIDOSCOPY|POUCHOSCOPY|FILTER, INFERIOR VENA CAVA|ASPIRATION BONE MARROW|TUBE CHECK|CYSTOSCOPY)</span><span class="sc">\\</span><span class="st">b&quot;</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>  <span class="dv">70</span> <span class="sc">|</span> h2c_keep <span class="ot">&lt;-</span> <span class="cf">function</span>(rp) <span class="sc">!</span>rp<span class="sc">$</span>minor <span class="sc">&amp;</span> <span class="sc">!</span><span class="fu">grepl</span>(REOP_EXCL2, <span class="fu">toupper</span>(rp<span class="sc">$</span>name2), <span class="at">perl =</span> <span class="cn">TRUE</span>)</span></code></pre></div>
+<ul>
+<li>A further procedure counts for O3 only if it is not minor under the
+U24 rule and does not match <code>REOP_EXCL2</code>.</li>
+<li><code>^(IR|GI)\b</code>: the upper-cased name starts with the prefix
+IR or GI followed by a word boundary (for example a name beginning “IR”
+or “GI”); IR or GI elsewhere in the name does not match this part.</li>
+<li>The other terms match as whole words or phrases anywhere in the
+upper-cased name: INSERTION, DRAIN; THORACENTESIS; PERICARDIOCENTESIS;
+ECHOCARDIOGRAM; ERCP; SIGMOIDOSCOPY; POUCHOSCOPY; FILTER, INFERIOR VENA
+CAVA; ASPIRATION BONE MARROW; TUBE CHECK; CYSTOSCOPY.</li>
+<li>The rules were derived in gastrointestinal surgery (R0) and are
+applied mechanically to all procedure names in population C.</li>
+<li>O3 is missing (and the patient excluded from O3) when the discharge
+time is missing or earlier than leaving the operating room (protocol
+§4).</li>
+</ul>
+<h1 id="appendix-c.-mpog-bp-03-specification-text-record">Appendix C.
+MPOG BP-03 specification (text record)</h1>
+<p><strong>Source.</strong> MPOG measure specification BP-03,
+https://measures.mpog.org/Spec/Public/34.</p>
+<p><strong>Access.</strong> The page was read on 21 and 22 October 2026
+with a web reader. On 22 October 2026, automated retrieval returned only
+a login form, so no copy of the page could be archived. The text below
+records what was displayed. Quotation marks mark wording reported
+verbatim by the reader; the other items are paraphrases.</p>
+<p><strong>Version history.</strong></p>
+<ul>
+<li>Published 2019.</li>
+<li>Revisions concerning exclusions:
+<ul>
+<li>6/21/2021: obstetric anaesthesia type phenotype considered; valid
+measure duration added.</li>
+<li>6/09/2022: new phenotype “Preop Blood Pressure Mean” used.</li>
+<li>7/12/2022: first in-room blood pressure added as a backup to the
+preoperative mean blood pressure.</li>
+</ul></li>
+<li>Last reviewed 9/26/2022; quality committee vote “Continue as is”;
+next review listed as 2025.</li>
+</ul>
+<p><strong>Key definitions.</strong></p>
+<ul>
+<li><strong>Description:</strong> intraoperative hypotension avoided,
+i.e. cumulative time with MAP below 65 mmHg “&lt;15 minutes
+cumulatively”.</li>
+<li><strong>Success criteria:</strong>
+<ul>
+<li>“MAP &lt;65mmHG that does not exceed cumulative time of 15 minutes”,
+or</li>
+<li>“MAP ≥65mmHG throughout case length”.</li>
+</ul></li>
+<li><strong>Threshold:</strong> 90%.</li>
+<li><strong>Inclusions:</strong> all adult patients requiring
+anaesthesia. <strong>Exclusions:</strong> field blank.</li>
+<li><strong>Measure time period:</strong> anaesthesia start to patient
+out of room.
+<ul>
+<li>The start is the first blood-pressure reading after the latest of
+anaesthesia start, patient in room and data-capture start.</li>
+<li>The end is patient out of room, then data-capture end, then
+anaesthesia end.</li>
+<li>Only valid MPOG cases are included.</li>
+</ul></li>
+<li><strong>Artefacts:</strong> values come from the Blood Pressure
+Observations phenotype, which removes artefacts. If a minute has several
+values and one is an artefact, the valid value is used.</li>
+<li><strong>Two methods:</strong> when two blood-pressure monitoring
+methods are present, “the higher MAP will be used to determine measure
+compliance”.</li>
+<li><strong>Gaps:</strong> “the last MAP prior to the gap will be
+applied for up to 5 minutes”. At the end of the period, the
+carry-forward is limited to 5 minutes or the measure end time, whichever
+is shorter.</li>
+<li><strong>Provider attribution:</strong> all providers on a case whose
+individual cumulative time below 65 mmHg exceeds 15 minutes.</li>
+</ul>
+<h1 id="appendix-d.-u27-simulation-summary-u27-r2-with-the-r1r2-comparison">Appendix
+D. U27 simulation summary (U27 r2, with the r1–r2 comparison)</h1>
+<p>English summary of <code>output_safe/U27_power_v2_r2.md</code> (U27
+r2, tag <code>u27-power-r2</code>, commit ee9c6b1). The r2 plan and code
+were committed before r2 was run (tag <code>u27-power-r2-plan</code>,
+commit 68284a7). The first run, U27 r1 (tag <code>u27-power-r1</code>,
+commit 174939a; plan and code a2f7b19, with a later pre-run commit
+264665e that changed only result saving and the run driver), is
+retained. Outcomes were simulated; no real outcome of population C was
+read.</p>
+<h2 id="what-changed-between-r1-and-r2">What changed between r1 and
+r2</h2>
+<ul>
+<li><strong>r2 uses the registered procedure grouping in the core
+set:</strong> gastrointestinal 577 (colorectal, upper gastrointestinal,
+hepatopancreatobiliary), urological 477 (cystectomy, nephrectomy or
+nephroureterectomy, prostatectomy), hysterectomy 413, and exenteration,
+cytoreduction or HIPEC 223. The counts are asserted in the code.</li>
+<li><strong>r1 used a different grouping:</strong> the four broad
+categories of the C0b r3 variable <code>big</code>: gastrointestinal
+577, urological 477, gynaecological 593 and other 43.</li>
+<li>Nothing else changed: scenarios, 1,000 replicates per scenario,
+seeds, outcome generation, R0 coefficients, the seven procedures and the
+selection rule.</li>
+<li>The grouping enters only the core set, that is, CH3a and CH3b when
+an outcome has 45–199 events, and the exploratory Firth estimate when an
+outcome is skipped. The full set uses the eight procedure groups. Event
+counts and all results of CH1 and CH2 were identical between r1 and r2
+in all 13,000 replicates; only CH3a and CH3b changed.</li>
+</ul>
+<h2 id="data-and-generation">Data and generation</h2>
+<ul>
+<li>Population C exposures and covariates (n = 1,690; tag
+c0b-exposure-r3).</li>
+<li>Covariate effects for the covariates shared with R0 (age, sex, ASA
+class, approach, log case duration, hypertension, diabetes, chronic
+kidney disease, anaemia) were taken from R0 models refitted for this
+purpose (post hoc), whose exposure ORs reproduced the reported values:
+O1 primary full model 1.10 (1.04–1.17); O2 non-home discharge, R0
+classification, full model 1.12 (1.05–1.20); O3 return to the operating
+room, Firth 1.14 (1.04–1.23). Any malignancy, non-elective status and
+procedure group had no effect on O2 and O3.</li>
+<li>O1: one intercept per procedure group (eight groups), solved so that
+the expected O1 proportion in each group was 25%. O2 and O3: one common
+intercept, solved so that the expected marginal proportion equalled the
+target rate. Deaths were not simulated, so all 1,690 patients counted
+for O2.</li>
+<li>Outcomes were correlated through a shared patient-level latent
+normal variable (Gaussian copula); the pairwise latent correlation was
+0.2 in the primary scenario.</li>
+<li>Seeds: scenario s (1–13), replicate r:
+<code>set.seed(27000000 + 10000 × s + r)</code>. 1,000 replicates per
+scenario.</li>
+<li>Reproducibility: in r2, the 1,000 replicates of the primary scenario
+were run a second time with the same seeds and agreed exactly, column by
+column. (In r1, the whole run was repeated and all 13,000 replicates
+agreed exactly.)</li>
+</ul>
+<h2 id="scenarios">Scenarios</h2>
+<p>Primary: OR 1.08 per 10 minutes for O1, O2 and O3 (no additional step
+at 15 minutes); O2 5.3% and O3 3.5%; correlation 0.2. Sensitivity
+scenarios changed one feature at a time: OR 1.05 or 1.10; O2 and O3 at
+0.75, 1 or 1.25 times the R0 rates (non-home 64/729, return to the
+operating room 29/730); correlation 0 or 0.4; a pure step at 15 minutes
+(OR 1.3 or 1.5) with no continuous effect; and three null or
+partial-null scenarios.</p>
+<h2 id="analysis-in-each-replicate">Analysis in each replicate</h2>
+<p>CH1 (O1, full set, logistic, Wald); CH2 (likelihood-ratio test of
+linear minutes added to the ≥15-minute indicator and the full set); CH3a
+(O2, logistic, Wald); CH3b (O3, Firth, profile penalised likelihood).
+Adjustment sets were chosen from the simulated event counts (≥200 full
+set; 45–199 core set; &lt;45 skipped, with an exploratory Firth
+estimate). Logistic models that failed the v1.1 rule or the v2.0
+stability check fell back to Firth; Firth failures entered as tested and
+not confirmed. Seven procedures were compared on the same replicates:
+the six fixed sequences with CH1 first, and CH1 as gatekeeper followed
+by Holm.</p>
+<h2 id="results-r2-and-comparison-with-r1">Results (r2) and comparison
+with r1</h2>
+<p>Primary scenario (1,000 replicates; Monte Carlo SE ≤ 1.6 percentage
+points):</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>CH1</th>
+<th>CH2</th>
+<th>CH3a</th>
+<th>CH3b</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stand-alone power (P &lt; 0.05 and OR &gt; 1), r1</td>
+<td>85.0%</td>
+<td>67.4%</td>
+<td>70.3%</td>
+<td>67.9%</td>
+</tr>
+<tr>
+<td>Stand-alone power, r2</td>
+<td>85.0%</td>
+<td>67.4%</td>
+<td>71.4%</td>
+<td>69.5%</td>
+</tr>
+<tr>
+<td>Confirmation under CH1 gatekeeper + Holm, r1</td>
+<td>85.0%</td>
+<td>58.5%</td>
+<td>53.9%</td>
+<td>50.2%</td>
+</tr>
+<tr>
+<td>Confirmation under CH1 gatekeeper + Holm, r2</td>
+<td>85.0%</td>
+<td>59.0%</td>
+<td>55.2%</td>
+<td>51.8%</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>r1</th>
+<th>r2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Expected number confirmed, primary scenario, CH1 gatekeeper +
+Holm</td>
+<td>2.476</td>
+<td>2.510</td>
+</tr>
+<tr>
+<td>Expected number confirmed, primary scenario, six fixed
+sequences</td>
+<td>2.170–2.272</td>
+<td>2.211–2.296</td>
+</tr>
+<tr>
+<td>Probability of falsely confirming at least one true-null hypothesis,
+all seven procedures, five null, partial-null and step-only
+scenarios</td>
+<td>0.016–0.038</td>
+<td>0.017–0.041</td>
+</tr>
+<tr>
+<td>Largest of these probabilities per procedure</td>
+<td>0.029–0.038</td>
+<td>0.030–0.041</td>
+</tr>
+<tr>
+<td>The same probability under CH1 gatekeeper + Holm</td>
+<td>0.020–0.033</td>
+<td>0.021–0.033</td>
+</tr>
+<tr>
+<td>Eligible procedures (threshold 0.05 + 2 Monte Carlo SE = 0.0638 in
+every one of the five scenarios)</td>
+<td>all seven</td>
+<td>all seven</td>
+</tr>
+<tr>
+<td>Selected procedure</td>
+<td>CH1 gatekeeper + Holm (no tie)</td>
+<td>CH1 gatekeeper + Holm (no tie)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Selection rule (fixed before the r1 simulation and unchanged in r2):
+among eligible procedures, the largest expected number confirmed in the
+primary scenario; ties within 0.02 resolved in a pre-specified order.
+<strong>Selected in both runs: CH1 as gatekeeper, then
+Holm.</strong></li>
+<li>Type I error of CH2 under the pure-step mechanism (identical in r1
+and r2): 3.1% (step OR 1.3) and 2.8% (step OR 1.5) for directional
+confirmation (6.0% two-sided).</li>
+<li>Expected number confirmed under the selected procedure, r2: 0.96 (OR
+1.05) to 3.39 (OR 1.10), and 2.41 to 2.76 when only the event rates or
+the outcome correlation changed (r1: 0.95 to 3.37, and 2.37 to
+2.73).</li>
+<li>O2 used the core set in all primary-scenario replicates; O3 used the
+core set in 97.0% and was skipped in 3.0% (18.5% at 0.75 times the R0
+rate). These proportions are identical in r1 and r2, because the event
+counts are identical.</li>
+<li>No logistic or Firth model failed in any of the 13,000 replicates of
+r2 (nor of r1).</li>
+<li>The record kept for the earlier rule: the stand-alone power of CH2
+in the primary scenario was 67.4%, below 80%.</li>
+</ul>
+<h1 id="appendix-e.-code-freeze">Appendix E. Code freeze</h1>
+<p>Generated by <code>R/U28_appendixE.R</code> from the frozen commit
+(protocol §7, step 2).</p>
+<ul>
+<li><strong>Tag:</strong> <code>v3-prereal-freeze-r2</code></li>
+<li><strong>Commit:</strong>
+<code>597159d81cb3b2ab70c9f1be2d33f5408a09fafb</code></li>
+<li><strong>Commit date:</strong> 2026-10-22 19:06:54 +0800</li>
+<li><strong>Masked runs (§7, step 1):</strong> this code was run twice
+on the real data with the outcomes permuted; both runs completed and the
+SHA-256 hashes of all result files were identical. No masked output was
+opened; the masked outputs were deleted after the freeze without being
+opened.</li>
+</ul>
+<p><strong>Analysis files.</strong> All U28 scripts, every library file
+they source (followed recursively), the U28 unit tests, this protocol
+and the list of implementation choices
+(<code>protocol/U28_implementation_choices.md</code>, in Chinese).
+Hashes are of the file contents stored in the frozen commit and do not
+depend on the line-ending setting of a checkout. They can be checked
+with
+<code>git cat-file blob v3-prereal-freeze-r2:&lt;path&gt; | sha256sum</code>.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>File</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>config.R</code></td>
+<td><code>0ea1f9faa3fab3d51e9016e57c839c2e65e4d4338c47c7bf6daa0a97156bb574</code></td>
+</tr>
+<tr>
+<td><code>protocol/OSF_protocol_v3.0_registration.md</code></td>
+<td><code>599b09ba15600575696b96acb569afa3134403a740e811cde64564af5b987beb</code></td>
+</tr>
+<tr>
+<td><code>protocol/U28_implementation_choices.md</code></td>
+<td><code>640909a107456abced187a9444abff9354da0fd8d0d0d67b8e1031610d548763</code></td>
+</tr>
+<tr>
+<td><code>R/U24_lib.R</code></td>
+<td><code>d36c8087d8c1df5211b84b3b1c0e138871a990fa3169266d9a879574e5dcdb32</code></td>
+</tr>
+<tr>
+<td><code>R/U24b_lib.R</code></td>
+<td><code>bef2c69b25c5bb29d351718c2b9a34f82dfa1e78428e986911ef5ac791279f64</code></td>
+</tr>
+<tr>
+<td><code>R/U27_lib.R</code></td>
+<td><code>40b5d1b3541b5463cc2b1251ab124e4217c05ffbd86cc7a1fb08d7d44c64d593</code></td>
+</tr>
+<tr>
+<td><code>R/U28_appendix.R</code></td>
+<td><code>3b77bf9ad46557c4bcadb5f74317975b7979f7d002a98bc8d0e22e3ace13e123</code></td>
+</tr>
+<tr>
+<td><code>R/U28_appendixE.R</code></td>
+<td><code>923d3e43e8102e64b7b7dc612fe0c41dcc60b29aa945b4a9d8f94ed543666e06</code></td>
+</tr>
+<tr>
+<td><code>R/U28_c1.R</code></td>
+<td><code>9d88d072cee1b411e1a3c6d1a3b600685a2ba3c2697e9850f91652f3d3b858f8</code></td>
+</tr>
+<tr>
+<td><code>R/U28_data.R</code></td>
+<td><code>06c1683e2e82a18153e49e9a0f2d03f0f6e0167ed6075d735d0601f720b25f46</code></td>
+</tr>
+<tr>
+<td><code>R/U28_drill.sh</code></td>
+<td><code>a7a9a99a27054d890ff6c9b81c4633eccd3704a5fb131ec596b53b0f6e787417</code></td>
+</tr>
+<tr>
+<td><code>R/U28_eventcount.R</code></td>
+<td><code>84c5fcf986e050ccae8c837fda5664bbca69a4f929c65ced19765d80076bbbc9</code></td>
+</tr>
+<tr>
+<td><code>R/U28_l.R</code></td>
+<td><code>ac112e5768a42aa45a684907d3c35d10a1b7b7a3d605c374bc5150ffb46ac252</code></td>
+</tr>
+<tr>
+<td><code>R/U28_lib_c1.R</code></td>
+<td><code>d25fb2bc6ee5040e52a4c2bbdfd0d23d66875d8dfc21c26f758a4f8c96d275ba</code></td>
+</tr>
+<tr>
+<td><code>R/U28_lib_l.R</code></td>
+<td><code>be1b14db64da7bd9abf92051cdbdfb9b2f4198d5851ea5c7e989e2eb30177ab7</code></td>
+</tr>
+<tr>
+<td><code>R/U28_lib_m.R</code></td>
+<td><code>001c15a92bfbf0bbde30703dd20b871dd4616f1ce77e9ae38f1b851cf29b3538</code></td>
+</tr>
+<tr>
+<td><code>R/U28_m.R</code></td>
+<td><code>410f310339248af6dca1c619ef442f9b4a2e58aa552c65cfc04f61f193b847c7</code></td>
+</tr>
+<tr>
+<td><code>R/U28_m6.R</code></td>
+<td><code>81d2bfa9245c2489aa2bed06e5fc187ca5b9383d32034de5911109a85e011cae</code></td>
+</tr>
+<tr>
+<td><code>R/U28_regcopy.R</code></td>
+<td><code>96673c46171e129c18b1a3a54a903949adeb57258fb3c7909a47d9e99c3c5a36</code></td>
+</tr>
+<tr>
+<td><code>R/U28_regcopy2.R</code></td>
+<td><code>566893a7d54df6f295a54ed5b015e8bb253fa88a936a7241b9dd799ab38a323a</code></td>
+</tr>
+<tr>
+<td><code>R/UC0_lib.R</code></td>
+<td><code>e23b00864ba6131cd3119a8f357eca50dcdfe90e11ea5a222880f1aeaa165cfa</code></td>
+</tr>
+<tr>
+<td><code>R/UC0b_lib.R</code></td>
+<td><code>9e5d0beffe214afff0abb3e7a5ecf37d4dbf47d9f15e5a19a8b73be80db9401b</code></td>
+</tr>
+<tr>
+<td><code>R/UC0b2_lib.R</code></td>
+<td><code>f338b51ffd5420da02e48e9076b71d15b50399517973aa42bde1654ff555a2b4</code></td>
+</tr>
+<tr>
+<td><code>R/UC0b3_lib.R</code></td>
+<td><code>a857835b52c79b5bc37a4835dfb603bc8d643f9bcb5f546fb82230503a8fb86a</code></td>
+</tr>
+<tr>
+<td><code>R_exposure_engine.R</code></td>
+<td><code>8207828b7e3a8d0c1030bc64189fdfa2eaef6f2d44867dff435ac7f331411c8a</code></td>
+</tr>
+<tr>
+<td><code>tests/test_U28_c1.R</code></td>
+<td><code>0df7c9cb592cf68816b8baa9b27b24c5a1c2a0bf97016c0142edfcd509c48bf9</code></td>
+</tr>
+<tr>
+<td><code>tests/test_U28_l.R</code></td>
+<td><code>a7211f25c1d9bc5aa48a87d455f4a8ac083b2185925424ceca2a493a25275905</code></td>
+</tr>
+<tr>
+<td><code>tests/test_U28_m.R</code></td>
+<td><code>25a9727560bf94e88444f8920408f6ac4735e5ead88040929099f718a3552d71</code></td>
+</tr>
+<tr>
+<td><code>tests/test_U28_pipeline.R</code></td>
+<td><code>a34b520128f734e4e185da3969ce581e3cf13b6be45dd8a1181b977ea4279c92</code></td>
+</tr>
+<tr>
+<td><code>U_moduleA_engine.R</code></td>
+<td><code>e3e424b9ebc7a70897456705ff6153da43a11455759810ab45067e3397d74030</code></td>
+</tr>
+<tr>
+<td><code>U_retry.R</code></td>
+<td><code>ec520b76272847371f8ba62b9ba71fd629c0c96a7118492b78a2bfe2b0772ff8</code></td>
+</tr>
+<tr>
+<td><code>U_vitaldb_prep.R</code></td>
+<td><code>aab39d8ecab639ec39cf16178f8fa2cc0a530ecb51c277e8e9343486641cfdc5</code></td>
+</tr>
+<tr>
+<td><code>U10_outcome_guard.R</code></td>
+<td><code>f3aa38aee6f41bf33027a1d317619f4a51600acb86f640003f244f86658592bd</code></td>
+</tr>
+<tr>
+<td><code>U10_T5_lib.R</code></td>
+<td><code>747e0dd7df9d0e662e1798fd5dfd2c88b839363b60bc6bac9e1c42a9e6e48fb9</code></td>
+</tr>
+<tr>
+<td><code>U11_gamma.R</code></td>
+<td><code>b16136be94b164368ae8b01e321a0e95ec990dd3658725b06c918f2d4eee6e55</code></td>
+</tr>
+<tr>
+<td><code>U12_lib.R</code></td>
+<td><code>e660ad6cf0bb87e8f8f6b28dd441fac75096f5c87b358f7a1b9fe0b0eafcb256</code></td>
+</tr>
+<tr>
+<td><code>U15_stability.R</code></td>
+<td><code>bf96e0b82a17e68e9316703502a15ba8240fb5fa191a095253946148393d7eca</code></td>
+</tr>
+<tr>
+<td><code>U9_tools.R</code></td>
+<td><code>c21dde1a5cc6b2cf71bb2a68ac26896013adb2ca0e1ba986656997d44662b4a5</code></td>
+</tr>
+<tr>
+<td><code>U9b_lib.R</code></td>
+<td><code>cf786a0ad0f54ceff0b0ff37c3c5493294e8f9828ee8950794a88d6037294152</code></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

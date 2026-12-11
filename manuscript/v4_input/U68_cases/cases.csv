@@ -1,0 +1,17 @@
+case_id,in_room,out_room,anes_start,anes_end,tests
+H01,2026-01-01 08:00:00,2026-01-01 08:40:00,2026-01-01 08:02:00,2026-01-01 08:38:00,cuff only; engine 15-minute cap and uncovered end; specification starts at the first reading after anaesthesia start; H exactly 15
+H02a,2026-01-01 08:00:00,2026-01-01 09:00:00,2026-01-01 08:00:00,2026-01-01 09:00:00,cuff only; 11 readings; engine coverage exactly 50% (inclusion boundary)
+H02b,2026-01-01 08:00:00,2026-01-01 09:00:00,2026-01-01 08:00:00,2026-01-01 09:00:00,"cuff only; 10 readings; engine coverage 29/60, below 50%"
+H03,2026-01-01 08:00:00,2026-01-01 08:30:00,2026-01-01 08:00:00,2026-01-01 08:30:00,9 arterial timestamps with 10 arterial records (two at 08:18): arterial-line condition counted before same-time records are combined
+H04,2026-01-01 08:00:00,2026-01-01 08:30:00,2026-01-01 08:00:00,2026-01-01 08:30:00,cuff only; MAP computed from systolic/diastolic; direct MAP and systolic/diastolic record at the same time; a systolic/diastolic record with systolic not above diastolic
+H05,2026-01-01 08:00:00,2026-01-01 08:40:00,,2026-01-01 08:38:00,cuff only; reading before in-room not carried in; anaesthesia start missing; H + U exactly 15 on the specification side
+H06,,2026-01-01 08:45:00,2026-01-01 08:05:00,2026-01-01 08:40:00,cuff only; in-room missing: engine falls back to the anaesthesia window; specification ends at out-of-room
+H07,2026-01-01 08:00:00,2026-01-01 08:30:00,2026-01-01 08:02:00,2026-01-01 08:28:00,cuff only; timestamps with seconds; two cuff values in the same minute; reading exactly at anaesthesia start
+H08,2026-01-01 08:00:00,2026-01-01 08:30:00,2026-01-01 08:00:00,2026-01-01 08:30:00,"cuff only; values 19, 20, 200 and 201 mmHg"
+H09,2026-01-01 08:00:00,2026-01-01 08:30:00,2026-01-01 08:00:00,2026-01-01 08:30:00,"arterial line removed at 08:19; cuff at 0, 10, 20, 25 min: order of source combination and carry-forward"
+H10,2026-01-01 08:00:00,2026-01-01 08:20:00,2026-01-01 08:00:00,2026-01-01 08:20:00,"five-minute medians: low cuff value in the last minute of a valid median window, next window invalid (the corrected branch)"
+H11,2026-01-01 08:00:00,2026-01-01 08:25:00,2026-01-01 08:00:00,2026-01-01 08:25:00,"five-minute medians: a window with exactly 240 s observed, a window with 180 s, cuff values inside and outside median windows"
+H12,2026-01-01 08:00:00,2026-01-01 08:30:00,2026-01-01 08:00:00,2026-01-01 08:30:00,"cuff only; all values are artefacts (10, 250, 15): no valid reading"
+H13,,2026-01-01 08:30:00,,2026-01-01 08:30:00,in-room and anaesthesia start both missing
+H14,2026-01-01 08:00:00,,2026-01-01 08:05:00,2026-01-01 08:35:00,out-of-room missing: engine uses the anaesthesia window; specification ends at anaesthesia end; reading at in-room before anaesthesia start
+H15,2026-01-01 08:00:00,2026-01-01 08:30:00,2026-01-01 08:00:00,2026-01-01 08:30:00,cuff only; values 15 and 250 mmHg and a systolic/diastolic pair 3 mmHg apart: registered artefact rules against the 2020 public version

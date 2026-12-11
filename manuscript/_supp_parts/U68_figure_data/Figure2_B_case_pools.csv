@@ -1,0 +1,35 @@
+# figure: Figure2（B  Broader case pools (post hoc)）
+# figure_file: manuscript/figures_v10/Figure2.png md5 021e8b5ecd422af1cdda45765e08a30f
+# script: R/U38_figures_new.R 第 32 行 ；数据 R/U38_figures_new.R 第 30 行 （U35 表 B 读 U42 更正后的 J10 精确数版：R/U46_figures.R 的替换）
+# object: pB$data（三类的病例数 k、分母 n 与百分数 pct）
+# input: C:/mover/repro_20261027/u42-J1/derived_local/U29_real/run1/M_C_item4.csv md5 3a827edff329c9c836c794ef7a1b51d3
+# input: C:/mover/repro_20261027/u42-J1/derived_local/U29_real/run1/M_R0_item4.csv md5 226254b3d169fcfec6a554c335774b1d
+# input: C:/mover/repro_20261027/u42-J1/derived_local/U29_real/run1/M_VDB_item4.csv md5 7b3d879554bcc5c70a084d112486d077
+# input: manuscript/_supp_parts/U42_rerun/J10/U35_results_exact_d3fix.md md5 ddfbe29ef8f80568487e5fe9a955ed5f
+# 重画的 PNG 与图文件逐字节相同：是
+# 下面是作图对象中的数值，原样写出（没有重新计算）；分类与组名为图中的英文写法
+db,y,n,cat,k,pct
+"MOVER: adult anesthetics (post hoc)","Specification approximation
+n = 49,956",49956,"flag",12624,25.2702378092722
+"MOVER: adult anesthetics (post hoc)","Five-minute median aggregation
+n = 49,956",49956,"flag",11729,23.4786612218753
+"VitalDB: cases with an arterial channel (post hoc)","Specification approximation
+n = 3,544",3544,"flag",1148,32.392776523702
+"VitalDB: cases with an arterial channel (post hoc)","Five-minute median aggregation
+n = 3,544",3544,"flag",941,26.5519187358917
+"MOVER: adult anesthetics (post hoc)","Specification approximation
+n = 49,956",49956,"indet",6049,12.1086556169429
+"MOVER: adult anesthetics (post hoc)","Five-minute median aggregation
+n = 49,956",49956,"indet",6932,13.8762110657379
+"VitalDB: cases with an arterial channel (post hoc)","Specification approximation
+n = 3,544",3544,"indet",561,15.8295711060948
+"VitalDB: cases with an arterial channel (post hoc)","Five-minute median aggregation
+n = 3,544",3544,"indet",1001,28.244920993228
+"MOVER: adult anesthetics (post hoc)","Specification approximation
+n = 49,956",49956,"noflag",31283,62.6211065737849
+"MOVER: adult anesthetics (post hoc)","Five-minute median aggregation
+n = 49,956",49956,"noflag",31295,62.6451277123869
+"VitalDB: cases with an arterial channel (post hoc)","Specification approximation
+n = 3,544",3544,"noflag",1835,51.7776523702032
+"VitalDB: cases with an arterial channel (post hoc)","Five-minute median aggregation
+n = 3,544",3544,"noflag",1602,45.2031602708804

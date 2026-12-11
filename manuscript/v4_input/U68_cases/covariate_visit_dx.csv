@@ -1,0 +1,5 @@
+log_id,diagnosis_code,dx_name
+Q02,I10,Essential (primary) hypertension
+Q05,I27.20,"Pulmonary hypertension, unspecified"
+Q08,C18.7,Malignant neoplasm of sigmoid colon
+Q10,D06.9,"Carcinoma in situ of cervix uteri, unspecified"

@@ -1,0 +1,32 @@
+# figure: Figure4（C1：每 10 分钟 OR（确认队列）与发现队列参照值（方案表））
+# figure_file: manuscript/figures_v10/Figure4.png md5 138c29c62ee57c94270172ead5093ed0
+# script: R/U25e_figures.R 第 37 行 （R/U25e_figures.R 插入作图源代码的图 4 部分；数据 L3 由 C1_estimates.csv、C1_spec_exposure.csv 与方案 §4 的 R0 reference values 表组成）
+# object: p3$data（L3：行、队列、OR、CI 下限与上限）
+# input: derived_local/U29_real/run1/C1_estimates.csv md5 270ad37cb51fab80062fa83ea5952e56
+# input: derived_local/U29_real/run1/C1_spec_exposure.csv md5 1e17979f0e89046b67d11e51d5e248bb
+# input: protocol/OSF_protocol_v3.0_registration.md md5 75d246995ae832be0421c96b4f201829
+# 重画的 PNG 与图文件逐字节相同：是
+# 下面是作图对象中的数值，原样写出（没有重新计算）；分类与组名为图中的英文写法
+row,cohort,or,lo,hi,dy,yy
+"CH1: prolonged stay or death (O1)
+[Confirmed; full set; 423 events]","Confirmation cohort",1.12308147148829,1.06202883328636,1.18764383043846,0.14,6.14
+"CH1 with specification minutes (O1)
+[Secondary; full set; 423 events]","Confirmation cohort",1.13673686228185,1.07023302898346,1.20737321599738,0.14,1.14
+"CH2: minutes given a ≥15-min indicator (O1)
+[Confirmed; full set; 423 events]","Confirmation cohort",1.07043288550886,1.00081832973468,1.14488966512293,0.14,5.14
+"CH3a: non-home discharge (O2)
+[Confirmed; core set; 73 events]","Confirmation cohort",1.09375925058508,1.02545173355558,1.16661687634233,0.14,4.14
+"CH3b: return to the operating room (O3)
+[Skipped (exploratory, Firth); core set; 30 events]","Confirmation cohort",1.02901529999314,0.920996543763178,1.11416162766735,0.14,3.14
+"Composite outcome (O4)
+[Secondary; core set; 97 events]","Confirmation cohort",1.05666225543355,0.996480742335617,1.12047837416396,0.14,2.14
+"CH1: prolonged stay or death (O1)
+[Confirmed; full set; 423 events]","Discovery cohort reference (protocol table)",1.1,1.04,1.17,-0.14,5.86
+"CH2: minutes given a ≥15-min indicator (O1)
+[Confirmed; full set; 423 events]","Discovery cohort reference (protocol table)",1.12,1.04,1.2,-0.14,4.86
+"CH3a: non-home discharge (O2)
+[Confirmed; core set; 73 events]","Discovery cohort reference (protocol table)",1.08,1.02,1.15,-0.14,3.86
+"CH3b: return to the operating room (O3)
+[Skipped (exploratory, Firth); core set; 30 events]","Discovery cohort reference (protocol table)",1.11,1.03,1.2,-0.14,2.86
+"Composite outcome (O4)
+[Secondary; core set; 97 events]","Discovery cohort reference (protocol table)",1.08,1.03,1.15,-0.14,1.86

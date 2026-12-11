@@ -1,0 +1,29 @@
+# figure: Figure2（A  Three study cohorts: specification approximation, >15 minutes）
+# figure_file: manuscript/figures_v10/Figure2.png md5 021e8b5ecd422af1cdda45765e08a30f
+# script: R/U38_figures_new.R 第 29 行 ；数据 R/U38_figures_new.R 第 3 行 （模块 M 第 4 项读 U42 更正后的 u42-J1 结果：R/U46_figures.R 的替换）
+# object: pA$data（三类的病例数 k、分母 n 与百分数 pct）
+# input: C:/mover/repro_20261027/u42-J1/derived_local/U29_real/run1/M_C_item4.csv md5 3a827edff329c9c836c794ef7a1b51d3
+# input: C:/mover/repro_20261027/u42-J1/derived_local/U29_real/run1/M_R0_item4.csv md5 226254b3d169fcfec6a554c335774b1d
+# input: C:/mover/repro_20261027/u42-J1/derived_local/U29_real/run1/M_VDB_item4.csv md5 7b3d879554bcc5c70a084d112486d077
+# input: manuscript/_supp_parts/U42_rerun/J10/U35_results_exact_d3fix.md md5 ddfbe29ef8f80568487e5fe9a955ed5f
+# 重画的 PNG 与图文件逐字节相同：是
+# 下面是作图对象中的数值，原样写出（没有重新计算）；分类与组名为图中的英文写法
+y,n,cat,k,pct
+"Confirmation cohort (MOVER)
+n = 1,690",1690,"flag",488,28.8757396449704
+"Discovery cohort (MOVER)
+n = 730",730,"flag",265,36.3013698630137
+"VitalDB
+n = 1,363",1363,"flag",475,34.8495964783566
+"Confirmation cohort (MOVER)
+n = 1,690",1690,"indet",322,19.0532544378698
+"Discovery cohort (MOVER)
+n = 730",730,"indet",134,18.3561643835616
+"VitalDB
+n = 1,363",1363,"indet",302,22.1570066030814
+"Confirmation cohort (MOVER)
+n = 1,690",1690,"noflag",880,52.0710059171598
+"Discovery cohort (MOVER)
+n = 730",730,"noflag",331,45.3424657534247
+"VitalDB
+n = 1,363",1363,"noflag",586,42.993396918562

@@ -1,0 +1,10 @@
+"step","remaining"
+"All VitalDB cases",6388
+"Whitelist scope (general surgery with four operation types; thoracic surgery cases mentioning the oesophagus)",3136
+"Diagnosis on the inclusion whitelist",1810
+"Operation name on the inclusion whitelist (resections)",1642
+"Procedure group colorectal, gastric or pancreatic",1378
+"Excluding discharge before the end of surgery (data error)",1378
+"Excluding patients with two or more operations in this cohort",1372
+"With an ART_MBP or NIBP_MBP track",1372
+"Adequate blood pressure in the anaesthesia window (at least 10 per-minute readings, coverage at least 50%)",1363

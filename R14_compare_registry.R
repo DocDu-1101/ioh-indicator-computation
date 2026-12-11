@@ -1,0 +1,16 @@
+# 阶段 14：按集合比较两次运行的模型登记（登记条目的写出顺序不固定；失败后重试的运行会多追加一份登记）
+source("config.R")
+a <- fread(file.path(OUT_DIR, "R14_run_A", "R14_model_registry.csv")); b <- fread(file.path(OUT_DIR, "R14_run_B", "R14_model_registry.csv"))
+k <- c("script", "fun", "terms", "n")
+ua <- unique(a[, ..k]); ub <- unique(b[, ..k])
+ea <- a[, .(ev = paste(sort(unique(events_first)), collapse = ",")), by = k]; eb <- b[, .(ev = paste(sort(unique(events_first)), collapse = ",")), by = k]
+m <- merge(ea, eb, by = k)
+con <- file(file.path(OUT_DIR, "R14_registry_compare.txt"), "wt", encoding = "UTF-8")
+cat(sprintf("登记行数 A %d，B %d；去重后的（脚本, 函数, 项, n）组合 A %d，B %d\n", nrow(a), nrow(b), nrow(ua), nrow(ub)), file = con)
+cat(sprintf("只在 A 中：%d；只在 B 中：%d；共同组合中首个事件数不同的：%d\n", nrow(fsetdiff(ua, ub)), nrow(fsetdiff(ub, ua)), sum(m$ev.x != m$ev.y)), file = con)
+cat(sprintf("A 中重复出现的组合所属脚本（失败后重试导致重复追加）：%s\n", paste(a[, .N, by = k][N > 1, unique(script)], collapse = ", ")), file = con)
+cat(sprintf("B 中重复出现的组合所属脚本：%s\n", paste(b[, .N, by = k][N > 1, unique(script)], collapse = ", ")), file = con)
+ok <- nrow(fsetdiff(ua, ub)) == 0 && nrow(fsetdiff(ub, ua)) == 0 && all(m$ev.x == m$ev.y)
+cat("结论：", if (ok) "两次运行拟合的模型集合完全相同（PASS）" else "存在差异（FAIL）", "\n", file = con)
+close(con)
+cat(readLines(file.path(OUT_DIR, "R14_registry_compare.txt"), encoding = "UTF-8"), sep = "\n")

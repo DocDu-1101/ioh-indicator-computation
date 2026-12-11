@@ -1,0 +1,18 @@
+# figure: Figure3（分面 A）
+# figure_file: manuscript/figures_v16/Figure3.png md5 53f2a1173760e229ccb1bfc0bd15e774
+# script: R/U66_figure3.R 第 14 行 （U66 作图时另存各分面画出的数据：data 为每个分面 p$data 的 grp、n、ev、risk、lo、hi、failed；R/U66_figure3_check.R 已读回核对 S12.1）
+# object: U66_figure3_panels.rds 的 data[[1]]（画出的组：n、事件数、标准化风险与 CI，百分数）
+# input: manuscript/_v16_build/U66_figure3_panels.rds md5 e7308cc60cd028150937868a181eec40
+# input: derived_local/U29_real/run1/L_C_primary_adjusted.csv md5 9314778c601d5a1630dbc1cf9d3cb093
+# input: derived_local/U29_real/run1/L_C_secondary_adjusted.csv md5 8f02df10afb1fe25ee91d812dc92dae5
+# input: derived_local/U29_real/run1/L_R0_primary_adjusted.csv md5 edf0fe5eb1ec067604d979ab085817d2
+# input: derived_local/U29_real/run1/L_R0_secondary_adjusted.csv md5 8b63ceaa129d26aac2ef4fb3ce18e03e
+# input: derived_local/U29_real/run1/L_VDB_primary_adjusted.csv md5 e4f60c8aec6788369c2866eae9ced9e4
+# input: derived_local/U29_real/run1/L_VDB_secondary_adjusted.csv md5 76e963348ac2e2b4dc8bff1218848b76
+# （图 3 的分面数据取自 U66 作图时另存的文件，没有重画）
+# title: A  Confirmation cohort / (MOVER) (pre-specified) / Primary contrast: engine / vs specification (all / patients)
+# caption: Failed resamples: 0 of 2,000. Below the reporting rule (not estimated): Flagged only under the reference rule, n = 37; Flagged only under the comparison rule, n = 9.
+# 下面是作图对象中的数值，原样写出（没有重新计算）；分类与组名为图中的英文写法
+grp,n,ev,risk,lo,hi,failed
+"Concordant not flagged",1165,219,22.4102767476936,20.0860205092025,24.808632308824,0
+"Concordant flagged",479,194,30.5648717532921,26.9167001157,34.503598011562,0

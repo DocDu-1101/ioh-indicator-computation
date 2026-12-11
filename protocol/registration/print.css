@@ -1,0 +1,7 @@
+body { font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif; font-size: 10.5pt; line-height: 1.4; max-width: 100%; }
+table { border-collapse: collapse; font-size: 8.5pt; } th, td { border: 1px solid #999; padding: 2px 4px; vertical-align: top; }
+pre, code { font-family: Consolas, 'Microsoft YaHei', monospace; font-size: 7.5pt; white-space: pre-wrap; word-break: break-all; }
+div.sourceCode { overflow: visible !important; } pre > code.sourceCode, pre.sourceCode { white-space: pre-wrap !important; word-break: break-all; }
+h1 { page-break-before: always; } h1:first-of-type { page-break-before: avoid; }
+tr, th, td { page-break-inside: avoid; break-inside: avoid; } thead { display: table-header-group; }
+@page { size: A4; margin: 16mm 14mm 18mm 14mm; @bottom-center { content: "Page " counter(page) " of " counter(pages); font-family: "Segoe UI", sans-serif; font-size: 8.5pt; color: #555; } }
